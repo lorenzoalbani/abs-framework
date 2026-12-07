@@ -1,0 +1,26 @@
+mcs.metadata:
+  componentName: Corpus Search - Search the knowledge corpus for passages relevant to a query.
+kind: TaskDialog
+inputs:
+  - kind: ManualTaskInput
+    propertyName: corpus
+    value: scifact
+
+  - kind: ManualTaskInput
+    propertyName: k
+    value: 5
+
+modelDisplayName: Look up supporting documents for the user's question
+modelDescription: Returns the top-k most relevant passages (BM25) with their SharePoint URL. Use it to look up supporting documents before answering.
+outputs:
+  - propertyName: results
+
+action:
+  kind: InvokeConnectorTaskAction
+  connectionReference: crbab_tlab06.shared_corpus-20search-5f7829bf00c3dea9ed-5fe03bb9cf6abab58c.a89d5856755d4f0faacc5f202aa01af8
+  connectionProperties:
+    mode: Invoker
+
+  operationId: SearchCorpus
+
+outputMode: All

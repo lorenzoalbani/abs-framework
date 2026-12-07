@@ -1,0 +1,108 @@
+{
+  "id": "540cab15-19fb-4cd3-8291-c482ef264e75",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "bf7aa272-15be-40ce-a7c8-63f8cbcee1d7",
+  "ownerId": "OWNER-ID",
+  "testSetId": "880cd093-6835-45db-b7cb-e58500565815",
+  "state": "Completed",
+  "startTime": "2026-10-01T21:27:51+00:00",
+  "endTime": "2026-10-01T21:28:24+00:00",
+  "name": "Valuta tlabv06 300 retry 2 NO KB 261001_2327",
+  "totalTestCases": 3,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "9522dac0-3f30-4786-93ac-55ee6a95142b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab06.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "226ba55d-56c3-4bb4-814d-b4145bdea29d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab06.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fa271a7e-f028-42c7-9478-41537796c587",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab06.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

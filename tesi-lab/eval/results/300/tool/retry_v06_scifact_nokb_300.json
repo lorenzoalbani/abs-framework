@@ -1,0 +1,119 @@
+{
+  "agent": "v06_scifact_nokb_300",
+  "results": "results_v06_scifact_nokb_300_merged.json",
+  "base": [
+    "Valuta tlabv06 300 NO KB 261001_1756.csv",
+    "run_v06_NO_KB_300.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv06 300 retry 1 NO KB 261001_2311.csv",
+      "run_v06_NO_KB_300_retry1.json"
+    ],
+    [
+      "Valuta tlabv06 300 retry 2 NO KB 261001_2327.csv",
+      "run_v06_NO_KB_300_retry2.json"
+    ]
+  ],
+  "replaced": 23,
+  "by_retry": {
+    "1": 20,
+    "2": 3
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Participating in six months of physical activity improves cognitive functioning.",
+      "retry": 1
+    },
+    {
+      "question": "Polymeal nutrition reduces cardiovascular mortality.",
+      "retry": 1
+    },
+    {
+      "question": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
+      "retry": 1
+    },
+    {
+      "question": "Rapamycin decreases the concentration of triacylglycerols in fruit flies.",
+      "retry": 2
+    },
+    {
+      "question": "Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.",
+      "retry": 1
+    },
+    {
+      "question": "Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.",
+      "retry": 1
+    },
+    {
+      "question": "Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+      "retry": 1
+    },
+    {
+      "question": "Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+      "retry": 1
+    },
+    {
+      "question": "TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.",
+      "retry": 1
+    },
+    {
+      "question": "The PRR MDA5 has a central DExD/H RNA helices domain.",
+      "retry": 1
+    },
+    {
+      "question": "The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.",
+      "retry": 1
+    },
+    {
+      "question": "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+      "retry": 2
+    },
+    {
+      "question": "The extracellular domain of TMEM27 is cleaved in human beta cells.",
+      "retry": 1
+    },
+    {
+      "question": "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+      "retry": 1
+    },
+    {
+      "question": "The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.",
+      "retry": 1
+    },
+    {
+      "question": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.",
+      "retry": 1
+    },
+    {
+      "question": "The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.",
+      "retry": 1
+    },
+    {
+      "question": "Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.",
+      "retry": 1
+    },
+    {
+      "question": "Tirasemtiv has no effect on fast-twitch muscle.",
+      "retry": 1
+    },
+    {
+      "question": "UCB T cells reduce TCR diversity after transplantation.",
+      "retry": 1
+    },
+    {
+      "question": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.",
+      "retry": 1
+    },
+    {
+      "question": "Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.",
+      "retry": 1
+    },
+    {
+      "question": "Vitamin D deficiency effects the term of delivery.",
+      "retry": 2
+    }
+  ]
+}

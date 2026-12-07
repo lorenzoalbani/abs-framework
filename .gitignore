@@ -1,0 +1,14 @@
+# configurations with endpoints and keys: copy the *.example.json files
+tesi-lab/eval/eval_config.json
+tesi-lab/matrix/azure_config.json
+tesi-lab/judge/judge_config.json
+tesi-lab/judge/judge_config mistral.json
+Analysis/rumore/judge_config_gpt.json
+
+# local working copies
+tesi-lab/corpus/data/
+tesi-lab/driver/provolone/
+.mcs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

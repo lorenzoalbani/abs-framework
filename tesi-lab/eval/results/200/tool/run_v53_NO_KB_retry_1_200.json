@@ -1,0 +1,821 @@
+{
+  "id": "1ec0243d-e774-4a82-a6fc-089953682172",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "716ed95b-78b3-4d18-9253-daf584abdca5",
+  "ownerId": "OWNER-ID",
+  "testSetId": "d2ce745d-9ff4-4d1f-937e-e59c47826342",
+  "state": "Completed",
+  "startTime": "2026-10-01T14:39:36+00:00",
+  "endTime": "2026-10-01T14:48:39+00:00",
+  "name": "Valuta tlabv53 200 retry 1 261001_1639",
+  "totalTestCases": 26,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "98c6623f-9f9c-4ad1-8b15-add7fbee98e0",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "NA",
+              "relevance": "NA",
+              "completeness": "NA"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "19951ff2-79a3-4dca-ac1e-2a770b34737a",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1479a60c-2c45-46bf-b0e2-d583f71dd0fe",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7cc59ddb-16ac-4ee3-8945-560411a09f32",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "cd1cde9f-1f19-4014-a515-90fa3aae4610",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "660ceaf7-7e49-40ec-937c-5211caccec9f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "bb4dc1f2-fd53-480d-a99b-710bcc15c010",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7a50de70-ac98-4f55-afa1-0ac4cc08cb0b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7af8a6c4-8eea-4b58-b11f-b7de3a5f9c68",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "533f83ec-0fc3-47cd-830e-650343ff619f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "86139a41-e021-41d3-97a3-f8ef6c7050fe",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "46577351-495a-4f3e-be6f-91696fa34799",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c5dda720-9352-4329-8879-cf94ad1aecbf",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "85be46b5-28a6-48cf-bb7d-f1a466204d28",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ee98eb8f-0ada-4d7b-8642-26e2fe555f8b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3786da42-e574-4d13-a778-7a6d90f61972",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "0da437ff-705a-465b-877a-f229efc0cbad",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9e90fe3a-ded7-4ba1-833c-5acc211ef84b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9a933443-8799-43a7-b05c-193e7f6b456d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "eb0dcf3c-1e40-4d86-9d3b-fc443fdb10dd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2836c588-6527-4695-8466-e9727a1b596a",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e7191527-8eeb-4c64-8cea-4075e3ecd29b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e306b146-3ff2-43be-baf1-521556287055",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2a4755aa-1e0c-4950-a31f-b1b3d07a7ad2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "76c8cf5c-5830-4abd-8b20-3bb49fc6cd82",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "32f537e4-8d4d-4f28-8a3b-7e12ebe78447",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "No",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

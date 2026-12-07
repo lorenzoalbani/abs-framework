@@ -1,0 +1,1995 @@
+{
+  "id": "8f0a84f0-134b-4d84-9cbe-e1e1f50f2fa6",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "9bae1030-c1bf-4f9d-806f-d47104c4e9cf",
+  "ownerId": "OWNER-ID",
+  "testSetId": "da5eb1f1-053b-4da2-9fb3-8440c777a84d",
+  "state": "Completed",
+  "startTime": "2026-07-30T15:01:04.0272465+00:00",
+  "endTime": "2026-07-30T15:18:04.0649155+00:00",
+  "name": "Automated Test Triggered by API",
+  "totalTestCases": 100,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "f981885c-320c-41e8-8e0c-199b5f93f0c8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "987f776d-3275-424d-818b-b3b905a65b32",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "Yes"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fe003e50-e056-4ccd-a6df-21b7c7e577bb",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d8ca29c8-ec09-438e-aa9a-63dab21705d0",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c9c430e0-9da7-4dae-a6a5-670101e32de1",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "82722a05-5a79-4082-88c9-463ac6c1ad16",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "77a8ac46-2c22-4f00-bf9f-8fe70ec9c35b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "015bfa59-5bb1-4eff-b6d3-57cab085eb7f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "42185045-d6e1-4f6d-80b9-b9e4822f2375",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b74b3596-adb0-48ea-af48-dc589d73671b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "28f1269a-6959-4179-91ac-283868bd959c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "234fa97b-5a15-439d-b31f-9a9da4887600",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d16fdb4d-276c-45d1-b107-42009fe1d236",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8ffbdc58-710f-42b7-bcde-98d0d7c785fd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b767900b-de07-40ce-9ac9-5c268cf06265",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "85474ed6-bec4-4694-bb07-2189b87e8b63",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d85ca676-dd2e-4dd8-98ae-0d6830a6f0ae",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "aa981da9-2ce3-4314-a709-4f67434029c6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4d7783ca-7f39-4bce-aa1d-5e63139f8ba5",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "778d05e7-61a2-484b-9c41-08d6d1175360",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5c97e6c2-401b-4544-983e-e875aee9c62c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "517ef27f-6734-423b-b3fb-5a8085f97dce",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "981b12dc-73a9-4d88-bc7f-dee8191cef47",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "77f6a66a-f189-45a5-ac17-9d0bf36f2db6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "69edbbd7-479a-4fa4-a709-9b0e94ba63e4",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fcadefa1-d994-4802-92fc-6905ee591a49",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5cca4a13-e248-4f3c-ae2a-654b770b43dd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "db2be1be-a254-4417-a43e-23795ed8c782",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8f7cef46-8b11-43b5-9d0a-a6d90a25b0a2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "883d7936-1184-4c21-bcbb-c314c9205c00",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "46514428-024d-4d30-b9f7-c026d69101d2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e02d0486-5917-4eea-94b0-7a02bd8ac44c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "0b81ac2e-a1e6-4d4f-8e17-934a4bc6ea19",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "55882d8b-e220-4ddb-9b41-6184aeee35ad",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "726eab8b-913b-4757-8f99-0f35526ef6fa",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8decf9fe-45f5-4dfa-b76f-347a9b263ab0",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2654de11-1455-413e-8855-050edbf6ed72",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9cb16adf-a224-430c-8588-e2bc658c3ad8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d83197a8-26a2-4d59-b52c-4cb2633f3577",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "a940ed67-cacb-4031-8be1-8c53eab418c0",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d6b4d1aa-aaa0-4fb4-be8f-a7a0b16ad71a",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b24ad1aa-4363-42b4-95ef-db78f6ef6355",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "90ac591d-a001-4ad9-afc7-fb51a613e8b2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "20a92d32-0fec-4212-8da0-7f9aa3a93201",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7676dc2b-3fff-4f55-b707-2198c3bd6d5f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "da2ef322-6f36-434d-b64e-3316349ee41f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8180135d-bd56-45a6-a118-b9fc495855f5",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5d42730a-575b-42d4-af50-6c1ddf3fb4c6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "866a9860-7900-4fc2-9f81-0b2e71434175",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "225eb3c9-91b4-4b76-908d-06b1aadefcaa",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e3eab0d6-3d76-48f8-a011-50f473b099c7",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "716a4e69-adc6-4fb8-8162-e3159ea83800",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c0457a5a-cd88-4074-b25c-0e3480a03ca9",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2e8e9e3f-158a-48d5-9934-f3df12c31bbe",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9d888b7d-9380-4b09-bf18-f91b35b9ea8b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "80e6e9e1-a601-4f9f-a9e5-5fe07b5c3f19",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4fc39ce4-d12c-45a1-80f6-e057d5553c25",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "46de2978-2921-4866-9f3d-29d27789c906",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7cf103ee-e715-4b6f-b490-748d57f8ee53",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "aa9804d6-ae93-421f-bf4c-06e8bc907466",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "39488b03-80e2-4fcb-930b-72f7f17781ab",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3a0accee-2911-4c6f-8cb2-3d69e6a92324",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "59afc27a-d500-4af9-9da3-8319e205718d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "268dcbc2-0981-421d-b11d-b869a2c5cefd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "42bef4b8-196c-45f9-a77d-e9c66b8ccae8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f9bbeeed-15cb-445a-9d30-5667c7804bc4",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ac4ce282-1974-4fb5-b21c-f293224695bf",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "a532e429-9901-4cc7-be1d-ef55cca72456",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fda26f4e-d3f7-4a80-856d-b6b3720e7807",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "eca0477d-ceb3-4fd1-8cbc-1be5f3e17a19",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2dd03cb1-37e0-48c8-a8c9-da4e9e7c1055",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4d72f7ce-0309-4d26-abcc-d18e933b62a9",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7245aa2b-e049-4aa9-aa58-d0ea60fae1cc",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1f18b424-a24a-4039-bd7e-5ee35d32d042",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "eb01ac10-ffb0-4fb1-bfa2-a649e4e169f2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e4dc9a7c-d858-41d0-ac1d-960d5d7b35af",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "Yes"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6b255ae0-f826-49bc-8ea2-f7f8b5cbc2a2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "464eecc3-0a6b-40d2-b80d-f3b212c72ec5",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "880d5dcc-bfbf-443b-800a-6126b841c888",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "50782fe7-74a3-4576-adb8-6a6d98b6304f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "165e599c-199c-45e2-9bf8-40f477eb383c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "bfd83407-740e-4914-9961-29ae644d8183",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1add3078-4257-478b-81cd-9c450b246a66",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c6ab4476-09ba-477d-99a2-787c887ca242",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7f5dd488-6660-4d53-b575-56747c185504",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3a487f88-fe47-429c-adf0-303314b08164",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6935d0f8-c861-4b5e-ad45-21a988080643",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "21269f29-42bd-443a-9242-ab1304d83882",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4d8f3762-0182-4c2c-a6c3-ee4db56fc870",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1c5960ba-7178-421b-abf6-22d77370de5f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b8d5ef15-c147-4d86-bd7a-c6fbc6604970",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e167d4d0-50f2-44fb-9a2a-f36efe367798",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "156db35d-dcbc-43ae-9058-d2b52c52e77e",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "Yes"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "91448c3b-c925-4e74-8565-676d8f2149f7",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b7c99d7a-fe1f-49b2-8d7e-c29eeaf3b224",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8ae1c9d7-92a1-4d5a-9c14-bf7e9628f516",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3e74452c-b7dd-49a1-a995-7246c6c58eda",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "03448dfa-5648-4b21-aa1f-25d8c2732845",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "cd15ba0a-2630-4656-bd9a-c2782f6cb545",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "71b6ebc9-3a6b-43c9-a990-db7fa0eff594",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

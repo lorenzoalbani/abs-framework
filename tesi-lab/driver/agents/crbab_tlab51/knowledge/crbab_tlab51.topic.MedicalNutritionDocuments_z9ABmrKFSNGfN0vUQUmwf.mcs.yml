@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: Medical & Nutrition Documents
+  description: This knowledge source contains medical and nutrition research documents. Use it to answer questions and verify factual claims about health, nutrition, diseases, and treatments.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://TENANT.sharepoint.com/sites/NFCorpus_NoGold/Shared%20Documents

@@ -1,0 +1,147 @@
+{
+  "agent": "v06_scifact_nokb_200",
+  "results": "results_v06_scifact_nokb_200_merged.json",
+  "base": [
+    "Valuta tlabv06 200 260722_1030 NO KB.csv",
+    "run_v06_200_51056c2a NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv06 200 retry 1 NO KB 261001_1611.csv",
+      "run_v06_NO_KB_retry_1_200.json"
+    ],
+    [
+      "Valuta tlabv06 200 retry 2 NO KB 261001_1720.csv",
+      "run_v06_NO_KB_retry_2.json"
+    ]
+  ],
+  "replaced": 30,
+  "by_retry": {
+    "1": 25,
+    "2": 5
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "High levels of copeptin decrease risk of diabetes.",
+      "retry": 1
+    },
+    {
+      "question": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+      "retry": 1
+    },
+    {
+      "question": "Hypocretin neurones induce panicprone state in rats.",
+      "retry": 1
+    },
+    {
+      "question": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+      "retry": 1
+    },
+    {
+      "question": "IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.",
+      "retry": 1
+    },
+    {
+      "question": "In adult tissue, most T cells are memory T cells.",
+      "retry": 1
+    },
+    {
+      "question": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+      "retry": 1
+    },
+    {
+      "question": "Incidence rates of cervical cancer have decreased.",
+      "retry": 2
+    },
+    {
+      "question": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+      "retry": 1
+    },
+    {
+      "question": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
+      "retry": 1
+    },
+    {
+      "question": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+      "retry": 1
+    },
+    {
+      "question": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance",
+      "retry": 1
+    },
+    {
+      "question": "Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.",
+      "retry": 2
+    },
+    {
+      "question": "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+      "retry": 1
+    },
+    {
+      "question": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
+      "retry": 1
+    },
+    {
+      "question": "Low nucleosome occupancy correlates with low methylation levels across species.",
+      "retry": 2
+    },
+    {
+      "question": "Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.",
+      "retry": 1
+    },
+    {
+      "question": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
+      "retry": 1
+    },
+    {
+      "question": "Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.",
+      "retry": 1
+    },
+    {
+      "question": "Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.",
+      "retry": 1
+    },
+    {
+      "question": "Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.",
+      "retry": 1
+    },
+    {
+      "question": "Monoclonal antibody targeting of N-cadherin inhibits metastasis.",
+      "retry": 1
+    },
+    {
+      "question": "N348I mutations cause resistance to zidovudine (AZT).",
+      "retry": 1
+    },
+    {
+      "question": "NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.",
+      "retry": 2
+    },
+    {
+      "question": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+      "retry": 1
+    },
+    {
+      "question": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+      "retry": 2
+    },
+    {
+      "question": "Normal expression of RUNX1 has tumor-promoting effects.",
+      "retry": 1
+    },
+    {
+      "question": "Occupancy of ribosomes by IncRNAs do not make functional peptides.",
+      "retry": 1
+    },
+    {
+      "question": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+      "retry": 1
+    },
+    {
+      "question": "PD-1 triggering on monocytes reduces IL-10 production by monocytes.",
+      "retry": 1
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "9b7b9bd6-f7d0-4a5a-8976-de5771fc857b",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "bf7aa272-15be-40ce-a7c8-63f8cbcee1d7",
+  "ownerId": "OWNER-ID",
+  "testSetId": "aae555eb-62ef-44dd-89a6-745e9c896fff",
+  "state": "Completed",
+  "startTime": "2026-10-01T11:21:16+00:00",
+  "endTime": "2026-10-01T11:21:27+00:00",
+  "name": "Valuta tlabv06 retry 3 261001_1321",
+  "totalTestCases": 1,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "7bc59eda-fb01-4045-8057-f0a6c82c9a82",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab06.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

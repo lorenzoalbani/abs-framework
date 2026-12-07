@@ -1,0 +1,129 @@
+{
+  "agent": "v06_scifact_nokb",
+  "results": "results_v06_scifact_nokb_merged.json",
+  "base": [
+    "Valuta tlabv06 260722_2159 NO KB.csv",
+    "run_v06_cf9d3e59 NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv06 100 NO KB retry 1 261001_1300.csv",
+      "run_v06_93ef5c05 NO KB retry 1.json"
+    ],
+    [
+      "Valuta tlabv06 100 NO KB retry 2 261001_1300.csv",
+      "run_v06_3e738230 NO KB retry 2.json"
+    ],
+    [
+      "Valuta tlabv06 100 NO KB retry 3 261001_1300.csv",
+      "run_v06_9b7b9bd6 NO KB retry 3.json"
+    ],
+    [
+      "Valuta tlabv06 100 retry 4 NO KB 261001_1705.csv",
+      "run_v06_NO_KB_retry_4.json"
+    ]
+  ],
+  "replaced": 23,
+  "by_retry": {
+    "1": 17,
+    "2": 4,
+    "3": 1,
+    "4": 1
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "retry": 1
+    },
+    {
+      "question": "ALDH1 expression is associated with better breast cancer outcomes.",
+      "retry": 1
+    },
+    {
+      "question": "Activation of PPM1D suppresses p53 function.",
+      "retry": 2
+    },
+    {
+      "question": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "retry": 1
+    },
+    {
+      "question": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+      "retry": 1
+    },
+    {
+      "question": "Autophagy declines in aged organisms.",
+      "retry": 4
+    },
+    {
+      "question": "Bariatric surgery has a positive impact on mental health.",
+      "retry": 1
+    },
+    {
+      "question": "Birth-weight is positively associated with breast cancer.",
+      "retry": 1
+    },
+    {
+      "question": "Bone marrow cells contribute to adult macrophage compartments.",
+      "retry": 1
+    },
+    {
+      "question": "CHEK2 is not associated with breast cancer.",
+      "retry": 1
+    },
+    {
+      "question": "CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.",
+      "retry": 2
+    },
+    {
+      "question": "Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.",
+      "retry": 1
+    },
+    {
+      "question": "Cold exposure increases BAT recruitment.",
+      "retry": 1
+    },
+    {
+      "question": "Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",
+      "retry": 1
+    },
+    {
+      "question": "De novo assembly of sequence data has more specific contigs than unassembled sequence data.",
+      "retry": 1
+    },
+    {
+      "question": "Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",
+      "retry": 2
+    },
+    {
+      "question": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
+      "retry": 3
+    },
+    {
+      "question": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
+      "retry": 1
+    },
+    {
+      "question": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",
+      "retry": 1
+    },
+    {
+      "question": "Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.",
+      "retry": 1
+    },
+    {
+      "question": "GATA-3 is important for hematopoietic stem cell (HSC) function.",
+      "retry": 1
+    },
+    {
+      "question": "Glycolysis is one of the primary glycometabolic pathways in cells.",
+      "retry": 1
+    },
+    {
+      "question": "Headaches are not correlated with cognitive impairment.",
+      "retry": 2
+    }
+  ]
+}

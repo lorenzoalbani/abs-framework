@@ -1,0 +1,77 @@
+{
+  "id": "be7c2eda-ac1b-4af3-9560-666cd499f962",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "ef95ad7f-f2cb-4724-a60a-604b564d6753",
+  "ownerId": "OWNER-ID",
+  "testSetId": "dfabe9a0-dbc2-4399-aea1-1fda92897059",
+  "state": "Completed",
+  "startTime": "2026-10-01T15:41:47+00:00",
+  "endTime": "2026-10-01T15:42:10+00:00",
+  "name": "Valuta tlabv43 200 retry 3 NO KB 261001_1741",
+  "totalTestCases": 2,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "dcbbf5b6-b4d4-4f98-9c3b-a1616fc71230",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab43.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1a8179b4-c807-4f70-bd5b-bcab49efe165",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab43.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

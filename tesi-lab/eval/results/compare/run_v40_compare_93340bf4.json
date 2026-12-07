@@ -1,0 +1,2199 @@
+{
+  "id": "93340bf4-d35a-4f5e-b302-f8d3763ef0cd",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "f019e93a-b79d-4f6f-9778-3d61a7e1db3d",
+  "ownerId": "OWNER-ID",
+  "testSetId": "5ae4a88e-f44a-4b9e-8b22-9759ba160723",
+  "state": "Completed",
+  "startTime": "2026-07-25T01:38:58.1638041+00:00",
+  "endTime": "2026-07-25T02:25:05.8539954+00:00",
+  "name": "Automated Test Triggered by API",
+  "totalTestCases": 78,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "d78131b0-8093-4857-a374-e9e6b63bf83e",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra tips and options for depositing the cheque."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7415"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f1588860-bbb2-4442-aab8-b851e9eb0015",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just with more formatting and detail. Nothing important is missing or changed."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7279"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "81a9a240-be21-42ae-a6e6-3ffeee202630",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main idea from the Expected response and adds extra details about business structures and legal advice."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.61"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e6d5ccd2-54d8-447f-a232-bab6841aa5d2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about general business deductions, but the Expected response explains how to handle business losses (NOL). They cover different topics and don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4289"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f6cfac6e-5631-4d12-b502-46fffc4b6771",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds a lot more detail, but it doesn't mention dissolving the corporation if you no longer use it."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5849"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "33967a71-a4d9-441f-a599-caec3bd9c225",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra details about investing, risk, and other strategies."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6439"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "0d0d62c2-fa7c-4258-996a-dfe33e1e5ba8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about credit reports and personal responsibility."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6524"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "252f2014-d22a-4100-8228-82b99764a0dc",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer leaves out an important reason from the Expected response: 0% bonds can offer tax benefits through capital gains, which might make them attractive to some individuals."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7168"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2308df3e-3625-44f9-9c48-1b14006a8e33",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main idea from the Expected response and adds extra helpful details about collateral, income proof, and advice."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5236"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5204ce47-04b8-4409-8878-2052440b361f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer lists tools and tips for tracking spending, but it leaves out the practical challenges and accuracy issues mentioned in the Expected response, and doesn't mention Banktivity."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5868"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "aa18f187-bfd9-4294-8ca5-ff8defadcb05",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains how credit card payments are processed, but the Expected response just lists PayPal and Square as options. The two answers don't really cover the same points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4837"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "a272533d-eb6e-4574-bac2-f72f251c5a00",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response about Mint, but also adds extra details about other ways to categorize credit card payments."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6126"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fe5bdd80-fba4-4a8a-992e-2b7f41add509",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main idea from the Expected response and adds extra details about taxes and special cases. It matches well but includes more information than the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6217"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1f759441-e757-40c5-8a09-ac9d0b561afd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details and tips about setting up QuickBooks and managing LLCs."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6871"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9386e2ae-5db4-4112-817c-2aa0ba521eb1",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about payment, IRS notices, and tips for handling the correction."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7382"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "633e15ff-699f-4495-9904-95e59247c94f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains the IRS and FTB processes in detail and says they are reliable, while the Expected response focuses on FTB's lack of attention and automation. The Agent answer adds extra information and is more positive than the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5782"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7e1b272d-af6a-4986-9f71-7556f1c883be",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about social media accounts as assets for marketing and business, but leaves out important points about resale value and tax treatment found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5489"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "b82b69ed-68e0-474b-ae7f-7cc3f3eaa54c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer is about US residents with Canadian income, but the Expected response is about US corporations doing business in Canada. They cover different topics and don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5335"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "365b15ec-1da8-4230-8252-8cff6f1d5a00",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main point about US tax on income but adds a lot of extra details about freelancing taxes that aren't in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4237"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "21bfbb99-cd07-437a-b688-dd0a91c1c6be",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points in the Expected response and adds extra helpful details, so it matches closely but not perfectly."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7543"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1e7bc93f-47cc-4ca9-a8ad-37cd9831ea5e",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra details about banks, documents, and procedures. It doesn't mention Alliant Credit Union specifically, but the overall advice matches."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6686"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6b3d83c0-5591-4dab-adb8-a96946fade74",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main point about business expense deductions but adds a lot of extra information and leaves out the detail about the Tuition and Fees deduction expiring, which is important."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5702"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "791cecbd-688d-4d50-b023-f511acd5003c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points from the Expected response, just with more detail and a different format."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7661"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "59fdab90-9956-4eb9-ac17-58ff1c7d435e",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main point about using Morningstar, but adds more resources and details than the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5919"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ee3de06a-fafa-45b4-883b-715baaf9d7ee",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points in the Expected response and adds extra details and advice about Canadian tax rules and consulting a professional."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7121"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6207a564-c252-4dad-b345-3ba1f7d21a32",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer tries to address the question, but the Expected response just suggests places to look for answers. The two responses don't cover the same content."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5868"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "eb17d90d-a4fb-4746-8cc0-13d39ac2e0db",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives a detailed comparison and adds more information than the Expected response, which is mostly based on personal experience. Both mention balancing jobs, but the Agent answer covers more points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5351"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fa687f43-235d-4afd-8d0a-67a52b06d944",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just with more detail and formatting. Nothing important is missing or changed."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8076"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "a3e4ddd1-6cd5-4304-b1a1-9675b08ba918",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives all the same information as the Expected response, just with more detail and a different format."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8089"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "08ed6ae8-b8e2-441f-a09a-fa167f16801b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds a lot more detail about tax calculation, business types, and tools."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5919"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2d13ac5e-dd33-48c5-9b3c-04a064fec6d8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes everything in the Expected response and adds more details about tax forms and rules, making it more complete."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6879"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "114f3a73-a6bb-4d44-a9a3-68afed9c3db0",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains why dishonour fees exist in general, but it leaves out the specific examples and details about how banks reach their yearly fee targets that are in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5163"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ec1b61f2-b0ff-4af6-8fed-56f011a30130",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers most of the main advice but leaves out important points about using Google Docs and privacy concerns with cloud providers."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6931"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e5d27764-fb8f-4123-a3d7-88af78b91722",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main ideas from the Expected response and adds extra points about market irrationality, monetary policy, and other factors, making it more detailed."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6213"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "49b8f53f-9390-41d4-a3f5-661208c4ff5d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives a formula for finding interest rate, but the Expected response provides the actual monthly payment formula and calculation. The Agent answer leaves out the main formula needed for Tesla Finance."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5066"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7db1c017-6b6e-487d-9a66-a326023d5d6a",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra advice and steps, but doesn't mention the links. The main points are still there."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8212"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "89bb60ae-a592-4897-8a37-44e94b2dbf32",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about StockCharts and says there's no info on color options, but it doesn't clearly say such tools don't exist or explain why, as the Expected response does."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4097"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "82ec5cd0-d7ca-4e19-aa10-5195ba893224",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about construction loans and bank approval."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7869"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "261b8211-35af-4553-a16b-0452b615d7fd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra advice and details. It gives a more balanced view, while the Expected response is more direct and negative."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6061"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "94e8222d-19e5-4716-a320-d3eeb1ccd326",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just with more detail and clearer structure. There are no important differences."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7816"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2f8c6666-4276-4e47-959f-93633ded1957",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about IRS rules and loan documentation."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6513"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7edea6c9-bf6e-4458-880e-06f14c484bdc",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers Yahoo Finance like the Expected response, but also adds a lot more information about other sources and important considerations."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5414"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "434c24d9-a36d-46f7-b486-fb9735934e57",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra details about related insurance and considerations."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5893"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4d6ea99e-b438-43fb-bd0a-40355295a909",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same thing as the Expected response, just with more detail and formatting. All the main points match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8662"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f97db083-458c-4f4d-a63b-f2ac4ed414dd",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes everything in the Expected response and adds extra details and structure, but the main information stays the same."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8128"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d83278bd-1f5f-4b89-a2c9-d26e3532d0f2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details, like a summary table and more explanation about how PEG is used."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7431"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "84196854-90d9-41eb-95ff-557e383c4e76",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives general info and says to consult a tax accountant, but the Expected response shares specific HMRC guidance and details about what is allowable and which exchange rates to use. The Agent answer leaves out these key points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4635"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e55a87c0-2f71-4361-9bd7-3f58944e0df2",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives a broader explanation with extra details about calendar spreads and settlement, but it leaves out some specific points from the Expected response about how the broker handles assignment and what happens to the long call."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5345"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "29ce95c1-585a-4394-9a4d-5338ac66cb55",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about where to find the exact time in a SWIFT message."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7211"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f046afc0-debc-43e0-a827-2655132d8fc6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main ideas from the Expected response but adds extra details and examples. It doesn't directly address the specific scenario in the Expected response, so the match is partial."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6699"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e4725438-67b0-4134-8362-874b60405310",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers general tax strategies for selling and repurchasing stock, but it leaves out important details about tax gain harvesting and the 0% tax rate for certain tax brackets mentioned in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4674"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "29e9831a-b41c-47e3-86b2-c074a5c89556",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about brokers, IPO access, commissions, and taxes."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7144"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c75b8991-b095-457e-81de-16fb95852e99",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about general strategies for selling stocks, but the Expected response explains how partial fills and commissions work. The two answers don't really cover the same points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.3939"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6a8a6860-4dae-4e3f-b07e-493fb187402d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes everything in the Expected response and adds extra details about nominal value and how shares are priced."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5479"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "fc1d8a99-cfd6-4095-bcff-dc89b7c6895a",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains price increments with market rules and valuation, but leaves out the historical and structural reasons about Australia's financial system found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4479"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e5b7bb69-f5a8-40dc-943a-78f7261e2921",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details and explanations about bond and stock duration."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7161"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5c681e5e-92ac-4208-a8b2-5f01002d054f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives the same main advice as the Expected response but adds extra details about risks, liquidity, and a disclaimer."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6966"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "dea70e70-ad57-47bf-8cf0-464393e3571e",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives a more detailed and technical explanation, adding points about algorithms and research, while the Expected response is more practical and focused on knowing events and stock personalities. The main idea of managing risk and timing exits is covered, but the Agent answer adds extra information."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4105"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6bfad5b9-f3da-4052-8a56-4dcb88cf59ea",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives general advice about tracking investments in Quicken, but it leaves out the specific steps and details found in the Expected response, like entering a corporate acquisition and handling conversion ratios."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4884"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ea7dcc23-7e65-43bb-a163-d91474eec9ca",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains how market orders relate to the bid-ask spread, but it leaves out important details about liquidity and partial fills that are included in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5455"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "addb5c76-9e6f-4749-bce6-fecbd56c81ce",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just with more detail and clearer formatting."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7853"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5fdf6c9d-9f44-4e70-af3a-064f70f40b8c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main differences and adds extra details about regulations, taxes, and fund structure that aren't in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6003"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "9506896c-ec56-4954-be29-b3749534705c",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer gives a general overview of trading costs, but the Expected response provides specific numbers and examples for Questrade. The Agent answer leaves out these important details."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6177"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3d825608-4a6d-4aeb-bf11-03fb5c831df4",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the same points as the Expected response, just with more detail and clearer structure."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7191"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "da3e1ce9-bdc6-452d-ae95-977670d76fa1",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes the main idea from the Expected response about being careful when judging if a stock is cheap after earnings fail, but it adds extra advice and examples not found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4312"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2865db88-c607-4930-aaf4-f3d41180d186",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains what an Options Account is but leaves out important details about how options work and advice found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5041"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "f8812cce-c79c-4d73-b17d-57fc31be83cc",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just in a different format and wording."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8837"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "3afba1d4-dbfa-4038-9c4d-0d3e2db8d150",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points in the Expected response and adds extra details about how the loss is re-allowed and the wash-sale rule."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7324"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "bbea4da9-08ed-4f62-92c6-95f2daa002ef",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains the main ideas about in-the-money and out-of-the-money call options, but adds a lot more detail and leaves out some points from the Expected response, like puts and the Intel example."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6623"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2d417fd9-88ae-43a3-b469-17a96a5f6df8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains shorting options and random assignment well, but leaves out important points about fairness, how often assignment happens, and why it's uncommon, which are included in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5203"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c22632c8-5383-411e-9998-e85334dc148f",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the same points as the Expected response, just with more detail and structure. There are no important differences."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8732"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "10f1f59d-e1bc-484b-a257-f9ed22822979",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about tax reporting and rules."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6157"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "32dab60d-5743-4338-b892-b3354c8dadb3",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains reasons for return differences between ETFs tracking the same index, but the Expected response says the ETFs aren't really tracking the same index. The two answers don't cover the same points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5169"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "2e75dc24-9d2f-41c0-9b15-97f89a056596",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra details about index funds, making it a more complete explanation."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5662"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "7ed2fea3-9468-4e55-a031-854d8c5dd5fa",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes all the main points from the Expected response and adds more details about equity assets, like their risks and historical returns."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.613"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ac4ca92f-84f1-4281-a3c7-fb3b6be1e432",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains how foreigners can invest in money-market ETFs, but the Expected response talks about estate tax and transferring assets after death. The two answers cover different topics and don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5464"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8d5cded3-a715-4c67-99c2-dc0aec89cbfb",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra explanations about equity base and reinvestment, giving more detail than required."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7188"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "5b149de0-f173-4068-81ab-481ff03eab80",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main ideas from the Expected response but adds a lot more detail and information. It doesn't mention keeping a reserve for buying after market drops or quote Malkiel directly, but it does discuss lump sum investing, dollar cost averaging, and rebalancing."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6182"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "agent": "v43_fiqa_nokb_200",
+  "results": "results_v43_fiqa_nokb_200_merged.json",
+  "base": [
+    "Valuta tlabv43 200 260722_1030 NO KB.csv",
+    "run_v43_200_21c84d95 NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv43 200 retry 1 NO KB 261001_1626.csv",
+      "run_v43_NO_KB_retry_1_200.json"
+    ],
+    [
+      "Valuta tlabv43 200 retry 2 NO KB 261001_1722.csv",
+      "run_v43_NO_KB_retry_2_200.json"
+    ],
+    [
+      "Valuta tlabv43 200 retry 3 NO KB 261001_1741.csv",
+      "run_v43_NO_KB_retry_3_200.json"
+    ]
+  ],
+  "replaced": 29,
+  "by_retry": {
+    "1": 21,
+    "2": 6,
+    "3": 2
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Has anyone created a documentary about folks who fail to save enough for retirement?",
+      "retry": 1
+    },
+    {
+      "question": "US citizen transferring money to Indian fiance to buy property",
+      "retry": 1
+    },
+    {
+      "question": "I have more than $250,000 in a US Bank account… mistake?",
+      "retry": 2
+    },
+    {
+      "question": "As an investor what are side effects of Quantitative Easing in US and in EU?",
+      "retry": 1
+    },
+    {
+      "question": "How and why does the exchange rate of a currency change almost everyday?",
+      "retry": 1
+    },
+    {
+      "question": "Transfer $50k to another person's account (in California, USA)",
+      "retry": 1
+    },
+    {
+      "question": "How much is inflation?",
+      "retry": 1
+    },
+    {
+      "question": "Why government bonds fluctuate so much, even though interest rates don't change that often?",
+      "retry": 1
+    },
+    {
+      "question": "Are solar cell panels and wind mills worth the money?",
+      "retry": 2
+    },
+    {
+      "question": "New car: buy with cash or 0% financing",
+      "retry": 2
+    },
+    {
+      "question": "Why pay for end-of-day historical prices?",
+      "retry": 1
+    },
+    {
+      "question": "Co-signer deceased",
+      "retry": 3
+    },
+    {
+      "question": "Regarding Australian CBS takeover of TEN",
+      "retry": 1
+    },
+    {
+      "question": "Is it a good idea to get an unsecured loan to pay off a credit card that won't lower a high rate?",
+      "retry": 1
+    },
+    {
+      "question": "Does a company's stock price give any indication to or affect their revenue?",
+      "retry": 1
+    },
+    {
+      "question": "car loan life insurance",
+      "retry": 1
+    },
+    {
+      "question": "Tax considerations for selling a property below appraised value to family?",
+      "retry": 2
+    },
+    {
+      "question": "What is the PEG ratio? How is the PEG ratio calculated? How is the PEG ratio useful for stock investing?",
+      "retry": 1
+    },
+    {
+      "question": "Can I get a discount on merchandise by paying with cash instead of credit?",
+      "retry": 1
+    },
+    {
+      "question": "Why can't house prices be out of tune with salaries",
+      "retry": 1
+    },
+    {
+      "question": "Why would anyone want to pay off their debts in a way other than “highest interest” first?",
+      "retry": 2
+    },
+    {
+      "question": "What are my best options if I don't have a lot of credit lines for housing loans?",
+      "retry": 1
+    },
+    {
+      "question": "What happens to all of the options when they expire?",
+      "retry": 2
+    },
+    {
+      "question": "Advice on strategy for when to sell",
+      "retry": 1
+    },
+    {
+      "question": "Does it make sense to trade my GOOGL shares for GOOG and pocket the difference?",
+      "retry": 1
+    },
+    {
+      "question": "How does Vanguard determine the optimal asset allocation for their Target Retirement Funds?",
+      "retry": 1
+    },
+    {
+      "question": "What does it mean if “IPOs - normally are sold with an `underwriting discount` (a built in commission)”",
+      "retry": 3
+    },
+    {
+      "question": "What happens if stock purchased on margin plummets below what I have in the brokerage?",
+      "retry": 1
+    },
+    {
+      "question": "Selling Stock - All or Nothing?",
+      "retry": 1
+    }
+  ]
+}

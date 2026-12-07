@@ -1,0 +1,144 @@
+{
+  "agent": "v53_nfcorpus_nokb",
+  "results": "results_v53_nfcorpus_nokb_merged.json",
+  "base": [
+    "Valuta tlabv53 260722_1030 NO KB.csv",
+    "run_v53_b5878c10 NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv53 100 retry 1 NO KB 261001_1557.csv",
+      "run_v53_NO_KB_retry_1.json"
+    ],
+    [
+      "Valuta tlabv53 100 retry 2 NO KB 261001_1714.csv",
+      "run_v53_NO_KB_retry_2_100.json"
+    ],
+    [
+      "Valuta tlabv53 100 retry 3 NO KB 261001_1737.csv",
+      "run_v53_NO_KB_retry_3_100.json"
+    ]
+  ],
+  "replaced": 28,
+  "by_retry": {
+    "1": 23,
+    "2": 4,
+    "3": 1
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Do Cholesterol Statin Drugs Cause Breast Cancer?",
+      "retry": 1
+    },
+    {
+      "question": "Food Dyes and ADHD",
+      "retry": 1
+    },
+    {
+      "question": "Starving Tumors of Their Blood Supply",
+      "retry": 1
+    },
+    {
+      "question": "Diet and Cellulite",
+      "retry": 1
+    },
+    {
+      "question": "Plant-Based Diets for Psoriasis",
+      "retry": 1
+    },
+    {
+      "question": "Increasing Muscle Strength with Fenugreek",
+      "retry": 1
+    },
+    {
+      "question": "Optimal Phytosterol Dose and Source",
+      "retry": 1
+    },
+    {
+      "question": "Vitamin D: Shedding some light on the new recommendations",
+      "retry": 2
+    },
+    {
+      "question": "Breast Cancer and Diet",
+      "retry": 2
+    },
+    {
+      "question": "Is annatto food coloring safe?",
+      "retry": 1
+    },
+    {
+      "question": "Are krill oil supplements better than fish oil capsules?",
+      "retry": 1
+    },
+    {
+      "question": "adenovirus 36",
+      "retry": 1
+    },
+    {
+      "question": "African-American",
+      "retry": 2
+    },
+    {
+      "question": "alternative medicine",
+      "retry": 1
+    },
+    {
+      "question": "antinutrients",
+      "retry": 1
+    },
+    {
+      "question": "apnea",
+      "retry": 1
+    },
+    {
+      "question": "Atkins diet",
+      "retry": 1
+    },
+    {
+      "question": "benzene",
+      "retry": 2
+    },
+    {
+      "question": "bioavailability",
+      "retry": 1
+    },
+    {
+      "question": "BPH",
+      "retry": 1
+    },
+    {
+      "question": "carcinogens",
+      "retry": 1
+    },
+    {
+      "question": "carrageenan",
+      "retry": 1
+    },
+    {
+      "question": "chanterelle mushrooms",
+      "retry": 1
+    },
+    {
+      "question": "coffee",
+      "retry": 1
+    },
+    {
+      "question": "coma",
+      "retry": 1
+    },
+    {
+      "question": "cumin",
+      "retry": 1
+    },
+    {
+      "question": "dietary scoring",
+      "retry": 3
+    },
+    {
+      "question": "eggnog",
+      "retry": 1
+    }
+  ]
+}

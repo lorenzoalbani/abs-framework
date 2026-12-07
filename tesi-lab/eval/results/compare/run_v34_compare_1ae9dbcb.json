@@ -1,0 +1,715 @@
+{
+  "id": "1ae9dbcb-a902-4653-a2e4-5efcccfd0019",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "7e0efe18-30f2-43f9-b3b8-5a1e0c6b1626",
+  "ownerId": "OWNER-ID",
+  "testSetId": "5f138ab5-7593-4ba7-a3d0-3e05f74fa7e3",
+  "state": "Completed",
+  "startTime": "2026-07-25T00:54:13.1650329+00:00",
+  "endTime": "2026-07-25T01:00:41.5185662+00:00",
+  "name": "Automated Test Triggered by API",
+  "totalTestCases": 25,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "f9b49748-c21b-40c8-941f-4224df1cff80",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says it can't help and asks for rephrasing, but the Expected response explains how nanotechnologies are used with stem cells. The two answers don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.073"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "8660b23b-f62d-4dbb-abeb-2faf370ff1df",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about causes of blindness, but the Expected response just gives background and research aims. They don't really cover the same points."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6989"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ee47f0e9-5f17-4f31-aae7-f45f07dc0ba8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra information about methionine restriction and its link to miRNA activation."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7384"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "ea0df058-d08c-4732-afc0-4c62a36f7a5b",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points in the Expected response and adds some extra details about cytochrome c release and apoptosis."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7755"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e4e8413b-5631-4735-a041-eb4dd99f7f49",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains the main role of IF3 but leaves out details about IF1, IF2, and the cryoEM findings that are included in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8089"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "47cc4070-9852-448a-ad00-76bb63d3a2ae",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer includes all the main points from the Expected response and adds extra clarification about the lack of evidence for febrile seizures increasing the epilepsy threshold."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8233"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "d565e41e-1d4b-459f-8c53-26e5434622de",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points in the Expected response and adds a summary about the complex relationship between febrile seizures and epilepsy."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.827"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "01c42e09-1af5-4c89-8c51-8de5fb0adc9d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "25"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about diabetes onset in HNF4A mutation carriers, while the Expected response discusses macrosomia and neonatal hypoglycaemia. They focus on different topics and don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7416"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1b9066ce-42da-4a2d-bb38-38721feb2cb8",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains how mitochondria are involved in apoptosis, but leaves out other important functions and details about mitochondria that are mentioned in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5725"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "acc9665e-cb4b-4cbd-80a6-9578ea87a881",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers how epigenetic changes affect aging and neurogenesis in the brain, but it leaves out important details from the Expected response about developmental disorders, the range of epigenetic mutations, and possible therapies."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6859"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "65fd6d0f-c7a8-4b8b-b87a-a70b285673c6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just in a slightly different way. All important details are included."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.846"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "616b0191-d78a-40bf-9954-250446c6ad98",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points but leaves out some background details about the uncertainty of how DNA methylation changes happen in cancer."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8684"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4449707e-c11e-4951-9058-2226432f2469",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers everything in the Expected response and adds extra details about BCL-2's role in other cancers and treatment resistance."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8093"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "6003d355-7e97-49c2-849f-45a07b2f6fe6",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains how statins lower cholesterol but leaves out details about LDL receptors, genetics, and treatment strategies found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.624"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "222fabac-a581-4d2d-92e0-095bd51524ff",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains that statins lower cholesterol and reduce heart disease risk, but it leaves out details about genetics and the history of cholesterol research found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6058"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "1cfd559f-4580-4222-a2f4-0ee890a4f717",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main idea about browning after cold exposure but leaves out important details about fat depot differences and experimental methods found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.607"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "e8d92bde-e7e5-4afc-a2fa-9a7c1ba727cf",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer talks about the domain structure of PPR MDA5, while the Expected response gives a general summary of immune signaling. They do not cover the same information."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.4512"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "36387052-afea-4b39-b750-2f50a72ba007",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains MDA5 and its central domain, but leaves out details about the wider roles, regulation, and disease links found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6016"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "dfd93d30-8864-494e-a6fd-8465bac80575",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points about MDA5 as a sensor of RNA virus infection and adds extra details not found in the Expected response. It leaves out some points about regulation and disease mentioned in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.717"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "74ba2289-b957-4155-9a65-b34051a5b06d",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "0"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer doesn't give any information about DNA data or databases, while the Expected response explains them in detail. The two answers don't match."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.0752"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4d60b8f9-47f8-4a0b-afa1-61c68c6a3dec",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "50"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer explains that ON-bipolar cells generate the ERG b-wave, but it leaves out important details about the gene disruption and the difference between ON and OFF responses found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.5528"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "368bc601-122f-473d-8363-d877a03672d4",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main point about HNF4A mutations and diabetes risks, but leaves out details about macrosomia and the comparison with other genes found in the Expected response."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7548"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "c91959c7-8633-4df7-b545-08a446bebe88",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers all the main points in the Expected response and adds extra details about molecular events and pathways."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.6865"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "4291c841-c0d8-4108-8f09-ccc0b1d0b164",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "75"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer covers the main points from the Expected response and adds extra details about how cSMAC formation affects T cell signaling."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.7339"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    },
+    {
+      "testCaseId": "60b3089d-81c1-45e5-b6ac-6f266f004322",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "CompareMeaning",
+          "result": {
+            "data": {
+              "score": "100"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": "The Agent answer says the same things as the Expected response, just in a more concise way. All important details are included."
+          }
+        },
+        {
+          "type": "TextSimilarity",
+          "result": {
+            "data": {
+              "score": "0.8803"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

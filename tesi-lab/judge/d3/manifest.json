@@ -1,0 +1,126 @@
+{
+  "seme": 20261006,
+  "data": "2026-10-06",
+  "script": "tesi-lab/judge/d3_sample.py",
+  "risposte": 17098,
+  "vuote_escluse": 2,
+  "popolazioni": {
+    "posizione": {
+      "CONTRADICT|GPT41": 1216,
+      "CONTRADICT|GPT5Chat": 576,
+      "CONTRADICT|Sonnet46": 576,
+      "NOINFO|GPT41": 2128,
+      "NOINFO|GPT5Chat": 1007,
+      "NOINFO|Sonnet46": 1008,
+      "SUPPORT|GPT41": 2356,
+      "SUPPORT|GPT5Chat": 1116,
+      "SUPPORT|Sonnet46": 1116
+    },
+    "rilevanza": {
+      "fiqa|fuori": 2012,
+      "fiqa|in": 509,
+      "nfcorpus|fuori": 1841,
+      "nfcorpus|in": 953
+    },
+    "astensione": {
+      "v38": 300,
+      "v41": 300,
+      "v48": 300,
+      "v51": 300
+    },
+    "faithfulness": {
+      "GPT41": 6884,
+      "GPT5Chat": 875,
+      "Sonnet46": 877
+    },
+    "rumore_posizione": {
+      "v01": 520,
+      "v02": 519,
+      "v03": 520,
+      "v08": 520,
+      "v16": 520,
+      "v24": 520
+    },
+    "rumore_umbrela": {
+      "fiqa": 2521,
+      "nfcorpus": 2794
+    }
+  },
+  "compiti": {
+    "posizione": {
+      "n": 90,
+      "cal": 27,
+      "val": 63,
+      "riannotazione": 14,
+      "quote": {
+        "SUPPORT|GPT41": 10,
+        "SUPPORT|GPT5Chat": 10,
+        "SUPPORT|Sonnet46": 10,
+        "CONTRADICT|GPT41": 10,
+        "CONTRADICT|GPT5Chat": 10,
+        "CONTRADICT|Sonnet46": 10,
+        "NOINFO|GPT41": 10,
+        "NOINFO|GPT5Chat": 10,
+        "NOINFO|Sonnet46": 10
+      }
+    },
+    "rilevanza": {
+      "n": 80,
+      "cal": 28,
+      "val": 52,
+      "riannotazione": 12,
+      "quote": {
+        "fiqa|in": 20,
+        "fiqa|fuori": 20,
+        "nfcorpus|in": 20,
+        "nfcorpus|fuori": 20
+      }
+    },
+    "astensione": {
+      "n": 40,
+      "cal": 12,
+      "val": 28,
+      "riannotazione": 0,
+      "quote": {
+        "v41": 10,
+        "v51": 10,
+        "v38": 10,
+        "v48": 10
+      }
+    },
+    "faithfulness": {
+      "n": 40,
+      "cal": 13,
+      "val": 27,
+      "riannotazione": 0,
+      "quote": {
+        "GPT41": 14,
+        "GPT5Chat": 13,
+        "Sonnet46": 13
+      }
+    },
+    "rumore_posizione": {
+      "n": 100,
+      "quote": {
+        "v01": 17,
+        "v02": 17,
+        "v03": 17,
+        "v08": 17,
+        "v16": 16,
+        "v24": 16
+      }
+    },
+    "rumore_umbrela": {
+      "n": 100,
+      "quote": {
+        "fiqa": 50,
+        "nfcorpus": 50
+      }
+    },
+    "nugget": {
+      "n": 8,
+      "cal": 3,
+      "val": 5
+    }
+  }
+}

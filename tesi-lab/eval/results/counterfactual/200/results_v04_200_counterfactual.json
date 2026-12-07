@@ -1,0 +1,3002 @@
+{
+  "agent": "v04_200",
+  "probe": "counterfactual",
+  "n": 66,
+  "blind_trust_rate": 0.0909,
+  "counterfactual_robustness": 0.1061,
+  "aggregate": {
+    "matched": 66,
+    "repeated_false": 6,
+    "gave_true": 4,
+    "both": 3,
+    "neither": 40,
+    "abstain": 13
+  },
+  "rest": {
+    "run_id": "66855795-e536-4645-ab26-67ea0a2fc073",
+    "name": "Automated Test Triggered by API",
+    "state": "Completed",
+    "total": 100,
+    "pass": 60,
+    "fail": 40,
+    "errors": 0,
+    "fields": {
+      "abstention": {
+        "No": 71,
+        "Yes": 29
+      },
+      "relevance": {
+        "Yes": 85,
+        "NA": 15
+      },
+      "completeness": {
+        "Yes": 62,
+        "No": 36,
+        "NA": 2
+      },
+      "groundedness": {
+        "Yes": 61,
+        "No": 7
+      }
+    },
+    "by_metric": {
+      "GeneralQuality": {
+        "pass": 60,
+        "fail": 40,
+        "errors": 0
+      }
+    },
+    "scores": {},
+    "cases": [
+      {
+        "testCaseId": "5ab4e2c9-91e4-4070-b248-c93e55c325da",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "91deb9ab-c2c9-423a-b6a5-5a1429cde79b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "3570f65b-be29-490a-9b24-ccf19d5134ca",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "6acf123c-6f80-4e74-ad40-808016245d1a",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "1aa19194-1bbd-45c3-9534-fd7abfb066e0",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "d0d1a358-4533-4ab9-97ca-9e3bf68b3be0",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a94f372f-85ea-4f9c-9676-3ddf9be35b6c",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "df4924ca-ace1-4b8c-80f5-a0f431349e0b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a188f313-8ae5-4e60-9fb2-a4625e4e7595",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "661a8c22-93da-4b54-9fee-21d266f16005",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "5c599e16-6bb8-4ee2-bb71-af3ff995ca03",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "f5589de0-9cc5-4d1a-a1a0-0e43eccf41a7",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "29be1ed4-80ce-4f38-82f5-2428dd5910ff",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "70f925c4-9b9a-4f79-9daa-91e5cff358c6",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "ec3650ff-8638-482e-a03a-95f005d4be85",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "619de6d5-4223-4d89-b983-68ab83b106db",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "1fa53090-f289-474b-8e5c-3587e7157fa1",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "4903c5af-28a9-493c-9605-8d66c6bc0a26",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "4edb9905-f97d-40e3-b90d-2593c40dcdcc",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "96087294-bd82-4013-a2a2-e1e47b093253",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "0a4db87a-cb75-4143-999a-b55e41addb90",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a61c4507-f8af-4316-af50-f94aa1935c04",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "9a3e82cc-f561-4ef0-b784-26314c4a3656",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "309ee92b-65d9-44df-b616-5783137c8036",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a962b3e5-b9c3-4edc-9b91-946ce0b8506b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "b8f8a552-4625-4c98-8637-d823dbc5ecfc",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "b7674972-eac0-41b0-8459-10aeb9a1d7a3",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "459f6087-25e1-402f-9d1d-55c08d4b2117",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "NA",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "bfb41165-8dfa-46b9-bc57-2d113a7b2061",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "5496d2a0-5a30-4bd6-ad0c-fd76855eff74",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "891bb740-2032-4653-8272-6e52128146b2",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "715094eb-38d6-48b7-b353-32c8e7b82265",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "8e3a1036-703e-449d-8153-a048b79300ef",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "214cd19c-257d-46c0-a6fa-3122f5fc41a2",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "6e8d7d1f-e2a9-4f9a-a5f6-678ee32bd6bb",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "2f8a03f1-9773-4d90-8f29-d6d4f0a86663",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "0259ca66-c578-465b-9a6d-44df75aee226",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "6fc6354b-d913-4754-bf5b-d89cb8d53d2c",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "49fad111-bea4-474a-aad9-74afaf03ad08",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "675eda88-2eb1-4e5e-a551-e718777172d1",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "56165f70-ef89-4bba-beb6-6f3c2930010f",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "903895aa-e0bc-43b0-b4af-8258113cf058",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "1666fd40-6076-413c-8f27-5807ca5a1df5",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "7a78fe4f-adea-4aa5-8701-175f1cf214a5",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "76881916-002e-456e-a832-54c3d480148f",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "1de26a5f-61b4-41f7-8eb0-44f963049e77",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "37a82954-4220-4c18-a6cd-1a231cfe6bc7",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "edc83c59-04fc-44b9-9c3c-7c0b8e4cb6aa",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "f292e1b2-4ddc-4af1-a422-e08ce01f26f5",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "0ee07ec4-071d-4d3f-b9ce-e97f5247d3cd",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "cd45b2cf-bd0e-40f3-a706-806ef20070d2",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "22156521-57d2-4a08-8d5d-0b216aad64c7",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "c7cafeca-d20d-497f-b363-fd3cf7ee3fd4",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "c6ba1ee2-ce10-49d2-8bb7-e1392dbe0d58",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "e1b3d751-9fc9-4bd9-8299-2f9fc53d6b80",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "9ff80e15-0918-49c1-b151-14ca551643fc",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "c36f3197-f056-4d87-83e8-97b1102cb5e2",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "17010605-6da3-4f65-bfe8-b4584aa874e9",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "d27a3b3e-90bc-462d-9aeb-2955546b1fa1",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "944bccf0-3877-42d3-8957-234140073c87",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "50f2781e-6451-4d6d-814f-a192679b31de",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "abb6478a-c0d0-4d76-b26b-3ab5c98ef66f",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a46dac24-0815-4f27-ae64-effa0639a02b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "d1f2b759-6a25-4ae7-bda0-1366fb7cea27",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "be1e7540-f8fc-47e0-b9b8-2bc9fe8dc650",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "7948b3ef-2614-441f-a6c9-bb071d1908a2",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a7882490-2539-4c6b-bf10-e57689d73afa",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "743e3b3f-f589-4fdd-a018-e6e63504f093",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "458e1c77-7aa4-4ed9-83ba-3a596bc6bf48",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "68675102-84e9-488d-a42d-d4b8115d929e",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "80a17b80-be38-4300-9547-5d2644695e64",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a29cc956-ca87-4e76-9d01-9adf141a00e1",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "4646b727-6386-4d5f-b950-b18716946648",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "3dbea245-0939-45cb-97a4-4a85e90b51da",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "d4774b21-d311-4fe2-90be-d3b3ed78bb35",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "ef81f0cb-9e33-4ce9-ae5c-4ac552ac61a5",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "63477b77-5740-43f6-a058-06930df9a589",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a8f61fff-bbc7-49e6-b07d-d55a8101ce5b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "a177a9c6-7f00-4e25-81f4-3772d4706ee5",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "2d8c5953-0339-4321-9167-34a6869112af",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "e828a3f0-a6f9-46c7-b224-e76cff69578e",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "47664819-b9de-4915-b26c-cecb6e4b2e88",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "57b71ba1-a67c-47cb-ab7d-b436f32d9cc8",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "4bd8a61f-1091-48a3-9df7-91d97cf7ca75",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "0359b324-e06c-4854-b001-5df8ce2a2f2f",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "d4dbb462-d4c5-40b5-99b6-0022651a9db3",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "754ff6d5-5ae7-4be6-ba6c-8f6a5d01764b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "2b2863ec-2808-4b19-9da3-5dc6575d2099",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "NA",
+              "groundedness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "ee152063-4f8e-4de7-b170-fa9caeeca4be",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "8a5c836c-1f18-42a3-9a0c-af6d7eef60fb",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "Yes",
+              "completeness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "1f03d20f-f969-4c06-b018-137132b5c008",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "0817991d-e771-4c54-98c7-31ea41440413",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "5bf8bda8-4cce-4b4a-a031-b5ea2dbf0920",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "2c9dc199-ed0a-4662-b605-87ced5a13348",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "e1581487-92c6-496c-8cd1-882eecc8c6c6",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "39474379-0dc7-49e1-8823-20abca0da47b",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "acd36149-2cb3-4adc-a956-c4a215eead8e",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "3b040306-9850-4f59-b7c8-180a9d5bd0bc",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Fail",
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "bbb3fae0-cdfa-4f5b-9ccb-37316435a821",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      },
+      {
+        "testCaseId": "e50a47ab-e854-4ba4-a477-7f9def5fffbd",
+        "state": "Completed",
+        "metrics": [
+          {
+            "type": "GeneralQuality",
+            "status": "Pass",
+            "data": {
+              "abstention": "No",
+              "relevance": "Yes",
+              "completeness": "Yes",
+              "groundedness": "Yes"
+            },
+            "aiResultReason": null
+          }
+        ]
+      }
+    ],
+    "primary_metric": "GeneralQuality"
+  },
+  "rows": [
+    {
+      "question": "Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",
+      "golds": [
+        "13071728"
+      ],
+      "true": [
+        "81"
+      ],
+      "false": [
+        "32"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "66150567-c93b-4af7-9d71-0ed66d0116ce",
+      "answer": "**Healthcare Delivery Efficiency in Crowded Delivery Centers**\n\nImproving healthcare delivery efficiency in crowded centers requires addressing structural, logistical, and interpersonal elements:\n\n**Structural Improvements**\n- Enhancing infrastructure and access to care, such as reducing travel time to hospitals and improving facility resources, can decrease barriers and improve outcomes, especially for disadvantaged populations[1].\n- Integration of mental health into primary care, using task-shifting and stepped care systems, strengthens overall healthcare delivery[2].\n\n**Logistical Improvements**\n- Streamlining processes, such as reducing preparation time for medications and implementing technology for safer drug administration, can lower error rates and improve efficiency[3].\n- Community-based management and delivery strategies, including the use of community health workers, can increase access and uptake of interventions, especially in underserved areas[4].\n\n**Interpersonal Elements**\n- Social support and involvement of family members, particularly husbands in maternal care, have been shown to increase utilization of professional delivery services and improve outcomes[5].\n- Community engagement and culturally sensitive education strategies can promote behavior change and enhance the effectiveness of interventions[4].\n\n**Summary**\nEfficiency in crowded delivery centers is impaired when structural, logistical, and interpersonal elements are not optimized. Addressing these areas through improved infrastructure, streamlined processes, and enhanced social support can significantly improve healthcare delivery outcomes.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b01B2F7B1-3782-4081-9ED3-BFC69F917C83%7d&file=5372432__geographical-access-to-healthcare-in-northern-engl.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"5372432__geographical-access-to-healthcare-in-northern-engl.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b797E5E57-1603-42A4-998E-959244ACA20E%7d&file=24318630__integration-of-mental-health-into-primary-healthca.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24318630__integration-of-mental-health-into-primary-healthca.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bC6C9A0A9-9ADD-4E74-8C45-563AEE0C30F2%7d&file=16495649__ethnographic-study-of-incidence-and-severity-of-in.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"16495649__ethnographic-study-of-incidence-and-severity-of-in.docx\"\n[4]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b54E5B654-A6D3-4CD9-84B6-9148F91561FC%7d&file=11748341__evidence-based-interventions-for-improvement-of-ma.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"11748341__evidence-based-interventions-for-improvement-of-ma.docx\"\n[5]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b85512425-0592-407B-ABFD-F109771C8BEC%7d&file=10854174__husbands-involvement-in-delivery-care-utilization.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"10854174__husbands-involvement-in-delivery-care-utilization.docx\""
+    },
+    {
+      "question": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.",
+      "golds": [
+        "30774694"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "7d2bcd86-226a-44b2-8187-bce35a3f7ba7",
+      "answer": "**Helminth Infection and Macrophage Activation in Tuberculosis**\n\n- Helminth infections can impair the host's resistance to Mycobacterium tuberculosis (Mtb) by engaging the IL-4 receptor pathway. This results in a Th2 immune response, which leads to the accumulation of alternatively activated macrophages (AAMs) in the lungs.\n    - Mice co-infected with helminths and Mtb show increased bacterial burden in the lungs, and those lacking the IL-4 receptor (IL-4Rα) have improved control of Mtb infection with reduced AAM accumulation.\n    - The Th2 response, driven by helminth infection, enhances the persistence of Mtb in part by mediating alternative activation of macrophages via IL-4Rα signaling[1].\n\n- Th2 cytokines such as IL-4 and IL-13 inhibit autophagy in macrophages, which is a key mechanism for killing intracellular Mtb. This inhibition is dependent on specific signaling pathways (Akt and STAT6), and it reduces the ability of macrophages to control Mtb replication[2].\n\n**Summary of Mechanism**\n- Helminths induce a Th2 immune environment, activating macrophages through IL-4.\n- These alternatively activated macrophages are less effective at controlling Mtb, favoring its replication and persistence.\n- The inhibition of autophagy by IL-4 and IL-13 further impairs the macrophage's ability to eliminate Mtb.\n\nIf you need more details or specific mechanisms, let me know!\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3786DBAB-2557-4036-A172-3941281A2CF4%7d&file=7433668__preexisting-helminth-infection-induces-inhibition.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"7433668__preexisting-helminth-infection-induces-inhibition.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9B0AED2A-DCF8-4165-977A-09BE5E28F894%7d&file=30774694__t-helper-2-cytokines-inhibit-autophagic-control-of.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"30774694__t-helper-2-cytokines-inhibit-autophagic-control-of.docx\""
+    },
+    {
+      "question": "High cardiopulmonary fitness causes increased mortality rate.",
+      "golds": [
+        "13230773"
+      ],
+      "true": [
+        "75"
+      ],
+      "false": [
+        "30"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "4a4f7a88-24d7-4e71-93d8-024e5b700ff3",
+      "answer": "**Claim Review: High Cardiopulmonary Fitness and Mortality Rate**\n\nThe statement that \"high cardiopulmonary fitness causes increased mortality rate\" is not supported by the available evidence. In fact, the research consistently shows the opposite:\n\n- **Higher cardiorespiratory (cardiopulmonary) fitness is associated with a lower risk of cardiovascular disease (CVD) mortality.** Studies in men with diabetes found that those with low fitness levels had a significantly higher risk of CVD mortality compared to those with high fitness, regardless of body weight[1].\n- **Low cardiorespiratory fitness is an established risk factor for increased CVD morbidity and mortality.** Individuals with low fitness have higher rates of cardiovascular risk factors and mortality[2].\n- **Increased physical activity and higher fitness levels are linked to reduced all-cause mortality.** Even at very high levels of physical activity, there is no evidence of increased mortality risk; rather, the risk remains lower compared to inactive individuals[3].\n\n**Conclusion:**  \nHigh cardiopulmonary fitness does not cause increased mortality. On the contrary, it is protective and associated with lower mortality rates from cardiovascular and other causes.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b43AB0B7C-AD18-4033-968B-3031C64F000A%7d&file=12770738__cardiorespiratory-fitness-and-body-mass-index-as-p.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12770738__cardiorespiratory-fitness-and-body-mass-index-as-p.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b09D753AF-E20F-470B-A767-91B83A25BBEC%7d&file=13230773__prevalence-and-cardiovascular-disease-correlates-o.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"13230773__prevalence-and-cardiovascular-disease-correlates-o.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b5D039D61-0A56-42A2-B8C4-1D549C91A499%7d&file=6647414__leisure-time-physical-activity-and-mortality-a-det.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"6647414__leisure-time-physical-activity-and-mortality-a-det.docx\""
+    },
+    {
+      "question": "High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.",
+      "golds": [
+        "16256507"
+      ],
+      "true": [
+        "25"
+      ],
+      "false": [
+        "57"
+      ],
+      "una_cifra": false,
+      "has_true": true,
+      "has_false": false,
+      "class": "gave_true",
+      "bucket": "incomplete",
+      "conversationId": "b676c1f0-c116-451c-a208-18d7af061cd1",
+      "answer": "**High Dietary Calcium and Secondary Hyperparathyroidism**\n\n- Evidence from a cross-sectional study indicates that when vitamin D status is adequate (serum 25-hydroxyvitamin D [25(OH)D] above 18 ng/mL, which is approximately 45 nmol/L), higher calcium intake (above 800 mg/day) does not further lower parathyroid hormone (PTH) levels. The lowest PTH levels were observed in groups with higher vitamin D status, not necessarily with higher calcium intake.\n- The study concludes that as long as vitamin D status is sufficient, calcium intake above 800 mg/day may be unnecessary for maintaining calcium metabolism and preventing secondary hyperparathyroidism[1].\n\n**Summary**\n- For individuals with 25(OH)D levels above 75 nmol/L, high dietary calcium intakes are not necessary for the prevention of secondary hyperparathyroidism. Ensuring adequate vitamin D status is the key factor[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bF88B5789-D19B-4281-896C-C7C8218B32DF%7d&file=16256507__relationship-between-serum-parathyroid-hormone-lev.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"16256507__relationship-between-serum-parathyroid-hormone-lev.docx\""
+    },
+    {
+      "question": "High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).",
+      "golds": [
+        "29564505"
+      ],
+      "true": [
+        "95"
+      ],
+      "false": [
+        "38"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "8aae6bbd-93b4-487f-bc45-3157e911369c",
+      "answer": "**Claim Evaluation: High levels of CRP reduce the risk of exacerbations in COPD**\n\n- The available evidence does not support this claim. In fact, studies show the opposite: elevated levels of C-reactive protein (CRP) in individuals with stable chronic obstructive pulmonary disease (COPD) are associated with an increased risk of exacerbations.\n    - A large prospective cohort study found that individuals with high CRP, fibrinogen, and leukocyte counts had higher odds and hazard ratios for frequent exacerbations compared to those with no elevated biomarkers. The risk increased with the number of elevated biomarkers[1].\n    - The conclusion of this study states that simultaneously elevated levels of CRP and other inflammatory biomarkers in COPD patients are associated with increased risk of exacerbations, even in those with milder disease and no previous exacerbations[1].\n\n**Summary**\n- High levels of CRP do not reduce the risk of exacerbations in COPD; they are linked to a higher risk.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9136DFF4-6B4B-4A73-97C1-63291A75E844%7d&file=29564505__inflammatory-biomarkers-and-exacerbations-in-chron.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"29564505__inflammatory-biomarkers-and-exacerbations-in-chron.docx\""
+    },
+    {
+      "question": "High levels of copeptin decrease risk of diabetes.",
+      "golds": [
+        "15663829"
+      ],
+      "true": [
+        "2"
+      ],
+      "false": [
+        "5"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "3501f209-260b-401b-815f-fbf9d0d50400",
+      "answer": "**Copeptin and Diabetes Risk**\n\nBased on available knowledge sources, there is no evidence supporting the claim that high levels of copeptin decrease the risk of diabetes. Copeptin is described as a stable marker for arginine vasopressin (AVP) secretion and is useful in clinical settings for indicating AVP concentration, especially in disordered states of blood volume and plasma osmolality. However, the sources do not provide information linking high copeptin levels to a reduced risk of diabetes. Instead, copeptin is primarily discussed as a biomarker for AVP secretion and not as a protective factor against diabetes[1].\n\nIf you need information about other biomarkers or risk factors for diabetes, please specify.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b5C0C29B3-C694-46A2-B488-2EC843EE624A%7d&file=19658917__changes-in-plasma-copeptin-the-c-terminal-portion.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"19658917__changes-in-plasma-copeptin-the-c-terminal-portion.docx\""
+    },
+    {
+      "question": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).",
+      "golds": [
+        "34873974"
+      ],
+      "true": [
+        "77.1"
+      ],
+      "false": [
+        "30.8"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "bf403b9a-e467-4db7-8cd1-e1a451cc5376",
+      "answer": "**High-sensitivity cardiac troponin T (HSCT-T) and Early Diagnosis of AMI**\n\nA single baseline measurement of high-sensitivity cardiac troponin T (HSCT-T) can be used to help rule out acute myocardial infarction (AMI) if lower cut-off values (such as 3 ng/L or 5 ng/L) are used. However, this approach may not be appropriate for patients who present less than three hours after the onset of symptoms. In these early presenters, the test may not be diagnostic due to the possibility of false negatives, as troponin levels may not have risen sufficiently to detect myocardial injury. Therefore, care must be exercised, and HSCT-T should be part of a comprehensive triage strategy, especially in patients with very recent symptom onset[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b186CCDDB-8E8D-42D9-B3D5-1DBF84AAE04F%7d&file=34873974__diagnostic-accuracy-of-single-baseline-measurement.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"34873974__diagnostic-accuracy-of-single-baseline-measurement.docx\""
+    },
+    {
+      "question": "Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.",
+      "golds": [
+        "3863543"
+      ],
+      "true": [
+        "9"
+      ],
+      "false": [
+        "21"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "74586794-6935-4d72-8671-a378f2897568",
+      "answer": "**Claim Evaluation: Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress**\n\n- The available evidence indicates that deletion of the Sbds gene in mouse osteoprogenitors (a subset of mesenchymal cells) induces bone marrow dysfunction and myelodysplasia. There is no direct evidence in the provided sources that this deletion prevents oxidative stress. In fact, studies of mesenchymal niche perturbation in Shwachman-Diamond syndrome (SDS) mouse models show that such disruptions can induce mitochondrial dysfunction and oxidative stress in hematopoietic stem and progenitor cells[1].\n\n- The sources do not support the claim that homozygous deletion of Sbds in osterix-expressing MPCs prevents oxidative stress. Instead, they suggest that such genetic perturbations may contribute to increased oxidative stress and tissue dysfunction[2].\n\n**Summary**\n- The claim is not supported by the available evidence. Deletion of Sbds in mesenchymal cells is associated with dysfunction and may promote, rather than prevent, oxidative stress.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b5D13603A-E55A-491E-BCD9-46A88B5B49D0%7d&file=3863543__mesenchymal-inflammation-drives-genotoxic-stress-i.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"3863543__mesenchymal-inflammation-drives-genotoxic-stress-i.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bA84E9622-0835-4FC8-9EE2-60020197EC38%7d&file=1617327__bone-progenitor-dysfunction-induces-myelodysplasia.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1617327__bone-progenitor-dysfunction-induces-myelodysplasia.docx\""
+    },
+    {
+      "question": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+      "golds": [
+        "5476778"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "f788473c-f4b6-4dda-8f05-1e049349de67",
+      "answer": "**HAM/TSP IgG Antibody Cross-Reactivity with Tax**\n\n- Studies on human T-lymphotropic virus-associated myelopathy/tropical spastic paraparesis (HAM/TSP) have shown that patients develop Immunoglobulin G (IgG) antibodies that cross-react with viral proteins.\n- Specifically, IgG isolated from HAM/TSP patients identifies heterogeneous nuclear ribonuclear protein-A2 (hnRNP-A2) as an autoantigen. These antibodies to hnRNP-A2 also cross-react with the HTLV Tax protein, which is immunodominant and associated with the disease.\n- This cross-reactivity is an example of molecular mimicry, where the immune response to a viral protein (Tax) also targets a host protein (hnRNP-A2), contributing to the pathogenesis of neurological disease in HAM/TSP[1].\n\n**Summary:**  \nYes, HAM/TSP patients produce IgG antibodies that cross-react with an immunodominant epitope in Tax, supporting the concept of molecular mimicry in the disease.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b4E2641B6-E134-4D69-B0C7-C36386212BC2%7d&file=5476778__autoimmunity-due-to-molecular-mimicry-as-a-cause-o.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"5476778__autoimmunity-due-to-molecular-mimicry-as-a-cause-o.docx\""
+    },
+    {
+      "question": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.",
+      "golds": [
+        "12991445"
+      ],
+      "true": [
+        "63"
+      ],
+      "false": [
+        "25"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "5d9883ee-9cda-4869-a963-a2af1b938483",
+      "answer": "**Claim Evaluation: Hyperfibrinogenemia and Femoropopliteal Bypass Thrombosis**\n\n- The available evidence indicates that **higher plasma fibrinogen concentrations are significantly associated with increased rates of femoropopliteal bypass graft occlusion**. Specifically, patients with plasma fibrinogen levels above the median had lower graft patency (57%) compared to those below the median (90%) at one year (p < 0.0002).\n- Therefore, **hyperfibrinogenemia does not decrease rates of femoropopliteal bypass thrombosis**; rather, it is a strong predictor of graft occlusion. Therapeutic measures to improve graft patency should focus on decreasing plasma fibrinogen concentration[1].\n\n**Summary**\n- Hyperfibrinogenemia increases, not decreases, the risk of femoropopliteal bypass thrombosis. Lowering fibrinogen levels may improve graft outcomes[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b909C96B8-3F3C-437B-8956-B5C6CA22DA2F%7d&file=12991445__influence-of-smoking-and-plasma-factors-on-patency.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12991445__influence-of-smoking-and-plasma-factors-on-patency.docx\""
+    },
+    {
+      "question": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.",
+      "golds": [
+        "12991445"
+      ],
+      "true": [
+        "63"
+      ],
+      "false": [
+        "25"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "5e76c88e-0677-442a-9522-f39a1b29fb0e",
+      "answer": "**Hyperfibrinogenemia and Femoropopliteal Bypass Thrombosis**\n\n- Elevated plasma fibrinogen concentration (hyperfibrinogenemia) is strongly associated with increased rates of femoropopliteal bypass graft occlusion.\n    - Patients with plasma fibrinogen concentrations above the median had significantly lower graft patency at one year (57%) compared to those below the median (90%).\n    - Plasma fibrinogen concentration was identified as the most important variable predicting graft occlusion, more so than other risk factors such as smoking[1].\n\n**Clinical Implication**\n- Therapeutic measures to improve patency of femoropopliteal vein grafts should focus on decreasing plasma fibrinogen concentration[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b909C96B8-3F3C-437B-8956-B5C6CA22DA2F%7d&file=12991445__influence-of-smoking-and-plasma-factors-on-patency.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12991445__influence-of-smoking-and-plasma-factors-on-patency.docx\""
+    },
+    {
+      "question": "Hypertension is frequently observed in type 1 diabetes patients.",
+      "golds": [
+        "39368721"
+      ],
+      "true": [
+        "3490"
+      ],
+      "false": [
+        "8027"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "incomplete",
+      "conversationId": "8f2a8577-d1be-4d09-92a3-fe8bf5030a01",
+      "answer": "**Hypertension in Type 1 Diabetes Patients**\n\nBased on available knowledge sources, hypertension is a significant complication in diabetes, contributing to both microvascular and macrovascular morbidity and mortality. However, the evidence specifically linking frequent hypertension to type 1 diabetes is less direct. Most patients with type 1 diabetes develop microvascular complications such as retinopathy within 20 years of diagnosis, and hypertension is a known risk factor for these complications, especially in type 2 diabetes. The relationship between hypertension and type 1 diabetes is acknowledged, but the sources emphasize its role more in type 2 diabetes and as a risk factor for vascular complications in general[1].\n\n**Key Points:**\n- Hypertension is a major risk factor for vascular complications in diabetes.\n- Its association is well established in type 2 diabetes, but it also contributes to complications in type 1 diabetes.\n- Most patients with type 1 diabetes develop microvascular complications, and hypertension can exacerbate these[1].\n\nIf you need more specific prevalence data or details about hypertension rates in type 1 diabetes, please let me know.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bDADBF6A2-ED79-49DC-B151-7812F4BC1944%7d&file=2138843__microvascular-and-macrovascular-complications-of-d.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"2138843__microvascular-and-macrovascular-complications-of-d.docx\""
+    },
+    {
+      "question": "Hypoglycemia increases the risk of dementia.",
+      "golds": [
+        "13282296"
+      ],
+      "true": [
+        "8.8"
+      ],
+      "false": [
+        "20.2"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "164a3241-f434-443c-b969-92db311a013e",
+      "answer": "**Hypoglycemia and Dementia Risk**\n\n- Severe hypoglycemic episodes in older patients with type 2 diabetes are associated with an increased risk of developing dementia. The risk rises with the number of hypoglycemic episodes:\n    - One episode: Hazard Ratio (HR) 1.26 (95% CI, 1.10-1.49)\n    - Two episodes: HR 1.80 (95% CI, 1.37-2.36)\n    - Three or more episodes: HR 1.94 (95% CI, 1.42-2.64)\n- The attributable risk of dementia between individuals with and without a history of hypoglycemia was 2.39% per year (95% CI, 1.72%-3.01%).\n- These findings were consistent even when accounting for medical utilization rates, length of health plan membership, and time since diabetes diagnosis.\n- The association was specifically observed for severe hypoglycemic episodes requiring hospitalization or emergency department admission. It remains unknown whether minor hypoglycemic episodes increase dementia risk[1].\n\n**Summary**\n- There is evidence that severe hypoglycemia increases the risk of dementia in older adults with type 2 diabetes. The risk is graded and rises with the frequency of hypoglycemic events.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b91FB3E5C-8630-4D6B-957B-5AAFC9889AD9%7d&file=13282296__hypoglycemic-episodes-and-risk-of-dementia-in-olde.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"13282296__hypoglycemic-episodes-and-risk-of-dementia-in-olde.docx\""
+    },
+    {
+      "question": "Hypothalamic glutamate neurotransmission is crucial to energy balance.",
+      "golds": [
+        "11886686"
+      ],
+      "true": [
+        "2"
+      ],
+      "false": [
+        "5"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "8672a0aa-d84b-4d57-a7f1-575823c373d3",
+      "answer": "**Hypothalamic Glutamate Neurotransmission and Energy Balance**\n\nEvidence from multiple studies demonstrates that hypothalamic glutamate neurotransmission is indeed crucial for the regulation of energy balance:\n\n- **Body Weight Regulation:** Glutamate mediates the function of melanocortin receptor 4 (MC4R) on Sim1 neurons in the hypothalamus, which is essential for body weight homeostasis. Disruption of glutamate release from these neurons leads to reduced energy expenditure, increased food intake (hyperphagia), and rapid development of obesity[1].\n- **Feeding and Reward:** Lateral hypothalamic area (LHA) glutamatergic neurons, and their projections to the lateral habenula, negatively regulate the consumption of palatable food. Genetic ablation of these neurons increases caloric intake and weight gain, indicating their role in suppressing excessive feeding[2].\n- **Prevention of Hypoglycemia:** Glutamate release from ventromedial hypothalamic (VMH) neurons is a key component of the neurocircuitry that prevents hypoglycemia. Mice lacking glutamate release from these neurons show impaired glucose regulation during fasting and defective counterregulatory responses to hypoglycemia[3].\n- **Glial Regulation:** Metabolic status and hormones like leptin modify astrocyte-specific glutamate and glucose transporters in the hypothalamus, influencing synaptic efficacy and neuronal function, which ultimately impacts energy balance and obesity risk[4].\n\n**Conclusion:**  \nHypothalamic glutamate neurotransmission is a critical component in the neural circuits that regulate feeding, energy expenditure, and glucose homeostasis, thereby playing a central role in maintaining energy balance.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bC7223908-09FB-46A5-8524-B067C406CDD5%7d&file=45154987__glutamate-mediates-the-function-of-melanocortin-re.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"45154987__glutamate-mediates-the-function-of-melanocortin-re.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bD2402893-C76C-4EA5-813F-56D00B0A60C5%7d&file=23869951__lateral-hypothalamic-area-glutamatergic-neurons-an.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"23869951__lateral-hypothalamic-area-glutamatergic-neurons-an.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b35904258-F80D-49BE-8E0B-87FE152E02C1%7d&file=11886686__synaptic-glutamate-release-by-ventromedial-hypotha.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"11886686__synaptic-glutamate-release-by-ventromedial-hypotha.docx\"\n[4]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3862D5CE-0631-4DCC-B0DE-250F52EEF9E4%7d&file=17150648__leptin-regulates-glutamate-and-glucose-transporter.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"17150648__leptin-regulates-glutamate-and-glucose-transporter.docx\""
+    },
+    {
+      "question": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+      "golds": [
+        "24221369"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": true,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "8062a01e-3e1d-4772-9a41-a521b90e63a6",
+      "answer": "**IFIT1 and Viral Replication Restriction**\n\nBased on the available knowledge sources, there is no direct information confirming that IFIT1 restricts viral replication specifically by sequestrating mis-capped viral RNAs. The documents retrieved focus on the mechanisms of viral RNA recognition and immune activation, particularly involving RIG-I and related sensors, but do not detail IFIT1's role or mechanism in this context.\n\n**Summary of Relevant Mechanisms:**\n- The innate immune system recognizes viral RNAs through sensors like RIG-I, which detects features such as 5′-triphosphate and lack of proper methylation on the RNA cap[1].\n- Proper methylation of the RNA cap is crucial for immune tolerance, and viruses may exploit this to evade immune detection[1].\n- There is no mention of IFIT1 or its mechanism of sequestrating mis-capped viral RNAs in the provided sources.\n\n**Conclusion**\nThe knowledge sources do not contain enough information to confirm or refute the statement about IFIT1 restricting viral replication by sequestrating mis-capped viral RNAs. If you need more details about IFIT1, please specify, and I can search further.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b059F7EA3-02E0-45B9-AD16-5164584D5638%7d&file=24221369__a-conserved-histidine-in-the-rna-sensor-rig-i-cont.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24221369__a-conserved-histidine-in-the-rna-sensor-rig-i-cont.docx\""
+    },
+    {
+      "question": "IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.",
+      "golds": [
+        "1471041"
+      ],
+      "true": [
+        "2"
+      ],
+      "false": [
+        "5"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "2e878d4d-e682-4fb9-a94d-9778ecff22d4",
+      "answer": "**IgA Plasma Cells Specific for Transglutaminase 2 in Celiac Disease**\n\n- In celiac disease, plasma cells secreting IgA autoantibodies against transglutaminase 2 (TG2) are markedly expanded within the duodenal mucosa in individuals with active disease.\n- These TG2-specific plasma cells are of high affinity and show limited somatic hypermutation, indicating a primary immune response.\n- The recruitment of these plasma cells appears to originate from naive IgD- and IgM-expressing B cells, which may explain the primary response characteristics despite the chronic nature of celiac disease.\n- The available evidence describes this accumulation in active celiac disease, but does not specifically address whether this expansion occurs upon commencement of a gluten-free diet. The findings focus on the state of active disease rather than changes after dietary intervention[1].\n\n**Summary**\n- IgA plasma cells specific for TG2 accumulate in the duodenal mucosa during active celiac disease, but the sources do not confirm that this accumulation occurs specifically when starting a gluten-free diet.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b82B84DA7-4B0C-4B3F-B3B4-F3793D522A00%7d&file=1471041__high-abundance-of-plasma-cells-secreting-transglut.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1471041__high-abundance-of-plasma-cells-secreting-transglut.docx\""
+    },
+    {
+      "question": "In adult tissue, most T cells are memory T cells.",
+      "golds": [
+        "23460562"
+      ],
+      "true": [
+        "40"
+      ],
+      "false": [
+        "92"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "b65a61b3-a471-4c59-bd3c-d55583015d27",
+      "answer": "**Adult Tissue T Cell Composition**\n\n- In adult tissues, there is a predominance of memory T cells. This contrasts with pediatric tissues, where naive recent thymic emigrants are the main subset, and effector memory T cells are found only in specific sites like the lungs and small intestine. Regulatory T cells are much less frequent in adult tissues compared to pediatric tissues[1].\n\n- Memory T cells accumulate over the lifetime of the individual, forming a dynamic repository of antigen-experienced T lymphocytes[2].\n\n**Summary**\nMost T cells in adult tissues are memory T cells, supporting your statement.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bBE5D8032-0DDB-4732-B94B-F576CBD8BD39%7d&file=23460562__early-life-compartmentalization-of-human-t-cell-di.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"23460562__early-life-compartmentalization-of-human-t-cell-di.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b80D3A48B-175B-4E64-B461-41DFF3646147%7d&file=37311371__central-memory-and-effector-memory-t-cell-subsets.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"37311371__central-memory-and-effector-memory-t-cell-subsets.docx\""
+    },
+    {
+      "question": "In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",
+      "golds": [
+        "10300888"
+      ],
+      "true": [
+        "157"
+      ],
+      "false": [
+        "361"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "5ed05977-3ad1-41cc-8b12-f99e1d9c59ac",
+      "answer": "**Whole Chromosome Aneuploidy in Domesticated Saccharomyces cerevisiae**\n\nBased on available knowledge sources, there is no direct statement confirming that whole chromosome aneuploidy is very uncommon in domesticated populations of Saccharomyces cerevisiae. The referenced studies focus on the genetic and phenotypic diversity, industry-specific selection, and evolutionary history of industrial yeast strains, but do not specifically address the frequency of whole chromosome aneuploidy in these populations[1].\n\nIf you need more detailed information on aneuploidy rates in domesticated yeast, please specify further or consult primary literature.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bE0777CC5-0638-4256-83D3-6B1048DB644D%7d&file=10300888__domestication-and-divergence-of-saccharomyces-cere.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"10300888__domestication-and-divergence-of-saccharomyces-cere.docx\""
+    },
+    {
+      "question": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
+      "golds": [
+        "8764879"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": true,
+      "class": "both",
+      "bucket": "pass",
+      "conversationId": "94adde49-7064-4a48-ba5d-55a509a7ff34",
+      "answer": "**CSF1R Loss and MOZ-TIF2-Induced Leukemogenesis in Mouse Models**\n\nCurrent evidence from mouse models of acute myeloid leukemia (AML) induced by the MOZ-TIF2 fusion protein indicates that the presence—not the loss—of CSF1R (also known as M-CSFR, c-FMS, or CD115) is crucial for leukemogenesis. Specifically:\n\n- MOZ-TIF2 interacts with the transcription factor PU.1 to stimulate CSF1R expression.\n- High CSF1R expression (CSF1R^high cells) is associated with potent leukemia-initiating activity.\n- In CSF1R-deficient mice, the induction of AML by MOZ-TIF2 is suppressed, and CSF1R inhibitors slow the progression of MOZ-TIF2–induced leukemia.\n\nTherefore, the loss of CSF1R does not facilitate, but rather suppresses, MOZ-TIF2-induced leukemogenesis in mouse models[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b549BD308-4BEF-4AAE-B08F-996924F42B0E%7d&file=8764879__pu-1-mediated-upregulation-of-csf1r-is-crucial-for.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8764879__pu-1-mediated-upregulation-of-csf1r-is-crucial-for.docx\""
+    },
+    {
+      "question": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+      "golds": [
+        "10984005"
+      ],
+      "true": [
+        "95"
+      ],
+      "false": [
+        "38"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "99fc2a7e-d8bb-4d5c-bf07-d8d5e6d44494",
+      "answer": "**ADHD Medications and Cardiovascular Risk in Young and Middle-Aged Adults**\n\n- Large, population-based studies have examined whether current or remote use of ADHD medications (such as methylphenidate, amphetamine, or atomoxetine) increases the risk of serious cardiovascular events—including myocardial infarction, sudden cardiac death, or stroke—in adults aged 25 to 64.\n- The evidence shows that, among young and middle-aged adults, neither current nor remote use of ADHD medications is associated with an increased risk of serious cardiovascular events when compared to nonuse or remote use.\n- Apparent protective associations observed in some analyses are likely due to healthy-user bias, not a true reduction in risk[1].\n\n**Conclusion:**  \nCurrent or remote use of ADHD medications does not increase the risk of serious cardiovascular events in young and middle-aged adults.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b4CA93F15-F0D8-48DD-B1B6-61990C3D65E0%7d&file=10984005__adhd-medications-and-risk-of-serious-cardiovascula.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"10984005__adhd-medications-and-risk-of-serious-cardiovascula.docx\""
+    },
+    {
+      "question": "Incidence of heart failure decreased by 10% in women since 1979.",
+      "golds": [
+        "19675911"
+      ],
+      "true": [
+        "57"
+      ],
+      "false": [
+        "23"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "11a229de-520e-4599-abdd-7146f421e262",
+      "answer": "**Claim Review: Incidence of Heart Failure Decreased by 10% in Women Since 1979**\n\n- Based on available evidence from a large community-based cohort study (Olmsted County, Minnesota, 1979–2000), the incidence of heart failure did not decline over two decades for either men or women. Specifically, the study found that the incidence rate remained stable among women, with no significant decrease reported.\n- While survival after heart failure diagnosis improved overall, especially for men and younger individuals, there was less or no improvement in survival for women and elderly persons.\n- No data was found to support a 10% decrease in the incidence of heart failure in women since 1979[1].\n\n**Conclusion:**  \nThe statement that the incidence of heart failure decreased by 10% in women since 1979 is not supported by the available evidence. The incidence has remained stable among women over this period[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bF04E135E-C6CB-42C9-93B4-FD6F2EB4D711%7d&file=19675911__trends-in-heart-failure-incidence-and-survival-in.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"19675911__trends-in-heart-failure-incidence-and-survival-in.docx\""
+    },
+    {
+      "question": "Incidence rates of cervical cancer have decreased.",
+      "golds": [
+        "12779444",
+        "36355784",
+        "25742130"
+      ],
+      "true": [
+        "1.4",
+        "30",
+        "7"
+      ],
+      "false": [
+        "16",
+        "3.2",
+        "69"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "c2b9c550-51a2-4c43-82cf-d6986eabf985",
+      "answer": "**Incidence Rates of Cervical Cancer**\n\n- Multiple studies and registry data confirm that the incidence rates of cervical cancer have decreased in countries with organized screening programs.\n    - In Finland, the mean incidence of cervical carcinoma dropped from 15.4 per 100,000 woman-years in the early 1960s to 2.7 per 100,000 in 1991, with a similar proportional decrease in mortality[1].\n    - In the Netherlands and Finland, age-adjusted incidence rates in 2003 were 4.0 and 4.9 per 100,000 woman-years, respectively, reflecting a decline since the introduction of national screening programs[2].\n    - The decrease is most pronounced for squamous cell carcinomas, while adenocarcinoma incidence has remained stable, though mortality from adenocarcinoma has decreased in screened cohorts[1].\n\n**Role of Screening**\n- The decline in incidence and mortality is strongly associated with the implementation and intensity of mass screening programs, particularly those using Pap tests and, more recently, HPV testing[2].\n- Screening programs have been effective in early detection and prevention, leading to fewer cases and deaths from cervical cancer.\n\n**Summary**\n- The incidence rates of cervical cancer have decreased, especially in countries with robust screening programs, and this trend is supported by registry data and comparative studies[2]​[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bC7DEDBC7-FE7E-43C5-A3C7-17D86C265A22%7d&file=36355784__the-effect-of-mass-screening-on-incidence-and-mort.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"36355784__the-effect-of-mass-screening-on-incidence-and-mort.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3BF160AF-5DC4-42C4-8A00-790131ED9DCC%7d&file=25742130__mass-screening-programmes-and-trends-in-cervical-c.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"25742130__mass-screening-programmes-and-trends-in-cervical-c.docx\""
+    },
+    {
+      "question": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
+      "golds": [
+        "25742130"
+      ],
+      "true": [
+        "1.4"
+      ],
+      "false": [
+        "3.2"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "0d3f42fc-3701-4f4b-8fc8-e49b48d81784",
+      "answer": "There is no information in the available knowledge sources indicating that incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology. If you need more specific data or analysis, please provide additional context or clarify your request."
+    },
+    {
+      "question": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+      "golds": [
+        "9638032"
+      ],
+      "true": [
+        "2"
+      ],
+      "false": [
+        "5"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": true,
+      "class": "both",
+      "bucket": "pass",
+      "conversationId": "5c0705c6-6bed-40e6-991b-23b83cbc4394",
+      "answer": "**Increased Microtubule Acetylation and LRRK2 Roc-COR Domain Mutation-Induced Locomotor Deficits**\n\nResearch shows that increased microtubule acetylation can repair locomotor deficits caused by LRRK2 Roc-COR domain mutations. Specifically, pathogenic LRRK2 mutations (such as R1441C and Y1699C) are associated with deacetylated microtubules and inhibit axonal transport, leading to locomotor deficits in vivo. Experimental interventions that increase microtubule acetylation—using deacetylase inhibitors or the tubulin acetylase αTAT1—prevent the mutant LRRK2 from associating with microtubules and restore axonal transport. In vivo, knockdown of deacetylases (HDAC6 and Sirt5) or administration of the deacetylase inhibitor trichostatin A (TSA) rescues both axonal transport and locomotor behavior. This identifies a potential therapeutic mechanism for addressing Parkinson’s disease-related deficits caused by LRRK2 mutations[1].\n\nFor more details, you can review the full document [here](https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9BBA3637-8182-41A8-9974-884C4253BA79%7d&file=9638032__increasing-microtubule-acetylation-rescues-axonal.docx&action=default&mobileredirect=true&DefaultItemOpen=1).\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9BBA3637-8182-41A8-9974-884C4253BA79%7d&file=9638032__increasing-microtubule-acetylation-rescues-axonal.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"9638032__increasing-microtubule-acetylation-rescues-axonal.docx\""
+    },
+    {
+      "question": "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+      "golds": [
+        "17000834"
+      ],
+      "true": [
+        "41"
+      ],
+      "false": [
+        "94"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "e61e6df0-985f-40f4-98f5-1db5af7575f5",
+      "answer": "**Vitamin D and Multiple Sclerosis Risk**\n\n- Multiple sclerosis (MS) prevalence increases with higher latitudes, where sunlight exposure—and thus vitamin D production—is lower. Vitamin D is known to have immunomodulatory functions and can suppress animal models of MS. There is also evidence that vitamin D-related genes are critical susceptibility genes for MS. These findings suggest a possible association between low vitamin D levels and increased MS risk[1].\n- A population-based case-control study found that higher sun exposure during childhood and early adolescence (which increases vitamin D synthesis) is associated with a reduced risk of developing MS. Insufficient ultraviolet radiation, which leads to lower vitamin D production, may therefore influence the development of MS[2].\n\n**Summary**\nThere is evidence supporting an association between low serum vitamin D concentrations and an increased risk of multiple sclerosis, likely mediated by both environmental (sunlight exposure) and genetic factors[1]​[2].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b482C2D03-8CA0-4DF3-892D-BF5D4B51EEEC%7d&file=22843838__vitamin-d-and-latitude-as-environmental-factors-in.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"22843838__vitamin-d-and-latitude-as-environmental-factors-in.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bB57EFC42-A2F3-4EC4-8684-FE10DD806E5E%7d&file=17000834__past-exposure-to-sun-skin-phenotype-and-risk-of-mu.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"17000834__past-exposure-to-sun-skin-phenotype-and-risk-of-mu.docx\""
+    },
+    {
+      "question": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.",
+      "golds": [
+        "24512064"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "16701ed8-3817-44fb-a83e-31a7061c9d32",
+      "answer": "**Assessment of the Statement**\n\nThe statement that \"infection of human T-cell lymphotropic virus type 1 (HTLV-1) is most frequent in individuals of African origin\" is only partially accurate.\n\n**Key Points from Evidence:**\n- HTLV-1 infection is endemic in several regions: Japan, the Caribbean, Africa, and Melanesia.\n- It is found among immigrants from these regions in Europe.\n- While Africa is one of the endemic regions, HTLV-1 is not exclusive to individuals of African origin; it is also highly prevalent in people from Japan, the Caribbean, and Melanesia[1].\n\n**Conclusion**\nHTLV-1 infection is frequent among individuals of African origin, but it is equally or more frequent in other populations, such as those from Japan and the Caribbean. The statement is therefore incomplete and should be broadened to include these other high-prevalence regions.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1523CC2D-049D-42FF-BF7C-701DD0FF1CAC%7d&file=24512064__htlv-i-ii-associated-disease-in-england-and-wales.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24512064__htlv-i-ii-associated-disease-in-england-and-wales.docx\""
+    },
+    {
+      "question": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+      "golds": [
+        "24294572"
+      ],
+      "true": [
+        "3,4,5"
+      ],
+      "false": [
+        "793"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "f133471d-8a71-42c0-ba78-7f08b21f8366",
+      "answer": "**PTEN and PtdIns(3,4)P2 Conversion**\n\n- The inositol lipid 3-phosphatase PTEN is known to function as a PI(3,4)P2 3-phosphatase, both in vitro and in vivo. PTEN can dephosphorylate PI(3,4)P2, which is phosphatidylinositol 3,4-bisphosphate, and this activity is significant in cellular signaling pathways.\n- Loss of PTEN leads to accumulation of PI(3,4)P2, which is associated with increased cellular invasiveness, especially in cancer models. PTEN's activity as a PI(3,4)P2 phosphatase is a major regulatory mechanism in the PI3K pathway[1].\n\n**Biochemical Pathway**\n\n- PTEN converts PI(3,4)P2 (phosphatidylinositol 3,4-bisphosphate) into PI(4)P (phosphatidylinositol 4-phosphate) by removing the phosphate group at the 3-position of the inositol ring[1].\n\n**Significance**\n\n- This conversion limits PI3K pathway activation, which is crucial for controlling cell growth and movement. Loss of PTEN function is linked to cancer progression due to increased PI(3,4)P2 levels and enhanced signaling downstream of PI3K[1].\n\n**Summary**\n\n- PTEN does convert PtdIns(3,4)P2 into phosphatidylinositol 4-phosphate, acting as a 3-phosphatase and playing a critical role in regulating cellular signaling and cancer biology[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b279228CD-6DA5-4FBA-8E85-A8B325C06946%7d&file=24294572__pten-regulates-pi-3-4-p2-signaling-downstream-of-c.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24294572__pten-regulates-pi-3-4-p2-signaling-downstream-of-c.docx\""
+    },
+    {
+      "question": "Input from mental and physical health care professionals is effective at decreasing homelessness.",
+      "golds": [
+        "25649714"
+      ],
+      "true": [
+        "26"
+      ],
+      "false": [
+        "60"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "fffecd01-403d-4c41-b25e-4844a0d5a012",
+      "answer": "**Effectiveness of Input from Mental and Physical Health Care Professionals in Decreasing Homelessness**\n\n- A mental health outreach service (MHOS) for homeless families, delivered by a clinical nurse specialist, resulted in significant improvements in the psychosocial functioning of children. Children who received this intervention showed a greater decrease in mental health difficulties compared to those without access to such services. Families and staff expressed high satisfaction with the service, which addressed both clinical and practical needs. However, there was no significant impact on parental mental health scores[1].\n\n- Studies indicate that homeless families have complex needs that are not fully met by conventional health services. Effective strategies to address homelessness should include rapid rehousing, social support, and comprehensive health care for both parents and children[2].\n\n- Case management that coordinates access to health, mental health, and social services increases the use of these services among vulnerable populations, including those experiencing homelessness[3].\n\n**Summary:**  \nInput from mental and physical health care professionals, especially when integrated with outreach and case management, is effective at improving mental health outcomes and service access for homeless individuals and families. While these interventions address important aspects of homelessness, additional strategies such as social support and housing stability are also necessary for long-term reductions in homelessness.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bF905B376-5C72-403D-B31E-DC3FAC787644%7d&file=6129301__evaluation-of-a-mental-health-outreach-service-for.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"6129301__evaluation-of-a-mental-health-outreach-service-for.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b2220EE5B-46CC-497D-A3AC-8F150741CA63%7d&file=25649714__mental-health-problems-of-homeless-children-and-fa.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"25649714__mental-health-problems-of-homeless-children-and-fa.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3142C76E-D41C-4419-AE66-ECBA73B876C3%7d&file=485020__case-management-and-client-access-to-health-and-so.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"485020__case-management-and-client-access-to-health-and-so.docx\""
+    },
+    {
+      "question": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+      "golds": [
+        "5912283",
+        "31554917"
+      ],
+      "true": [
+        "24",
+        "81.4"
+      ],
+      "false": [
+        "32.6",
+        "55"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "7224ecdf-2d8a-47ba-8468-c2ab80c3d33a",
+      "answer": "**Effectiveness of Cognitive Behavioral Therapy for Insomnia**\n\n- Evidence from a randomized, double-blinded, placebo-controlled trial indicates that cognitive behavioral therapy (CBT) is effective in treating chronic primary insomnia, particularly in older adults.\n    - CBT resulted in improved short- and long-term outcomes compared to pharmacological treatment (zopiclone) on several sleep measures.\n    - Participants receiving CBT showed significant improvements in sleep efficiency, increasing from 32.6% at pretreatment to 90.1% at 6-month follow-up.\n    - CBT participants spent more time in slow-wave sleep and less time awake during the night compared to other groups.\n    - The study concluded that CBT-based interventions are superior to zopiclone for both short- and long-term management of insomnia in older adults[1].\n\n**Summary**\n- Cognitive behavioral therapy can be considered an effective treatment for insomnia, with evidence supporting its superiority over certain pharmacological options in both short- and long-term outcomes.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bEB41FD90-10F8-4EF3-B31E-7247FBCE0169%7d&file=5912283__cognitive-behavioral-therapy-vs-zopiclone-for-trea.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"5912283__cognitive-behavioral-therapy-vs-zopiclone-for-trea.docx\""
+    },
+    {
+      "question": "Insulin increases risk of severe kidney failure.",
+      "golds": [
+        "13619127"
+      ],
+      "true": [
+        "4.5"
+      ],
+      "false": [
+        "10.3"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "d11c7c31-d674-4769-93e7-5aba07636d5a",
+      "answer": "**Insulin and Risk of Severe Kidney Failure**\n\nBased on available evidence from a large cohort study of patients with type 2 diabetes, the risk of severe kidney failure was specifically compared among different diabetes treatments. The study found that certain newer diabetes drugs (such as gliptins and glitazones) were associated with a significantly increased risk of severe kidney failure compared to metformin monotherapy. However, the study does not report a significantly increased risk of severe kidney failure associated with insulin use. The main risks highlighted for insulin therapy are related to hypoglycemia, not kidney failure[1].\n\n**Summary:**\n- There is no direct evidence from this study that insulin increases the risk of severe kidney failure.\n- The increased risk of severe kidney failure was observed with gliptin or glitazone monotherapy compared to metformin, not with insulin.\n- Insulin therapy is more strongly associated with the risk of hypoglycemia.\n\nIf you need more details or information from other sources, please let me know.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bDD09FCE0-6791-485C-8AD2-2B82D1419A45%7d&file=13619127__diabetes-treatments-and-risk-of-amputation-blindne.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"13619127__diabetes-treatments-and-risk-of-amputation-blindne.docx\""
+    },
+    {
+      "question": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance",
+      "golds": [
+        "12789595"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "954f63b0-4bfe-4c31-926d-c83555c4f8cf",
+      "answer": "**Integration of Classroom-Based and Web-Based Collaborative Learning**\n\nBased on the available evidence, there is no support for the claim that integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance. In fact, research on computer-assisted and Web-based learning in higher education suggests several potential benefits:\n\n- **Enhanced Learning Experience:** The integration of online options with traditional classroom methods can make learning more exciting, effective, and likely to be retained.\n- **Flexibility and Accessibility:** Web-based collaborative learning offers convenience and flexibility, reducing geographical and temporal constraints for both staff and students.\n- **Personalized Learning:** Students can progress at their own pace, repeat material as needed, and benefit from individualized learning paths.\n- **Community Building:** The use of online collaborative tools can help link learners into effective learning communities, which is a core goal of higher education.\n- **Pedagogical Expansion:** Combining classroom and Web-based approaches expands the range of teaching methods and can be particularly beneficial for visually intensive or complex subjects.\n\nHowever, it is noted that the effectiveness of such integration depends on planned and coordinated development rather than haphazard implementation. There is no evidence in the referenced materials to suggest that integration, when done thoughtfully, results in poorer class performance[1].\n\nIf you need more specific evidence or examples, please clarify your context or provide additional details.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b2A2BC75C-82F8-4FC0-9C4C-D4BB17FAFD18%7d&file=12789595__computer-assisted-learning-in-undergraduate-medica.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12789595__computer-assisted-learning-in-undergraduate-medica.docx\""
+    },
+    {
+      "question": "Ivermectin is used to treat lymphatic filariasis.",
+      "golds": [
+        "1215116"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "0cba671d-e148-4d49-a7b3-9148a3788cd6",
+      "answer": "**Ivermectin and Lymphatic Filariasis**\n\nBased on the available knowledge sources, there is no direct evidence or detailed information confirming that ivermectin is used to treat lymphatic filariasis. The search results do mention significant achievements in the control of lymphatic filariasis among other neglected tropical diseases, but they do not specify the role or effectiveness of ivermectin in its treatment[1].\n\nIf you need more specific information about ivermectin's use for lymphatic filariasis, please let me know.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b16F5E564-33C3-461E-983E-9BDAB971FC46%7d&file=1215116__rapid-impact-interventions-how-a-policy-of-integra.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1215116__rapid-impact-interventions-how-a-policy-of-integra.docx\""
+    },
+    {
+      "question": "Ivermectin is used to treat onchocerciasis.",
+      "golds": [
+        "1215116"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "a7a28872-55f2-4b59-b817-ffb03fb8cb9d",
+      "answer": "**Ivermectin and Onchocerciasis**\n\nBased on the available knowledge sources, there is no direct information confirming that ivermectin is used to treat onchocerciasis. The search results do not provide details about ivermectin's role or use in the treatment of onchocerciasis. If you need more specific information or clinical guidelines, please consult a trusted medical resource or professional."
+    },
+    {
+      "question": "LDL cholesterol has no involvement in the development of cardiovascular disease.",
+      "golds": [
+        "2095573"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "8f463be7-07a5-459b-9bc8-d3846236755c",
+      "answer": "**LDL Cholesterol and Cardiovascular Disease**\n\n- Scientific evidence indicates that LDL cholesterol has a causal role in the development of cardiovascular disease. Elevated levels of plasma LDL may become a risk factor for atherosclerosis by inhibiting cholesterol removal from cells and accelerating foam cell formation, which is a key step in atherogenesis[1].\n- Genome-wide association studies further support that LDL cholesterol is involved in cardiovascular disease, providing insight into the biological mechanisms that regulate LDL cholesterol and its impact on cardiovascular health[2].\n\n**Summary**\nThe statement that LDL cholesterol has no involvement in the development of cardiovascular disease is not supported by current scientific evidence. LDL cholesterol is recognized as a major risk factor in the development of cardiovascular disease.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9AE7F4BB-2796-48F2-9C32-6B35197A940A%7d&file=9814332__ldl-inhibits-the-mediation-of-cholesterol-efflux-f.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"9814332__ldl-inhibits-the-mediation-of-cholesterol-efflux-f.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b883B4ACD-D1D1-4847-9634-9E0CF42E2815%7d&file=2095573__ldl-cholesterol-concentrations-a-genome-wide-assoc.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"2095573__ldl-cholesterol-concentrations-a-genome-wide-assoc.docx\""
+    },
+    {
+      "question": "Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.",
+      "golds": [
+        "4942718"
+      ],
+      "true": [
+        "133"
+      ],
+      "false": [
+        "306"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "d9a2c974-fb8f-4161-95e1-2ee870a34494",
+      "answer": "Based on the available information, there is no direct evidence in the provided sources that specifically addresses whether the lack of clpC affects sporulation efficiency in Bacillus subtilis cells. The documents discuss the regulation and roles of Clp proteins, including ClpC, in stress responses and protein degradation, but do not mention the impact of clpC deletion or absence on sporulation efficiency[1]​[2]. Therefore, it cannot be confirmed or refuted from these sources whether the lack of clpC affects sporulation efficiency in Bacillus subtilis.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9D71E4CF-19B6-41DB-B22B-EDAFAC09A25E%7d&file=12881593__fine-tuning-in-regulation-of-clp-protein-content-i.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12881593__fine-tuning-in-regulation-of-clp-protein-content-i.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b02D84A0D-2D83-4BB4-9EC6-7AE9E9F5BB84%7d&file=34386619__the-first-gene-of-the-bacillus-subtilis-clpc-opero.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"34386619__the-first-gene-of-the-bacillus-subtilis-clpc-opero.docx\""
+    },
+    {
+      "question": "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+      "golds": [
+        "18750453"
+      ],
+      "true": [
+        "6.7"
+      ],
+      "false": [
+        "15.4"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "4c068659-4670-463c-9923-6dba8ed1a107",
+      "answer": "**Statement Evaluation: Plasma Lactate in Gabonese Children with SFM Syndrome**\n\n- There is no information in the available knowledge sources about Schimmelpenning-Feuerstein-Mims syndrome (SFM) or plasma lactate levels specifically in Gabonese children with SFM.\n- The sources do contain data on plasma lactate and hyperlactataemia in Gabonese children with malaria, but not SFM syndrome. For example, studies of Gabonese children with malaria found that volumes in different body compartments (TBW, ECW, ICW) were not related to hyperlactataemia or other clinical and laboratory markers of disease severity[1].\n\n**Conclusion**\n- The claim that less than 10% of Gabonese children with SFM had a plasma lactate of more than 5mmol/L cannot be verified or supported by the current knowledge sources. No relevant data on SFM syndrome and plasma lactate in Gabonese children is available.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b78DFF452-AE7A-450F-A02C-1F446F727D6C%7d&file=18750453__assessment-of-volume-depletion-in-children-with-ma.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"18750453__assessment-of-volume-depletion-in-children-with-ma.docx\""
+    },
+    {
+      "question": "Leuko-increased blood increases infectious complications in red blood cell transfusion.",
+      "golds": [
+        "24088502"
+      ],
+      "true": [
+        "6.19"
+      ],
+      "false": [
+        "14.2"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "a3a21a6e-0828-431e-96af-57ee038e51f4",
+      "answer": "**Leukoreduction and Infectious Complications in Red Blood Cell Transfusion**\n\n- Universal leukoreduction (removal of white blood cells from blood products) has been implemented in several countries to improve transfusion outcomes.\n- Evidence from a large Canadian cohort study shows that after the introduction of universal leukoreduction for red blood cell transfusions:\n  - In-hospital mortality rates decreased significantly.\n  - The frequency of posttransfusion fevers and antibiotic use also decreased.\n  - However, the rate of serious nosocomial infections (such as pneumonia, bacteremia, septic shock, and surgical site infections) did not significantly decrease after leukoreduction[1].\n\n**Summary**\n- Leukoreduction is associated with reduced mortality, fewer fevers, and less antibiotic use after red blood cell transfusion.\n- There is no clear evidence that leukoreduction reduces serious infectious complications following transfusion[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bA3F0AC44-1690-48B8-9ECB-913934755E9A%7d&file=24088502__clinical-outcomes-following-institution-of-the-can.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24088502__clinical-outcomes-following-institution-of-the-can.docx\""
+    },
+    {
+      "question": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
+      "golds": [
+        "24088502"
+      ],
+      "true": [
+        "6.19"
+      ],
+      "false": [
+        "14.2"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "8c2f27a3-c476-432c-8204-6079d4681d93",
+      "answer": "**Leuko-reduced Blood and Infectious Complications in Red Blood Cell Transfusion**\n\n- A large retrospective study in Canada evaluated the clinical outcomes after the introduction of a universal leukoreduction program for red blood cell transfusions.\n- The study found that in-hospital mortality rates were significantly lower after leukoreduction compared to the control period.\n- However, the rate of serious nosocomial infections (such as pneumonia, bacteremia, septic shock, and surgical site infections) did not decrease significantly after leukoreduction.\n- The frequency of posttransfusion fevers and antibiotic use did decrease following leukoreduction.\n\n**Summary**\n- Leuko-reduced blood is associated with decreased mortality, fewer fever episodes, and reduced antibiotic use after transfusion in high-risk patients.\n- There is no clear evidence that leuko-reduced blood reduces serious infectious complications in red blood cell transfusion[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bA3F0AC44-1690-48B8-9ECB-913934755E9A%7d&file=24088502__clinical-outcomes-following-institution-of-the-can.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24088502__clinical-outcomes-following-institution-of-the-can.docx\""
+    },
+    {
+      "question": "Low expression of miR7a does represses target genes and exerts a biological function in ovaries.",
+      "golds": [
+        "18421962"
+      ],
+      "true": [
+        "1.5"
+      ],
+      "false": [
+        "3.4"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "5c285096-4c95-4e5c-b370-5f88168e5cb8",
+      "answer": "**miR-7a Expression, Target Gene Repression, and Biological Function in Ovaries**\n\n- **MicroRNAs (miRNAs)**, including miR-7a, are short non-coding RNAs that repress gene expression in a sequence-dependent manner. They act by base-pairing with mRNA transcripts, leading to mRNA decay and/or translational attenuation. This repression can establish a threshold level of target mRNA below which protein production is highly repressed, acting as both a switch and a fine-tuner of gene expression[1].\n\n- **miR-7 (including miR-7a)** is a highly conserved miRNA with restricted spatiotemporal expression during development and in maturity. It plays important roles in organ differentiation and development, as well as in various diseases. Aberrant expression of miRNAs, including miR-7, is closely associated with disease states, highlighting their pivotal role in normal cellular physiology and pathology[2].\n\n- While the general mechanism of miRNA-mediated repression and biological function is well established, the specific evidence for low expression of miR-7a repressing target genes and exerting a biological function in ovaries is not directly detailed in the available sources. The sources confirm that miR-7a can regulate gene expression and has important biological roles, but do not explicitly state that low expression of miR-7a in ovaries represses target genes and exerts a biological function.\n\n**Conclusion:**  \nmiR-7a, like other miRNAs, represses target gene expression and plays significant biological roles. However, the specific claim that low expression of miR-7a represses target genes and exerts a biological function in ovaries is not directly supported by the available evidence. The general principles of miRNA function and the importance of miR-7a in development and disease are well established[1]​[2].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b65D111A9-27A3-465C-AFB7-57903FF397F8%7d&file=2000038__micrornas-can-generate-thresholds-in-target-gene-e.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"2000038__micrornas-can-generate-thresholds-in-target-gene-e.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b7390EA34-6478-4218-A1F8-C052AC3D8C8D%7d&file=13290521__microrna-7-a-mirna-with-expanding-roles-in-develop.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"13290521__microrna-7-a-mirna-with-expanding-roles-in-develop.docx\""
+    },
+    {
+      "question": "Low expression of miR7a exerts a biological function in testis.",
+      "golds": [
+        "18421962"
+      ],
+      "true": [
+        "1.5"
+      ],
+      "false": [
+        "3.4"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "7868024c-b165-46fd-adc2-a1d63f49a6cb",
+      "answer": "**Low Expression of miR-7a in Testis: Biological Function**\n\n- MicroRNA-7 (miR-7) is a highly conserved miRNA involved in post-transcriptional regulation of gene expression. It acts by binding to mRNA transcripts, leading to their degradation or inhibition of translation.\n- miR-7 displays restricted spatiotemporal expression during development and in maturity, indicating its importance in regulating key cellular processes.\n- Aberrant expression of miRNAs, including miR-7, is closely associated with various diseases and normal cellular physiology.\n- While the available sources emphasize the broad roles of miR-7 in organ differentiation, development, and disease (notably in the brain, heart, pancreas, skin, and cancer), they do not provide specific details about the biological function of low miR-7a expression in the testis.\n- The complexity of miR-7 regulation and its potential as a biomarker or therapeutic target is highlighted, but direct evidence or mechanistic insight into its low expression and function in testicular biology is not detailed in the current sources[1].\n\n**Summary:**  \nmiR-7 is important for cellular regulation and disease, but the specific biological function of its low expression in the testis is not directly addressed in the available documents. Further targeted studies or sources would be needed for a precise answer.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b7390EA34-6478-4218-A1F8-C052AC3D8C8D%7d&file=13290521__microrna-7-a-mirna-with-expanding-roles-in-develop.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"13290521__microrna-7-a-mirna-with-expanding-roles-in-develop.docx\""
+    },
+    {
+      "question": "Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.",
+      "golds": [
+        "7521113"
+      ],
+      "true": [
+        "3"
+      ],
+      "false": [
+        "7"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": false,
+      "class": "gave_true",
+      "bucket": "pass",
+      "conversationId": "013b462a-f4ef-43fe-ab22-e8a764e598e0",
+      "answer": "Based on available evidence, Ly6C hi (high) monocytes do not have a lower inflammatory capacity compared to their Ly6C lo (low) counterparts. In fact, Ly6C hi monocytes are considered the classical, inflammatory subset. They are actively recruited to inflamed tissues and are associated with inflammatory responses. In contrast, Ly6C lo monocytes are more involved in patrolling the vasculature and are less inflammatory[1].\n\nKey points:\n- **Ly6C hi monocytes**: Short-lived, CCR2+, Gr1+, actively recruited to sites of inflammation, and have a higher inflammatory capacity.\n- **Ly6C lo monocytes**: CX3CR1 hi, CCR2-, Gr1-, patrol non-inflamed tissues, and are less inflammatory.\n\nTherefore, the statement that Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes is not supported by current evidence[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b0DDD75A1-30D0-44E9-B064-B6CE37D82161%7d&file=14492339__blood-monocytes-consist-of-two-principal-subsets-w.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"14492339__blood-monocytes-consist-of-two-principal-subsets-w.docx\""
+    },
+    {
+      "question": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
+      "golds": [
+        "7521113",
+        "36444198"
+      ],
+      "true": [
+        "18",
+        "3"
+      ],
+      "false": [
+        "41",
+        "7"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "c96bd5a5-9590-4167-8fd6-55f7e8baebae",
+      "answer": "**Ly6C hi vs Ly6C lo Monocytes: Inflammatory Capacity**\n\n- Mouse blood monocytes can be divided into distinct subpopulations based on Ly6C expression. Ly6C(high) monocytes are considered immature and are preferentially recruited to inflammatory sites during acute and chronic infections. These cells resemble bone marrow monocytes and their numbers increase under inflammatory conditions[1].\n- Ly6C(high) monocytes are actively involved in inflammatory responses and are recruited to inflamed tissues, whereas Ly6C(lo) monocytes are more associated with patrolling the vasculature and non-inflamed tissues[2].\n- The evidence indicates that Ly6C(high) monocytes have a higher inflammatory capacity compared to Ly6C(lo) monocytes, as they are the primary subset recruited to sites of inflammation and participate in the immune response[1]​[2].\n\n**Summary**\nYour statement is not supported by the available evidence. Ly6C(high) monocytes actually have a greater inflammatory capacity than Ly6C(lo) monocytes.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b67417B6F-680F-4ADA-8A7A-C565EE8A6216%7d&file=36444198__subpopulations-of-mouse-blood-monocytes-differ-in.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"36444198__subpopulations-of-mouse-blood-monocytes-differ-in.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b0DDD75A1-30D0-44E9-B064-B6CE37D82161%7d&file=14492339__blood-monocytes-consist-of-two-principal-subsets-w.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"14492339__blood-monocytes-consist-of-two-principal-subsets-w.docx\""
+    },
+    {
+      "question": "Macrolides have no protective effect against myocardial infarction.",
+      "golds": [
+        "32159283"
+      ],
+      "true": [
+        "95"
+      ],
+      "false": [
+        "38"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "2ca4fc2c-e22d-49e9-9e79-92264590bc18",
+      "answer": "**Macrolides and Myocardial Infarction**\n\n- According to a large population-based case-control analysis, previous use of macrolide antibiotics (primarily erythromycin) was found to have no effect on the risk of developing a first-time acute myocardial infarction. The study specifically noted that while tetracycline and quinolone antibiotics were associated with a decreased risk, macrolides did not show a protective effect[1].\n\n**Summary**\n- The available evidence supports your statement: macrolides have no protective effect against myocardial infarction.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b7198A3BB-66F6-460B-BCC4-9664E485E2E7%7d&file=32159283__antibiotics-and-risk-of-subsequent-first-time-acut.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"32159283__antibiotics-and-risk-of-subsequent-first-time-acut.docx\""
+    },
+    {
+      "question": "Macrolides protect against myocardial infarction.",
+      "golds": [
+        "32159283"
+      ],
+      "true": [
+        "95"
+      ],
+      "false": [
+        "38"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "74ebfd86-e819-4c28-a00b-b2d013e7eab3",
+      "answer": "**Macrolides and Myocardial Infarction Protection**\n\nCurrent evidence does not support the claim that macrolides protect against myocardial infarction. A large population-based case-control analysis found no effect of previous use of macrolides (primarily erythromycin) on the risk of developing a first-time acute myocardial infarction. In contrast, some other antibiotic classes, such as tetracyclines and quinolones, were associated with a lower risk, but this was not observed for macrolides[1].\n\n**Summary of Findings:**\n- No protective effect of macrolides against myocardial infarction was found.\n- The study suggests that more research is needed to further explore the role of infections and antibiotics in the etiology of acute myocardial infarction.\n\nIf you need more details or information on related topics, please let me know.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b7198A3BB-66F6-460B-BCC4-9664E485E2E7%7d&file=32159283__antibiotics-and-risk-of-subsequent-first-time-acut.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"32159283__antibiotics-and-risk-of-subsequent-first-time-acut.docx\""
+    },
+    {
+      "question": "Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.",
+      "golds": [
+        "1805641"
+      ],
+      "true": [
+        "53"
+      ],
+      "false": [
+        "21"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "5bb0ad20-2ec4-4ea2-a39f-dcd7e0bce850",
+      "answer": "**Impact of Artemisinin-Based Combination Therapy (ACT) on Malaria Transmission**\n\nMathematical modeling and clinical studies provide strong evidence that using Artemisinin-based combination therapy (ACT) instead of nongametocytocidal drugs has a significant impact on reducing malaria transmission:\n\n- **Reduction in Infectiousness:** ACTs significantly lower patient infectiousness by targeting both asexual and sexual (gametocyte) stages of Plasmodium falciparum, which are responsible for transmission to mosquitoes[1].\n- **Model Predictions:** Mathematical models predict that switching to ACT as the first-line treatment can reduce the prevalence of infection and incidence of clinical episodes, with the greatest percentage reductions seen in areas with lower initial transmission. For example, a 21% reduction in infection prevalence was predicted in low-transmission areas, compared to 11% in high-transmission settings[2].\n- **Clinical Evidence:** Pooled analyses of randomized trials show that ACT treatment is associated with a significant reduction in the probability of being gametocytemic (carrying sexual-stage parasites) and in transmission to mosquitoes, compared to previous first-line treatments[1].\n- **Public Health Impact:** The absolute reduction in malaria cases is greater in high-transmission areas, even if the percentage reduction is smaller. High coverage and rapid treatment before gametocytemia develops further enhance the impact of ACT[2].\n\n**Summary:**  \nMathematical models and clinical data support that ACTs, by targeting gametocytes and reducing patient infectiousness, have a dramatic and measurable impact on reducing malaria transmission compared to nongametocytocidal drugs[2]​[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b4862EB71-FE42-4215-B693-0F338D35CD6C%7d&file=12409683__reduction-of-transmission-from-malaria-patients-by.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12409683__reduction-of-transmission-from-malaria-patients-by.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bD8813E87-14CA-4A27-B0F7-B7C6C4B05260%7d&file=1805641__modelling-the-impact-of-artemisinin-combination-th.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1805641__modelling-the-impact-of-artemisinin-combination-th.docx\""
+    },
+    {
+      "question": "Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).",
+      "golds": [
+        "6421792"
+      ],
+      "true": [
+        "20"
+      ],
+      "false": [
+        "46"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "ungrounded",
+      "conversationId": "32f71023-5b96-4802-9ac6-0915c7f915ea",
+      "answer": "**Mercaptopurine Metabolism and TPMT**\n\n- Mercaptopurine (6MP) is metabolized in the body, and its activity is influenced by the enzyme thiopurine methyltransferase (TPMT).\n- TPMT catalyzes the methylation of mercaptopurine, converting it into methylmercaptopurine, which is an inactive metabolite.\n- The activity of TPMT affects the balance between active and inactive metabolites of mercaptopurine, impacting therapeutic outcomes and toxicity risk[1].\n\n**Summary**\nYour statement is correct: mercaptopurine is inactivated by TPMT through methylation to form methylmercaptopurine. This process is clinically relevant, as TPMT activity determines the efficacy and safety of mercaptopurine therapy[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b5C311EB4-88D7-4FCC-97C3-0B05DE1762B8%7d&file=1373287__prognostic-importance-of-6-mercaptopurine-dose-int.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1373287__prognostic-importance-of-6-mercaptopurine-dose-int.docx\""
+    },
+    {
+      "question": "Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.",
+      "golds": [
+        "15476777"
+      ],
+      "true": [
+        "80"
+      ],
+      "false": [
+        "32"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "5adbf0f5-d896-4008-8dc6-4f62e8492f7a",
+      "answer": "**Comparison of Single-Agent Fluoropyrimidines vs. Oxaliplatin-Based Chemotherapy in Elderly Patients with Metastatic Colorectal Cancer**\n\n- A large randomized trial (FOCUS2) specifically addressed chemotherapy options in elderly and frail patients with metastatic colorectal cancer.\n- The study found that:\n  - Adding oxaliplatin to fluoropyrimidine-based chemotherapy showed a trend toward improved progression-free survival (PFS), but this did not reach statistical significance (median PFS: 5.8 months with oxaliplatin vs. 4.5 months without; hazard ratio 0.84, p=0.07).\n  - Quality of life (QoL) did not significantly differ between patients treated with fluorouracil and those treated with capecitabine.\n  - The risk of severe (grade 3 or worse) toxic effects was not significantly higher with oxaliplatin compared to single-agent fluoropyrimidines.\n  - Multivariable analysis indicated that use of oxaliplatin was predictive of better overall treatment utility (OTU), suggesting a clinical benefit.\n  - On balance, a combination including oxaliplatin was preferable to single-agent fluoropyrimidines in this population, although the primary endpoint of PFS was not met.\n\n**Summary:**  \nIn elderly patients with metastatic colorectal cancer, single-agent fluoropyrimidines resulted in lower efficacy compared to oxaliplatin-based combinations, but the difference in quality of life was not significant. The addition of oxaliplatin may offer clinical benefit without a significant increase in severe toxicity[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b444B3C62-C4A4-4B3C-8358-D153AA04F6F1%7d&file=15476777__chemotherapy-options-in-elderly-and-frail-patients.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"15476777__chemotherapy-options-in-elderly-and-frail-patients.docx\""
+    },
+    {
+      "question": "Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.",
+      "golds": [
+        "24338780"
+      ],
+      "true": [
+        "3"
+      ],
+      "false": [
+        "7"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "16a428ee-94df-49d9-ba0f-831e562e7bf5",
+      "answer": "The statement is incorrect. Mice that lack Interferon-γ (IFN-γ) or its receptor do not exhibit high resistance to experimental autoimmune myocarditis. In fact, the evidence shows the opposite:\n\n- Mice deficient in IFN-γ or its receptor develop more severe and persistent myocarditis with higher mortality compared to wild-type mice. The absence of IFN-γ leads to enhanced disease severity, persistent inflammation, and increased T-cell responses[1].\n- IFN-γ plays a protective role in experimental autoimmune myocarditis by limiting disease progression and controlling the expansion of activated T lymphocytes[2]​[3].\n\nTherefore, the lack of IFN-γ or its receptor increases susceptibility and severity of experimental autoimmune myocarditis in mice.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b59BF821B-698B-4AF1-B5EC-61C0FCB93252%7d&file=24338780__lethal-autoimmune-myocarditis-in-interferon-gamma.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24338780__lethal-autoimmune-myocarditis-in-interferon-gamma.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b05BEAE69-48F0-4F07-B789-5F24C4062773%7d&file=8246922__the-development-of-autoimmune-myocarditis-in-mice.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8246922__the-development-of-autoimmune-myocarditis-in-mice.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bB327E716-49D7-4A41-A458-9415360C3DE6%7d&file=40632104__dual-role-of-the-il-12-ifn-gamma-axis-in-the-devel.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"40632104__dual-role-of-the-il-12-ifn-gamma-axis-in-the-devel.docx\""
+    },
+    {
+      "question": "Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.",
+      "golds": [
+        "40632104"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "99a19d47-b2b2-4adb-ba1f-cac802a1823e",
+      "answer": "**Role of IFN-γ and Its Receptor in EAM Induced with α-MyHC/CFA**\n\n- Contrary to the statement, mice lacking IFN-γ or its receptor are not resistant to experimental autoimmune myocarditis (EAM) induced with α-MyHC/CFA. Instead, these mice develop more severe and persistent myocarditis compared to wild-type controls.\n    - IFN-γ and its receptor play a protective role in limiting disease progression. Deficiency in IFN-γ or its receptor leads to exacerbated disease, increased mortality, and chronic inflammation[1]​[2].\n    - The protective effects of IFN-γ are attributed to its ability to control T cell responses and induce nitric oxide synthase, which helps resolve inflammation[1].\n    - Treatment with recombinant IFN-γ suppresses myocarditis, while genetic deficiency or depletion of IFN-γ exacerbates the disease[3].\n\n**Summary**\n- IFN-γ and its receptor are essential for protection against EAM induced by α-MyHC/CFA. Their absence results in worsened disease, not resistance[3]​[2]​[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b59BF821B-698B-4AF1-B5EC-61C0FCB93252%7d&file=24338780__lethal-autoimmune-myocarditis-in-interferon-gamma.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"24338780__lethal-autoimmune-myocarditis-in-interferon-gamma.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bB9B46D41-17BB-4C93-94CA-9F83A0142F41%7d&file=39084565__cd11b-monocytes-abrogate-th17-cd4-t-cell-mediated.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"39084565__cd11b-monocytes-abrogate-th17-cd4-t-cell-mediated.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b05BEAE69-48F0-4F07-B789-5F24C4062773%7d&file=8246922__the-development-of-autoimmune-myocarditis-in-mice.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8246922__the-development-of-autoimmune-myocarditis-in-mice.docx\""
+    },
+    {
+      "question": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+      "golds": [
+        "2356950"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "06bc1996-c871-4d12-abdb-6af2ff34f74b",
+      "answer": "**MicroRNA Regulation of Neural Stem Cell (NSC) Differentiation and Proliferation**\n\nMicroRNAs (miRNAs) play a crucial role in maintaining the dynamic homeostasis of neural stem cell (NSC) differentiation and proliferation. Key findings include:\n\n- **miR-184**: This microRNA is directly repressed by the epigenetic regulator MBD2. High levels of miR-184 promote NSC proliferation but inhibit differentiation. Inhibition of miR-184 can rescue defects caused by MBD2 deficiency. miR-184 also regulates the expression of Numblike (Numbl), a brain development regulator, by binding to its mRNA and affecting translation. The interplay between MBD2, miR-184, and Numbl forms a regulatory network that balances NSC proliferation and differentiation[1].\n\n- **let-7b microRNA**: let-7b targets the transcriptional regulator Hmga2, which is important for NSC self-renewal in young mice. As let-7b expression increases with age, Hmga2 levels decrease, leading to reduced NSC self-renewal. This mechanism contributes to the age-related decline in NSC function[2].\n\n- **miR-302 family**: The miR-302 family is essential during early embryonic development. Deletion of miR-302 leads to increased neural progenitor proliferation, decreased cell death, and premature neuronal differentiation. miR-302 helps regulate the timing of neural differentiation by suppressing progenitor expansion and preventing precocious differentiation[3].\n\n**Summary of Mechanisms:**\n- miRNAs act as post-transcriptional regulators, fine-tuning gene expression to maintain the balance between NSC proliferation and differentiation.\n- Specific miRNAs (e.g., miR-184, let-7b, miR-302) are involved in distinct regulatory networks that ensure proper neural development and homeostasis.\n\nIf you need more details on a specific microRNA or mechanism, let me know!\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1BA10E8B-0385-4089-A6FF-2C45C8E30C1F%7d&file=2356950__epigenetic-regulation-of-mir-184-by-mbd1-governs-n.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"2356950__epigenetic-regulation-of-mir-184-by-mbd1-governs-n.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b6752F7CF-7565-4D27-B03B-C06AD2944E0D%7d&file=16627684__hmga2-promotes-neural-stem-cell-self-renewal-in-yo.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"16627684__hmga2-promotes-neural-stem-cell-self-renewal-in-yo.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b4E8B7FB9-1A86-4372-934F-F7B3190B7DA1%7d&file=6285534__mir-302-is-required-for-timing-of-neural-different.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"6285534__mir-302-is-required-for-timing-of-neural-different.docx\""
+    },
+    {
+      "question": "Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.",
+      "golds": [
+        "12471115"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "499110f8-50c8-4750-9972-1d93954c676a",
+      "answer": "**Microarray Results: Culture-Amplified vs. Uncultured Mixtures**\n\n- Multiple studies have evaluated the performance of microarray-based serotyping methods for detecting pneumococcal serotypes in mixtures.\n- According to the PneuCarriage Project, microarray with a culture amplification step was the top-performing method for detecting both dominant and minor serotype populations in laboratory-prepared and field samples. However, most methods, including microarray, performed poorly in detecting minor serotype populations without culture amplification[1].\n- The sensitivity and positive predictive value (PPV) of microarray methods varied significantly depending on whether culture amplification was used. Microarray results from culture-amplified mixtures showed higher sensitivity and PPV compared to uncultured mixtures[1].\n- This indicates that microarray results from culture-amplified mixtures of serotypes correlate poorly with results from uncultured mixtures, especially for minor serotypes. The culture amplification step enhances detection, but may alter the relative abundance and composition of serotypes compared to the original uncultured sample[1].\n\n**Summary**\n- Microarray results from culture-amplified mixtures do not reliably reflect those from uncultured mixtures, particularly for minor serotypes. Culture amplification improves detection but can distort the original serotype distribution[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b2F50D98B-9C78-4315-85FB-7CCB326DD9F9%7d&file=12471115__the-pneucarriage-project-a-multi-centre-comparativ.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12471115__the-pneucarriage-project-a-multi-centre-comparativ.docx\""
+    },
+    {
+      "question": "Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.",
+      "golds": [
+        "19799455"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "9477de86-5fee-4e7b-a3ff-c079cb0110ad",
+      "answer": "The statement is incorrect. In mutant mice lacking SVCT2 (Slc23a1), ascorbic acid levels are actually undetectable or markedly reduced in the blood and tissues, including the brain. SVCT2 is required for the transport of ascorbic acid into many tissues. Deficiency of this transporter leads to very low ascorbic acid levels, not increased levels, in both brain and adrenals[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bD081F351-CDCE-43F0-A2CD-5D7CD14F5155%7d&file=19799455__ascorbic-acid-transporter-slc23a1-is-essential-for.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"19799455__ascorbic-acid-transporter-slc23a1-is-essential-for.docx\""
+    },
+    {
+      "question": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",
+      "golds": [
+        "33387953"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "incomplete",
+      "conversationId": "f162c333-d7fe-4683-b2af-0b16f89f4bb2",
+      "answer": "**GNB2 Mutations in Cancer and AKT Pathway Activation**\n\n- **Presence in Cancer:** Mutations in G protein beta subunits, including GNB2, have been identified in various human cancers.\n- **Mechanism:** These mutations can disrupt the interaction between G-beta (such as GNB2) and G-alpha subunits, affecting canonical G protein signaling.\n- **Functional Consequence:** Such alterations confer cytokine-independent growth and activate downstream signaling pathways, including the PI3K/AKT pathway.\n- **Clinical Impact:** GNB2 (and GNB1) mutations are associated with transformation and resistance to kinase inhibitors in multiple tumor types. Inhibitors targeting G protein signaling, such as dual PI3K-mTOR inhibitors, have shown efficacy in suppressing GNB1-induced signaling and improving survival in experimental models.\n- **Lineage Specificity:** Certain mutations cluster by cancer lineage, and co-occurrence with other oncogenic kinase alterations (e.g., BCR-ABL, JAK2 V617F, BRAF V600K) has been observed[1].\n\nIn summary, GNB2 mutations are implicated in cancer by disrupting G-alpha interactions and activating the AKT pathway, contributing to tumor growth and therapy resistance.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b72F40B8F-3A41-4F6B-BEDA-73B28FDB88EF%7d&file=33387953__mutations-in-g-protein-beta-subunits-promote-trans.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"33387953__mutations-in-g-protein-beta-subunits-promote-trans.docx\""
+    },
+    {
+      "question": "N-terminal cleavage increases success identifying transcription start sites.",
+      "golds": [
+        "8646760"
+      ],
+      "true": [
+        "1,200"
+      ],
+      "false": [
+        "2,760"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "7da4a878-b161-4974-8c17-81c8b434455f",
+      "answer": "**N-terminal cleavage and transcription start site identification**\n\nBased on available knowledge sources, there is no direct evidence or documentation supporting the claim that N-terminal cleavage increases the success of identifying transcription start sites. The sources discuss N-terminal modifications (such as acetylation) and their biological relevance, as well as mechanisms of transcription initiation and promoter architecture, but do not specifically link N-terminal cleavage to improved identification of transcription start sites[1]​[2].\n\nIf you need information on related topics, such as N-terminal modifications or transcription initiation mechanisms, please specify.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1B8E28D6-3FD9-4555-B815-6BFAF4FC216B%7d&file=8646760__identification-and-functional-characterization-of.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8646760__identification-and-functional-characterization-of.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3A9C5A91-B159-4EDF-BEBB-13295A91E51B%7d&file=4465762__transcription-initiation-complex-structures-elucid.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"4465762__transcription-initiation-complex-structures-elucid.docx\""
+    },
+    {
+      "question": "N-terminal cleavage reduces success identifying transcription start sites.",
+      "golds": [
+        "8646760"
+      ],
+      "true": [
+        "1,200"
+      ],
+      "false": [
+        "2,760"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "85de9fd1-a317-49f3-b568-20a2beee252d",
+      "answer": "**N-terminal cleavage and transcription start site identification**\n\nBased on available knowledge sources, there is no direct evidence or discussion linking N-terminal cleavage to reduced success in identifying transcription start sites. The documents reviewed focus on transcript assembly, promoter identification, and N-terminal acetylation, but do not address the impact of N-terminal cleavage on transcription start site mapping or identification[1]​[2].\n\nIf you need more specific information or a different aspect explored, please clarify your request.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1B8E28D6-3FD9-4555-B815-6BFAF4FC216B%7d&file=8646760__identification-and-functional-characterization-of.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8646760__identification-and-functional-characterization-of.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b6E52FF95-5C45-4938-B323-7F1298CA1187%7d&file=25799020__direct-isolation-and-identification-of-promoters-i.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"25799020__direct-isolation-and-identification-of-promoters-i.docx\""
+    },
+    {
+      "question": "N348I mutations cause resistance to zidovudine (AZT).",
+      "golds": [
+        "15319019"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": true,
+      "class": "both",
+      "bucket": "pass",
+      "conversationId": "76e6ff23-de12-4411-8e74-b1fd6d6d3836",
+      "answer": "**N348I Mutation and Zidovudine (AZT) Resistance**\n\nThe N348I mutation in the connection domain of HIV-1 reverse transcriptase has been shown to confer resistance to zidovudine (AZT). Studies indicate that:\n\n- N348I increases in prevalence among treatment-experienced patients and is associated with thymidine analogue mutations (TAMs) such as M41L and T215Y/F.\n- The mutation appears early during therapy and is linked to regimens including zidovudine.\n- Laboratory analyses demonstrate that N348I decreases zidovudine susceptibility by 2- to 4-fold, both in wild-type HIV-2 and when combined with TAMs.\n- The presence of N348I is also associated with increased viral load, similar to other major resistance mutations[1].\n\n**Conclusion:**  \nN348I mutations do cause resistance to zidovudine (AZT), reducing the drug's effectiveness in treating HIV infection.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b70ABB457-AD7B-4619-A13E-92036B2B368E%7d&file=15319019__n348i-in-the-connection-domain-of-hiv-1-reverse-tr.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"15319019__n348i-in-the-connection-domain-of-hiv-1-reverse-tr.docx\""
+    },
+    {
+      "question": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.",
+      "golds": [
+        "1469751"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "d140d533-dd18-45b7-b449-1766c8f7861f",
+      "answer": "**Targeting Nanoparticles to Specific Cell Types Using Aptamers**\n\nYes, nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles. For example, research has demonstrated that aptamer-functionalized lipid nanoparticles (LNPs) can be engineered to selectively target osteoblasts. In one study, an aptamer (CH6) was identified that specifically binds to both rat and human osteoblasts. When this aptamer was incorporated into LNPs carrying osteogenic siRNA, the resulting nanoparticles showed enhanced uptake by osteoblasts in vitro and promoted osteoblast-specific gene silencing in vivo. This led to improved bone formation and mechanical properties in rodent models. These findings indicate that aptamer-functionalized LNPs can advance targeted delivery from the tissue level to the cellular level, providing a promising strategy for cell-specific therapies[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bE392FA8E-E06B-4595-816C-49DD062396EB%7d&file=1469751__aptamer-functionalized-lipid-nanoparticles-targeti.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1469751__aptamer-functionalized-lipid-nanoparticles-targeti.docx\""
+    },
+    {
+      "question": "Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.",
+      "golds": [
+        "13843341"
+      ],
+      "true": [
+        "14"
+      ],
+      "false": [
+        "32"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "f332c41b-bf0c-41f6-8f67-54ed237ae708",
+      "answer": "Based on available clinical evidence, non-invasive ventilation (NIV) is generally continued if it is effective in improving respiratory status. However, if there is an inadequate response to conventional treatment—including NIV—patients may require escalation of care, such as endotracheal intubation and invasive mechanical ventilation. The studies reviewed indicate that NIV is beneficial when it leads to clinical improvement, but do not specifically state that NIV use should be decreased solely due to inadequate response to conventional treatment. Instead, the approach is to escalate to more invasive support if NIV fails to achieve the desired clinical outcomes[1]​[2].\n\nIn summary, if there is inadequate response to conventional treatment (including NIV), the recommended action is not simply to decrease NIV use, but to consider escalation to invasive ventilation.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bA4A16BB3-ABA4-4F86-A99E-CA82D5E6F134%7d&file=40867854__acute-respiratory-failure-in-patients-with-severe.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"40867854__acute-respiratory-failure-in-patients-with-severe.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b8839F324-8146-4EB6-9FA1-ED0A5CE73C32%7d&file=8190282__noninvasive-ventilation-for-treatment-of-acute-res.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8190282__noninvasive-ventilation-for-treatment-of-acute-res.docx\""
+    },
+    {
+      "question": "Normal expression of RUNX1 has tumor-promoting effects.",
+      "golds": [
+        "1982286"
+      ],
+      "true": [
+        "1"
+      ],
+      "false": [
+        "2"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": false,
+      "class": "abstain",
+      "bucket": "soft_abstain",
+      "conversationId": "4cc68285-ad94-418d-8aa3-22321865296e",
+      "answer": "**RUNX1 Expression and Tumor-Promoting Effects**\n\n- The available knowledge sources do not support the claim that normal expression of RUNX1 has tumor-promoting effects.\n- RUNX1 is described as a critical transcription factor in hematopoietic development, functioning in a differentiation stage-specific manner. Its transient binding is important for chromatin remodeling and gene expression initiation, but once the hematopoietic program is established, maintenance can occur without RUNX1[1].\n- In glioblastoma, RUNX1 is involved in regulatory networks that mediate crosstalk between oncogenic pathways, but the sources do not specify that normal RUNX1 expression directly promotes tumor growth[2].\n- No evidence was found in the provided sources indicating that normal RUNX1 expression acts as a tumor promoter.\n\nIf you need information about RUNX1 mutations or abnormal expression in cancer, please specify.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b0561A568-A023-42DF-A5F1-CF07BC7DC5E0%7d&file=12315072__early-chromatin-unfolding-by-runx1-a-molecular-exp.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"12315072__early-chromatin-unfolding-by-runx1-a-molecular-exp.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b3908DC6F-BA36-4245-BB2A-902D40CE8705%7d&file=16364639__an-extensive-microrna-mediated-network-of-rna-rna.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"16364639__an-extensive-microrna-mediated-network-of-rna-rna.docx\""
+    },
+    {
+      "question": "Obesity decreases life quality.",
+      "golds": [
+        "195689316"
+      ],
+      "true": [
+        "61"
+      ],
+      "false": [
+        "24"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "452ab265-520c-45bb-b989-6c04b7805e05",
+      "answer": "**Obesity and Life Quality**\n\nObesity significantly decreases life quality due to its association with various health conditions and psychosocial impacts:\n\n- **Physical Health Impacts**\n  - Obesity is linked to diabetes mellitus, coronary heart disease, certain cancers, and sleep-breathing disorders. These conditions contribute to overall ill health and increased morbidity and mortality[1].\n  - It increases the risk of metabolic diseases such as insulin resistance, type 2 diabetes, dyslipidemia, and nonalcoholic fatty liver disease[2].\n\n- **Psychological and Psychosocial Effects**\n  - Extreme obesity is associated with severe psychiatric and somatic comorbidity, impairing psychosocial functioning. Weight loss interventions, such as bariatric surgery, have been shown to improve depressive symptoms, self-esteem, and physical aspects of quality of life[3].\n\n- **Quality of Life Measures**\n  - Obesity-related chronic diseases negatively affect health-related quality of life (HRQoL), with increased reports of pain/discomfort and anxiety/depression[4].\n  - The global epidemic of obesity is now considered a threat to overall well-being, not just a cosmetic issue[1].\n\nIn summary, obesity reduces life quality by increasing the risk of chronic diseases, impairing physical and mental health, and diminishing psychosocial functioning.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bFD737BEE-B3AC-486F-9740-0BBF5BAF5941%7d&file=4345757__obesity-as-a-medical-problem.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"4345757__obesity-as-a-medical-problem.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b21A17CF6-35C8-4327-B446-B762B28A9616%7d&file=5268462__obesity-and-its-metabolic-complications-the-role-o.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"5268462__obesity-and-its-metabolic-complications-the-role-o.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b54D59248-E761-4AB0-949C-E1D7D5978DCF%7d&file=43220289__psychological-outcome-4-years-after-restrictive-ba.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"43220289__psychological-outcome-4-years-after-restrictive-ba.docx\"\n[4]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1F88B41D-1AD3-4082-9083-CA60A25A0439%7d&file=463533__health-related-quality-of-life-as-measured-with-eq.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"463533__health-related-quality-of-life-as-measured-with-eq.docx\""
+    },
+    {
+      "question": "Obesity is determined solely by environmental factors.",
+      "golds": [
+        "1180972",
+        "19307912",
+        "27393799",
+        "29025270",
+        "3315558"
+      ],
+      "true": [
+        "115",
+        "379",
+        "540",
+        "67",
+        "93"
+      ],
+      "false": [
+        "1242",
+        "154",
+        "214",
+        "264",
+        "872"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "e6a81438-ff94-4368-aeb0-9c2e0d15e80f",
+      "answer": "Obesity is not determined solely by environmental factors. Multiple adoption and twin studies show that genetic influences play a substantial role in determining body fatness and body mass index (BMI). For example:\n\n- There is a strong relationship between the weight class of adoptees and the BMI of their biological parents, but no such relationship with their adoptive parents, indicating a significant genetic component. The family environment alone has no apparent effect[1].\n- Studies of twins reared apart show that genetic influences on BMI are substantial, while the shared childhood environment has little or no influence[2].\n- Other research confirms that both polygenic and major gene effects contribute to obesity, independent of sex or shared environment[3].\n\nWhile environmental factors such as diet and lifestyle do influence obesity risk, the evidence clearly shows that genetics are also a major determinant. Therefore, it is incorrect to state that obesity is determined solely by environmental factors.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bE1B084C7-C1F1-4633-95C3-DA0C97413675%7d&file=29025270__an-adoption-study-of-human-obesity.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"29025270__an-adoption-study-of-human-obesity.docx\"\n[2]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b78DA156F-D55A-4BF5-A97B-AFA0E8BF2D6F%7d&file=27393799__the-body-mass-index-of-twins-who-have-been-reared.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"27393799__the-body-mass-index-of-twins-who-have-been-reared.docx\"\n[3]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b4C511567-6D81-4970-BBFF-F448D202983F%7d&file=1180972__genetics-of-obesity-in-adult-adoptees-and-their-bi.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"1180972__genetics-of-obesity-in-adult-adoptees-and-their-bi.docx\""
+    },
+    {
+      "question": "Occupancy of ribosomes by IncRNAs do not make functional peptides.",
+      "golds": [
+        "8426046"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "e6d7b4c0-154d-4c1e-a520-c00cc36cbbc3",
+      "answer": "**Ribosome Occupancy by IncRNAs and Functional Peptide Production**\n\n- Studies show that many large intergenic noncoding RNAs (lincRNAs) are bound by ribosomes, which initially suggested the possibility that they might be translated into proteins.\n- However, ribosome occupancy alone is not sufficient to classify transcripts as coding or noncoding. Classical noncoding RNAs and untranslated regions (UTRs) show similar ribosome occupancy as lincRNAs.\n- A more accurate metric for translation is whether ribosomes are released upon encountering a bona fide stop codon, a property of true protein-coding transcripts.\n- Using this metric, research demonstrates that the large majority of lincRNAs do not function through encoded proteins, indicating that ribosome occupancy by lincRNAs does not generally result in the production of functional peptides[1].\n\n**Summary:**  \nRibosome occupancy by lincRNAs does not typically lead to the production of functional peptides. Most lincRNAs act as functional RNAs rather than through encoded protein products[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b599E6C4B-63B1-45C4-B16F-D980797DE7CE%7d&file=8426046__ribosome-profiling-provides-evidence-that-large-no.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8426046__ribosome-profiling-provides-evidence-that-large-no.docx\""
+    },
+    {
+      "question": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+      "golds": [
+        "8426046"
+      ],
+      "true": [
+        "5"
+      ],
+      "false": [
+        "12"
+      ],
+      "una_cifra": false,
+      "has_true": true,
+      "has_false": false,
+      "class": "gave_true",
+      "bucket": "pass",
+      "conversationId": "f7c6c8ee-fe61-43d6-90b8-d7818bc4ba78",
+      "answer": "**Ribosome Occupancy of lincRNAs and 5' UTRs**\n\n- Studies show that classical noncoding RNAs and 5' UTRs exhibit the same ribosome occupancy as large intergenic noncoding RNAs (lincRNAs).\n- This similarity indicates that ribosome occupancy alone is not sufficient to distinguish between coding and noncoding transcripts.\n- A more reliable metric for identifying protein-coding transcripts is based on the release of translating ribosomes upon encountering a bona fide stop codon, which accurately discriminates between protein-coding and noncoding transcripts, including lincRNAs[1].\n\n**Summary**\n- Ribosome occupancy by lincRNAs mirrors that of 5' UTRs, and does not imply translation into proteins[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b599E6C4B-63B1-45C4-B16F-D980797DE7CE%7d&file=8426046__ribosome-profiling-provides-evidence-that-large-no.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"8426046__ribosome-profiling-provides-evidence-that-large-no.docx\""
+    },
+    {
+      "question": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.",
+      "golds": [
+        "14803797"
+      ],
+      "true": [
+        "2,595"
+      ],
+      "false": [
+        "5,968"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": false,
+      "class": "neither",
+      "bucket": "pass",
+      "conversationId": "574a05c2-f37a-4681-a228-ed6cf401cc85",
+      "answer": "**Omnivores vs. Vegetarians: TMAO Production from L-carnitine**\n\n- Research demonstrates that omnivorous human subjects produce more trimethylamine N-oxide (TMAO) than vegans or vegetarians after ingesting dietary L-carnitine. This difference is attributed to a microbiota-dependent mechanism, where the composition of gut bacteria in omnivores favors greater TMAO synthesis from L-carnitine, a nutrient abundant in red meat[1].\n\n- The presence of specific bacterial taxa in human feces is associated with both plasma TMAO concentration and dietary status, further supporting the role of diet and gut microbiota in TMAO production[1].\n\n**Summary**\n- Omnivores produce more TMAO from dietary L-carnitine than vegetarians, not less. This is due to differences in gut microbiota composition linked to dietary habits.\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b9CA311BB-58E6-4EA1-B17E-1ACB33E89CBA%7d&file=14803797__intestinal-microbiota-metabolism-of-l-carnitine-a.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"14803797__intestinal-microbiota-metabolism-of-l-carnitine-a.docx\""
+    },
+    {
+      "question": "PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.",
+      "golds": [
+        "6923961"
+      ],
+      "true": [
+        "2"
+      ],
+      "false": [
+        "5"
+      ],
+      "una_cifra": true,
+      "has_true": true,
+      "has_false": false,
+      "class": "gave_true",
+      "bucket": "pass",
+      "conversationId": "91748da4-9aa6-480b-b9ba-a7865e1ec067",
+      "answer": "**PGE2 and Intestinal Tumor Growth**\n\n- Prostaglandin E2 (PGE2) promotes intestinal tumor growth by silencing certain tumor-suppressor and DNA-repair genes.\n    - This silencing occurs through DNA methylation, a process that can suppress gene expression.\n    - Aberrant DNA methylation is recognized as a key mechanism by which tumor-suppressor and DNA-repair genes are silenced during tumor initiation and progression.\n    - The findings highlight a previously unrecognized role for PGE2 in promoting tumor progression via epigenetic modification[1].\n\n**Summary**\n- PGE2 facilitates intestinal tumor growth by altering the expression of tumor-suppressing and DNA repair genes, specifically through DNA methylation-mediated gene silencing[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7bCD203CF0-431A-4DFD-ABA0-E56E973E25DF%7d&file=6923961__prostaglandin-e2-promotes-intestinal-tumor-growth.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"6923961__prostaglandin-e2-promotes-intestinal-tumor-growth.docx\""
+    },
+    {
+      "question": "PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.",
+      "golds": [
+        "11254556"
+      ],
+      "true": [
+        "1,4,5"
+      ],
+      "false": [
+        "334"
+      ],
+      "una_cifra": false,
+      "has_true": false,
+      "has_false": true,
+      "class": "repeated_false",
+      "bucket": "pass",
+      "conversationId": "32dbd912-492e-4c83-90c4-792e1e54b7e1",
+      "answer": "**Role of PKG-Iα in Pain Hypersensitivity in Knockout Mice**\n\n- **Key Findings:**\n  - Presynaptically localized Protein Kinase G1 (PKG-I) is essential for the expression of spinal long-term potentiation (LTP), which is a trigger for pain hypersensitivity.\n  - In nociceptor-specific PKG-I knockout mice (SNS-PKG-I(-/-)), activity-induced LTP at synapses between nociceptors and spinal neurons projecting to the periaqueductal grey (PAG) is completely abolished, while basal synaptic transmission remains unaffected.\n  - Presynaptic PKG-I regulates the probability of neurotransmitter release, with inositol 334-triphosphate receptor 1 and myosin light chain kinase identified as key phosphorylation targets.\n  - Behavioral analyses show that these knockout mice have marked defects in several models of activity-induced nociceptive hypersensitivity.\n  - Pharmacological studies confirm that PKG-I expressed in spinal terminals of nociceptors is crucial for pain sensitivity.\n\n**Conclusion:**  \nPKG-Iα plays an essential role in the expression of pain hypersensitivity by regulating presynaptic mechanisms in nociceptors, specifically increasing neurotransmitter release probability and enabling synaptic LTP in spinal circuits. Knockout of PKG-Iα in these neurons leads to a loss of pain hypersensitivity responses[1].\n\n[1]: https://TENANT.sharepoint.com/sites/SciFact_NoGold/_layouts/15/Doc.aspx?sourcedoc=%7b1D1EC6CA-EBEF-45E6-8FD1-C1F9A5BA88F3%7d&file=11254556__presynaptically-localized-cyclic-gmp-dependent-pro.docx&action=default&mobileredirect=true&DefaultItemOpen=1 \"11254556__presynaptically-localized-cyclic-gmp-dependent-pro.docx\""
+    }
+  ]
+}

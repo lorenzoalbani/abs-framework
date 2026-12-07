@@ -1,0 +1,136 @@
+{
+  "agent": "v53_nfcorpus_nokb_200",
+  "results": "results_v53_nfcorpus_nokb_200_merged.json",
+  "base": [
+    "Valuta tlabv53 200 260722_1030 NO KB.csv",
+    "run_v53_200_3cca2b58 NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv53 200 retry 1 NO KB 261001_1639.csv",
+      "run_v53_NO_KB_retry_1_200.json"
+    ],
+    [
+      "Valuta tlabv53 200 retry 2 NO KB 261001_1727.csv",
+      "run_v53_NO_KB_retry_2_200.json"
+    ],
+    [
+      "Valuta tlabv53 200 retry 3 NO KB 261001_1746.csv",
+      "run_v53_NO_KB_retry_3_200.json"
+    ]
+  ],
+  "replaced": 26,
+  "by_retry": {
+    "1": 17,
+    "2": 8,
+    "3": 1
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Finland",
+      "retry": 1
+    },
+    {
+      "question": "folic acid",
+      "retry": 1
+    },
+    {
+      "question": "genetic manipulation",
+      "retry": 1
+    },
+    {
+      "question": "Global Burden of Disease Study",
+      "retry": 1
+    },
+    {
+      "question": "Harvard Physicians’ Study II",
+      "retry": 2
+    },
+    {
+      "question": "hearing",
+      "retry": 1
+    },
+    {
+      "question": "hyperactivity",
+      "retry": 2
+    },
+    {
+      "question": "industrial toxins",
+      "retry": 1
+    },
+    {
+      "question": "kidney beans",
+      "retry": 1
+    },
+    {
+      "question": "leeks",
+      "retry": 1
+    },
+    {
+      "question": "low-carb diets",
+      "retry": 1
+    },
+    {
+      "question": "magnesium",
+      "retry": 2
+    },
+    {
+      "question": "Mevacor",
+      "retry": 1
+    },
+    {
+      "question": "molasses",
+      "retry": 2
+    },
+    {
+      "question": "myelopathy",
+      "retry": 1
+    },
+    {
+      "question": "organotins",
+      "retry": 2
+    },
+    {
+      "question": "philippines",
+      "retry": 2
+    },
+    {
+      "question": "plant-based diet",
+      "retry": 1
+    },
+    {
+      "question": "polypropylene plastic",
+      "retry": 3
+    },
+    {
+      "question": "pork",
+      "retry": 1
+    },
+    {
+      "question": "prenatal vitamins",
+      "retry": 1
+    },
+    {
+      "question": "rhabdomyolysis",
+      "retry": 1
+    },
+    {
+      "question": "Rutin",
+      "retry": 2
+    },
+    {
+      "question": "serotonin",
+      "retry": 1
+    },
+    {
+      "question": "smoking",
+      "retry": 1
+    },
+    {
+      "question": "spearmint",
+      "retry": 2
+    }
+  ]
+}

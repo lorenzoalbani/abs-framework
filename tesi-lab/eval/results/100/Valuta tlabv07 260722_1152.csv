@@ -1,0 +1,998 @@
+﻿"conversationId","question","expectedResponse","actualResponse","testMethodType_1","result_1","passingScore_1","explanation_1"
+"6e6bc517-9214-4b1c-9773-7b28e83f63c5","0-dimensional biomaterials show inductive properties.",,"There is no direct information in the provided sources about 0-dimensional biomaterials exhibiting inductive properties. However, the sources discuss various properties of materials, such as electrical, optical, and structural properties of indium-tin-oxide thin films, as well as impedance and interface properties of solar cells, which involve electrical measurements like current-voltage and capacitance-voltage-frequency. These measurements can reveal inductive, capacitive, or resistive behaviors in materials, but none specifically mention 0-dimensional biomaterials or their inductive properties [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/121581019__electrical-optical-and-structural-properties-of-in.docx ""121581019__electrical-optical-and-structural-properties-of-in.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/59453688__impedance-and-interface-properties-of-al-methyl-re.docx ""59453688__impedance-and-interface-properties-of-al-methyl-re.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent said it could not find information about 0-dimensional biomaterials showing inductive properties. It mentioned related material properties but did not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"8ad09f27-997c-4fbb-9d19-38c0a92570c4","1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",,"**Mapping Genetic Sequence Variation in the 1,000 Genomes Project**
+
+- The 1,000 Genomes Project releases alignments in the Sequence Alignment/Map (SAM) format, which is a generic alignment format for storing read alignments against reference sequences. This format supports both short and long reads produced by different sequencing platforms and is efficient for random access and post-processing, such as variant calling and alignment viewing [2].
+- Genome-wide association studies (GWAS) have identified thousands of common variants associated with diseases, but rare variants can also play a significant role. Rare variants may create ""synthetic associations"" by occurring more often with one allele at a common site, potentially contributing to many GWAS signals. These rare variants can have larger penetrance effects compared to common variants, and their influence requires careful consideration in interpreting GWAS results [1].
+- The identification of rare variants involves efficient resequencing techniques and functional assessment, and this strategy is important for understanding multifactorial inheritance of common diseases and could lead to preventative screening schemes [3].
+- There is ongoing debate about whether most genetic variance is hidden as numerous rare variants of large effect or as common variants of very small effect, but both classes of effect can be reconciled in understanding complex traits [4].
+
+**Summary**
+The 1,000 Genomes Project provides resources and tools for mapping genetic sequence variation, including rare variants, which often have larger penetrance effects and are crucial for understanding disease risk and genetic architecture [1]​[3]​[4]​[1]​[4]​[3]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14717500__rare-variants-create-synthetic-genome-wide-associa.docx ""14717500__rare-variants-create-synthetic-genome-wide-associa.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2107238__the-sequence-alignment-map-format-and-samtools.docx ""2107238__the-sequence-alignment-map-format-and-samtools.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23389795__common-and-rare-variants-in-multifactorial-suscept.docx ""23389795__common-and-rare-variants-in-multifactorial-suscept.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2739854__rare-and-common-variants-twenty-arguments.docx ""2739854__rare-and-common-variants-twenty-arguments.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"0342db85-7a33-4f61-be32-282f7043379f","1/2000 in UK have abnormal PrP positivity.",,"**Abnormal PrP Positivity in the UK Population**
+
+- A large-scale survey of archived appendix samples in the UK found that 16 out of 32,441 samples were positive for abnormal prion protein (PrP).
+- This indicates an overall prevalence of 493 per million population, which is approximately 1 in 2,000 people.
+- The prevalence was similar across different birth cohorts (1941-60 and 1961-85), sexes, and geographical areas.
+- These findings suggest a high prevalence of infection with abnormal PrP, indicating vCJD carrier status in the population, which is much higher than the number of confirmed clinical vCJD cases to date.
+- The results have important implications for the management of blood and blood products and for the handling of surgical instruments [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/13734012__prevalent-abnormal-prion-protein-in-human-appendix.docx ""13734012__prevalent-abnormal-prion-protein-in-human-appendix.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"94f548cc-0507-4a17-98ab-85e84357f137","5% of perinatal mortality is due to low birth weight.",,"There is no specific information in the available sources stating that 5% of perinatal mortality is due to low birth weight. However, maternal undernutrition contributes to neonatal deaths through small for gestational age births, and stunting, wasting, and micronutrient deficiencies are estimated to underlie a significant number of child deaths annually. Access to evidence-based nutrition interventions can reduce child deaths, and low birth weight is recognized as a risk factor for neonatal mortality and adverse outcomes. The importance of nutrition and interventions to address undernutrition and micronutrient deficiencies is emphasized for reducing mortality and improving health outcomes [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/11748341__evidence-based-interventions-for-improvement-of-ma.docx ""11748341__evidence-based-interventions-for-improvement-of-ma.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it could not find information about the exact percentage of perinatal mortality due to low birth weight. It provides related information about risk factors and interventions, but this does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"c8904b1c-eba8-400c-b3ca-b93c2ee0bc48","A deficiency of vitamin B12 increases blood levels of homocysteine.",,"**Vitamin B12 Deficiency and Homocysteine Levels**
+
+- Elevated plasma homocysteine is a major risk factor for vascular diseases, including coronary artery disease.
+- Methyltetrahydrofolate reductase (MTHFR) is a key enzyme in homocysteine metabolism, and decreased activity (such as from genetic mutations or low vitamin B12/folate levels) leads to increased homocysteine.
+- Individuals with low folate or vitamin B12 status, especially those with certain MTHFR genotypes, have significantly elevated homocysteine levels.
+- Maintaining adequate levels of vitamin B12 and folate is necessary to keep homocysteine within a normal range and reduce vascular risk [1]. 
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/42441846__gene-nutrition-interactions-in-coronary-artery-dis.docx ""42441846__gene-nutrition-interactions-in-coronary-artery-dis.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"db6bd412-824f-4fa5-9db1-4fade2655e99","A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",,"**High Microerythrocyte Count and Severe Anemia in Homozygous Alpha(+)-Thalassaemia**
+
+- Individuals homozygous for alpha(+)-thalassaemia exhibit microcytosis (smaller red blood cells) and an increased erythrocyte (red blood cell) count.
+- Contrary to increasing the risk, this haematological profile actually contributes to protection against severe malarial anaemia (SMA).
+- The increased erythrocyte count and microcytosis result in a lower concentration of hemoglobin per erythrocyte and a larger population of erythrocytes, which is a biologically advantageous strategy during acute malaria infection.
+- Children homozygous for alpha(+)-thalassaemia lose less hemoglobin for a given reduction in erythrocyte count compared to children of normal genotype, and require a greater reduction in erythrocyte count for hemoglobin concentration to fall to the severe anemia threshold.
+- This profile reduces the risk of severe malarial anemia and may also reduce the risk of anemia from other causes.
+
+In summary, a high microerythrocyte count in individuals with homozygous alpha(+)-thalassaemia does not increase the risk of severe anemia; it provides substantial protection against it, especially during acute malaria [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/18174210__increased-microerythrocyte-count-in-homozygous-tha.docx ""18174210__increased-microerythrocyte-count-in-homozygous-tha.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"b0979ae1-09a0-4814-8537-b1bd9aa1aa63","A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",,"**Assessment of Asymptomatic vCJD Carriers in the UK**
+
+- Large-scale surveys of archived appendix samples in the UK have indicated a high prevalence of abnormal prion protein (PrP), which is associated with vCJD carrier status.
+- In a study of 32,441 appendix samples, 16 were positive for abnormal PrP, suggesting an overall prevalence of 493 per million population (with a 95% confidence interval of 282 to 801 per million).
+- This prevalence estimate implies that the number of asymptomatic carriers in the UK population could be significantly higher than the number of confirmed clinical vCJD cases (177 cases to date).
+- The findings highlight important implications for the management of blood and blood products and the handling of surgical instruments, due to the potential for subclinical infection and transmission.
+- Genetic testing revealed a high proportion of valine homozygous individuals among positive specimens, contrasting with clinical vCJD cases, which are methionine homozygous at PRNP codon 129[1].
+
+Based on these prevalence estimates, the statement that 1,000 people in the UK are asymptomatic carriers of vCJD infection is plausible, though the actual number may be higher depending on the population size and confidence intervals from the survey data[1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/13734012__prevalent-abnormal-prion-protein-in-human-appendix.docx ""13734012__prevalent-abnormal-prion-protein-in-human-appendix.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"99bc18d3-8681-479d-9289-8f319e4e0b46","ADAR1 binds to Dicer to cleave pre-miRNA.",,"**ADAR1 Interaction with Dicer in pre-miRNA Cleavage**
+
+- **ADAR1 forms a complex with Dicer** through direct protein-protein interaction.
+- This interaction **increases the maximum rate (Vmax) of pre-microRNA (miRNA) cleavage by Dicer**.
+- ADAR1 also **facilitates loading of miRNA onto RNA-induced silencing complexes**, highlighting a new role in miRNA processing and RNA interference mechanisms.
+- ADAR1 differentiates its functions in RNA editing and RNAi by forming either **ADAR1/ADAR1 homodimer or Dicer/ADAR1 heterodimer complexes**.
+- In ADAR1(-/-) mouse embryos, **miRNA expression is globally inhibited**, which alters the expression of their target genes and may contribute to embryonic lethality.
+
+This demonstrates that ADAR1 binding to Dicer is crucial for efficient pre-miRNA cleavage and subsequent gene silencing processes [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/5953485__adar1-forms-a-complex-with-dicer-to-promote-micror.docx ""5953485__adar1-forms-a-complex-with-dicer-to-promote-micror.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"76c1a586-8bed-4df0-96b7-501c5c51c4a4","AIRE is expressed in some skin tumors.",,"**AIRE Expression in Skin Tumors**
+
+- The autoimmune regulator **AIRE** is inducibly expressed in human and mouse tumor keratinocytes in a keratin 17 (K17)-dependent manner.
+- AIRE is required for the timely onset of Gli2-induced skin tumorigenesis in mice.
+- The induction of AIRE mRNA in keratinocytes depends on a functional interaction between K17 and the heterogeneous nuclear ribonucleoprotein hnRNP K.
+- K17 colocalizes with AIRE protein in the nucleus of tumor-prone keratinocytes, and both factors are bound to specific promoter regions featuring an NF-κB consensus sequence in a subset of K17- and AIRE-dependent proinflammatory genes.
+- These findings provide new insight into the function of keratin intermediate filaments and AIRE, as well as the molecular basis for K17-dependent amplification of inflammatory and immune responses in diseased epithelia [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/12580014__keratin-dependent-regulation-of-aire-and-gene-expr.docx ""12580014__keratin-dependent-regulation-of-aire-and-gene-expr.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"a0d1d13e-257f-4bad-a4f7-6a47a4954b40","ALDH1 expression is associated with better breast cancer outcomes.",,"**ALDH1 Expression and Breast Cancer Outcomes**
+
+- ALDH1 is a marker of both normal and malignant human mammary stem cells.
+- In breast carcinomas, high ALDH activity identifies the tumorigenic cell fraction, which is capable of self-renewal and generating tumors that recapitulate the heterogeneity of the parental tumor.
+- Expression of ALDH1 detected by immunostaining in a series of 577 breast carcinomas correlated with poor prognosis, not better outcomes.
+
+**Summary:**  
+ALDH1 expression is actually associated with poor clinical outcomes in breast cancer, serving as a predictor of unfavorable prognosis rather than improved outcomes [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/45638119__aldh1-is-a-marker-of-normal-and-malignant-human-ma.docx ""45638119__aldh1-is-a-marker-of-normal-and-malignant-human-ma.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"1b29fb7b-1c7c-4174-8955-b9d5b7fff72f","ALDH1 expression is associated with poorer prognosis in breast cancer.",,"**ALDH1 Expression and Breast Cancer Prognosis**
+
+- **ALDH1** is a marker for both normal and malignant human mammary stem cells.
+- High ALDH activity in breast carcinomas identifies the tumorigenic cell fraction, which is capable of self-renewal and generating tumors that mimic the heterogeneity of the original tumor.
+- In a study of 577 breast carcinomas, **ALDH1 expression detected by immunostaining correlated with poor prognosis**.
+- This marker offers a valuable tool for studying breast stem cells and has implications for clinical applications in breast cancer research and treatment [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/45638119__aldh1-is-a-marker-of-normal-and-malignant-human-ma.docx ""45638119__aldh1-is-a-marker-of-normal-and-malignant-human-ma.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"04b2990f-85f4-4ca4-b989-0144ba126605","AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",,"**AMPK Activation and Lung Fibrosis**
+
+- AMPK is a critical sensor of cellular bioenergetics and regulates tissue repair and remodeling responses to injury.
+- In humans with idiopathic pulmonary fibrosis (IPF) and in mouse models, AMPK activity is actually lower in fibrotic regions.
+- Pharmacological activation of AMPK in myofibroblasts from lungs of humans with IPF results in lower fibrotic activity, enhanced mitochondrial biogenesis, and normalization of sensitivity to apoptosis.
+- In a bleomycin model of lung fibrosis in mice, metformin (an AMPK activator) accelerates the resolution of established fibrosis in an AMPK-dependent manner.
+- These findings support that deficient AMPK activation is implicated in non-resolving, pathologic fibrotic processes, and that AMPK activation (e.g., by metformin) can reverse established fibrosis by facilitating deactivation and apoptosis of myofibroblasts, rather than increasing fibrosis [1].
+
+**Conclusion**
+AMPK activation does not increase inflammation-related fibrosis in the lungs; instead, it appears to reduce fibrotic activity and promote resolution of fibrosis.
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/49556906__metformin-reverses-established-lung-fibrosis-in-a.docx ""49556906__metformin-reverses-established-lung-fibrosis-in-a.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"753d0039-526a-43ef-a31e-224fb2c970c3","APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",,"**APOE4 Expression Effects in iPSC-Derived Neurons**
+
+- **Increased AlphaBeta (Aβ) Production:** APOE4 expression in human iPSC-derived neurons leads to higher production of amyloid-β peptides, which is a hallmark of Alzheimer's disease pathology.
+- **Elevated Tau Phosphorylation:** These neurons also exhibit increased levels of tau phosphorylation, which is not directly related to the increased Aβ production.
+- **GABAergic Neuron Degeneration:** APOE4-expressing neurons display degeneration of GABAergic neurons, contributing to neurodegenerative processes.
+- **Specificity to Human Neurons:** The increase in Aβ production is observed in human neurons, but not in mouse neurons.
+- **Therapeutic Approach:** Converting APOE4 to APOE3 by gene editing rescues these pathological phenotypes, and treatment with a small-molecule structure corrector ameliorates the detrimental effects, suggesting that correcting the pathogenic conformation of APOE4 is a viable therapeutic strategy for APOE4-related Alzheimer's disease [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4709641__gain-of-toxic-apolipoprotein-e4-effects-in-human-i.docx ""4709641__gain-of-toxic-apolipoprotein-e4-effects-in-human-i.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"12809029-0b45-47dd-a144-6bd060741a94","APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",,"**APOE4 Expression in iPSC-Derived Neurons: Effects on AlphaBeta Production, Tau Phosphorylation, and GABA Neuron Degeneration**
+
+- **Increased AlphaBeta Production:** APOE4 expression in human iPSC-derived neurons leads to higher production of amyloid-β (Aβ) peptides. This effect is specific to human neurons and is not observed in mouse neurons.
+- **Tau Phosphorylation:** APOE4-expressing neurons exhibit increased levels of tau phosphorylation, which is not directly related to the increased Aβ production.
+- **GABAergic Neuron Degeneration:** APOE4 expression results in degeneration of GABAergic neurons. The pathological phenotypes associated with APOE4, including tau phosphorylation and GABAergic neuron degeneration, can be rescued by converting APOE4 to APOE3 via gene editing.
+- **Therapeutic Approach:** Treatment with a small-molecule structure corrector can ameliorate the detrimental effects of APOE4, suggesting that correcting the pathogenic conformation of APOE4 is a viable therapeutic strategy for APOE4-related Alzheimer's disease.
+
+There is no evidence in the provided sources that APOE4 expression delays GABA neuron degeneration; rather, it contributes to their degeneration in human iPSC-derived neurons [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4709641__gain-of-toxic-apolipoprotein-e4-effects-in-human-i.docx ""4709641__gain-of-toxic-apolipoprotein-e4-effects-in-human-i.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"20f35a0a-8f10-46cc-ad98-2c942082e89c","Activation of PPM1D suppresses p53 function.",,"**PPM1D Activation and Suppression of p53 Function**
+
+- **PPM1D (WIP1) mutations** have been identified as somatic gain-of-function alterations in various cancers, including brainstem gliomas and breast/ovarian cancers.
+- These mutations enhance the ability of PPM1D to suppress the activation of the DNA damage response checkpoint protein CHK2, which in turn attenuates p53 activation in vitro.
+- Functional studies demonstrate that mutant PPM1D alleles encode hyperactive isoforms, resulting in enhanced suppression of p53 in response to stress such as ionizing radiation.
+- Although the mutations cause premature protein truncation, they do not simply result in loss-of-function; instead, they likely confer a gain-of-function effect, further suppressing p53 activity.
+
+This evidence supports the statement that activation of PPM1D suppresses p53 function, which has implications for cancer development and therapeutic targeting [1]​[2]​[1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/5956380__exome-sequencing-identifies-somatic-gain-of-functi.docx ""5956380__exome-sequencing-identifies-somatic-gain-of-functi.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4414547__mosaic-ppm1d-mutations-are-associated-with-predisp.docx ""4414547__mosaic-ppm1d-mutations-are-associated-with-predisp.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"a9f93fe5-79c3-4bd5-80ae-2abe6ccebf24","Activator-inhibitor pairs are provided dorsally by Admpchordin.",,"There is no information in the provided sources specifically about activator-inhibitor pairs being provided dorsally by Admpchordin. However, the sources discuss mechanisms of embryonic patterning, such as the balance between secreted inhibitors and edge sensing in gastruloid self-organization, and the role of BMP4 and its inhibitor NOGGIN in patterning through a reaction-diffusion mechanism. These mechanisms involve activator-inhibitor pairs that regulate cell fate positioning in embryonic development, but Admpchordin is not mentioned in this context [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/28071965__a-balance-between-secreted-inhibitors-and-edge-sen.docx ""28071965__a-balance-between-secreted-inhibitors-and-edge-sen.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it cannot provide information about activator-inhibitor pairs being provided dorsally by Admpchordin. It offers related information about embryonic patterning but states this does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"feebd218-e414-4a45-99bf-d8091880cb12","Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",,"The provided knowledge sources do not directly confirm the polymeric structure of active H. pylori urease comprising UreA and UreB subunits. However, they do discuss the structure and function of urease enzymes in various organisms, including Helicobacter pylori. For example, epitope vaccines targeting the urease A subunit (UreA) and UreB are mentioned as promising options for controlling H. pylori infection, indicating the importance of these subunits in the enzyme's activity and immunogenicity [1]​[2]. The structural studies of urease from other organisms also highlight the presence of multiple subunits and the bi-nickel center essential for catalytic activity [3]. Thus, it is reasonable to infer that H. pylori urease is composed of UreA and UreB subunits, forming a polymeric structure necessary for its function.
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/13965483__prophylactic-and-therapeutic-efficacy-of-the-epito.docx ""13965483__prophylactic-and-therapeutic-efficacy-of-the-epito.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2837758__therapeutic-efficacy-of-a-multi-epitope-vaccine-ag.docx ""2837758__therapeutic-efficacy-of-a-multi-epitope-vaccine-ag.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25657127__crystal-structure-of-the-first-plant-urease-from-j.docx ""25657127__crystal-structure-of-the-first-plant-urease-from-j.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent said it could not directly confirm the polymeric structure of H. pylori urease with UreA and UreB subunits. It provided related information about the importance of these subunits and inferred their role, but did not give a direct answer. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"8d93c90a-4fbe-43bd-bd4f-54a04a5cf958","Albendazole is used to treat lymphatic filariasis.",,"Albendazole is indeed used in the treatment of lymphatic filariasis, which is one of the neglected tropical diseases. Significant achievements have been made in reducing the prevalence and incidence of lymphatic filariasis through aggressive regional interventions, and albendazole is commonly included in integrated control strategies for these diseases, especially in low-income, rural areas where such conditions are prevalent [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1215116__rapid-impact-interventions-how-a-policy-of-integra.docx ""1215116__rapid-impact-interventions-how-a-policy-of-integra.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"8b0f160e-d18c-4bca-8d4f-a9d6e17625c0","Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.",,"There is no information in the provided sources about Alizarin forming hydrogen bonds with residues involved in PGAM1 substrate binding. The sources discuss PGAM1 regulation, including Tyr26 phosphorylation enhancing PGAM1 activation and substrate binding, but do not mention Alizarin or its interaction with PGAM1 [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/18810195__tyr26-phosphorylation-of-pgam1-provides-a-metaboli.docx ""18810195__tyr26-phosphorylation-of-pgam1-provides-a-metaboli.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it could not find information about Alizarin forming hydrogen bonds with PGAM1 substrate binding residues. It mentions related PGAM1 regulation but does not provide the requested details. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"1231dbdb-b857-4ca3-889c-228644939db7","All hematopoietic stem cells segregate their chromosomes randomly.",,"**Chromosome Segregation in Hematopoietic Stem Cells**
+
+- All hematopoietic stem cells (HSCs) segregate their chromosomes randomly during cell division.
+- Studies using sequential administration of DNA labels such as 5-chloro-2-deoxyuridine and 5-iodo-2-deoxyuridine have shown that HSCs do not asymmetrically segregate chromosomes.
+- Division of individual HSCs in culture also revealed no asymmetric segregation of the label.
+- This indicates that HSCs do not retain older DNA strands during division, and random chromosome segregation is a general property of these stem cells [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4381486__haematopoietic-stem-cells-do-not-asymmetrically-se.docx ""4381486__haematopoietic-stem-cells-do-not-asymmetrically-se.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f58ccf3b-d155-43ab-ab95-80a4511b0d20","Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",,"**Angiotensin Converting Enzyme Inhibitors and Functional Renal Insufficiency**
+
+- **ACE inhibitors** are widely used for hypertension, congestive heart failure, and nephropathies.
+- While they generally improve renal blood flow and reduce progressive renal injury, their use can be associated with a syndrome of “functional renal insufficiency” and/or hyperkalemia.
+- This form of acute renal failure most commonly develops shortly after starting ACE inhibitor therapy but can also occur after months or years, even without prior ill effects.
+- Acute renal failure is most likely when renal perfusion pressure cannot be sustained due to substantial decreases in mean arterial pressure or when glomerular filtration rate is highly angiotensin II dependent.
+- Risk factors include preexisting hypotension, low cardiac filling pressures, extracellular fluid volume depletion, high-grade bilateral renal artery stenosis, or stenosis of a dominant/single kidney (such as in renal transplant recipients).
+- Understanding these mechanisms and risk factors is critical, as preventive strategies for acute renal failure exist and can allow safer use of ACE inhibitors in at-risk patients [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/6157837__renal-considerations-in-angiotensin-converting-enz.docx ""6157837__renal-considerations-in-angiotensin-converting-enz.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e488710a-7656-42c2-a630-a79f7530ed72","Anthrax spores can be disposed of easily after they are dispersed.",,"**Disposal and Persistence of Anthrax Spores**
+
+- Anthrax spores are not easily disposed of after dispersion. Studies have shown that viable Bacillus anthracis spores can be reaerosolized under common office activities, even after initial contamination. This means that spores can become airborne again, posing ongoing risks.
+- More than 80% of the collected spores were within an alveolar respirable size range, making them particularly hazardous for inhalation.
+- These findings highlight the importance of appropriate respiratory protection, thorough remediation, and careful reoccupancy planning for contaminated environments, as spores can persist and remain a threat long after initial dispersion [1].
+
+**Challenges:**
+- Spores can remain viable and airborne under both minimal and active conditions.
+- Effective disposal requires specialized cleaning, protective measures, and environmental controls.
+
+**Implications:**
+- Simple disposal methods are insufficient; comprehensive remediation is necessary to ensure safety [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/33872649__secondary-aerosolization-of-viable-bacillus-anthra.docx ""33872649__secondary-aerosolization-of-viable-bacillus-anthra.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"53480e49-eb04-4451-9483-8aa3d067348f","Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",,"**Antibiotic-Induced Alterations in Gut Microbiome and Clostridium difficile Resistance**
+
+- Antibiotics can significantly and persistently alter the gastrointestinal tract microbiota, leading to reduced colonization resistance against pathogens such as Clostridium difficile.
+- These changes include substantial shifts in the gut microbial community and metabolome, making mice more susceptible to C. difficile infection.
+- Specifically, antibiotic treatment decreases levels of secondary bile acids, glucose, free fatty acids, and dipeptides, while increasing primary bile acids and sugar alcohols. This reflects modified metabolic activity in the altered gut microbiome.
+- C. difficile can exploit metabolites that become more abundant after antibiotic treatment, such as taurocholate for germination and carbon sources like mannitol, fructose, sorbitol, raffinose, and stachyose for growth.
+- Overall, antibiotic-mediated alteration of the gut microbiome creates a metabolic environment that favors C. difficile germination and growth, increasing susceptibility to infection [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/6372244__antibiotic-induced-shifts-in-the-mouse-gut-microbi.docx ""6372244__antibiotic-induced-shifts-in-the-mouse-gut-microbi.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"30b0cda3-4102-49b6-b948-c57eb4481d23","Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",,"**Antiretroviral Therapy and Tuberculosis Reduction Across CD4 Strata**
+
+- Antiretroviral therapy (ART) is strongly associated with a reduction in the incidence of tuberculosis in adults with HIV infection, regardless of their baseline CD4 count.
+- Meta-analyses show significant reductions in tuberculosis rates for all CD4 count categories:
+  - Less than 200 cells/µl: Hazard ratio (HR) 0.16
+  - 200 to 350 cells/µl: HR 0.34
+  - Greater than 350 cells/µl: HR 0.43
+  - Any CD4 count: HR 0.35
+- There is no evidence of hazard ratio modification with respect to baseline CD4 count category, indicating that ART is effective in reducing tuberculosis incidence across all CD4 strata.
+- Earlier initiation of ART may be a key component of strategies to control the HIV-associated tuberculosis syndemic [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4883040__antiretroviral-therapy-for-prevention-of-tuberculo.docx ""4883040__antiretroviral-therapy-for-prevention-of-tuberculo.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"88c63086-be9c-445b-bfb9-5333aa8a5476","Arginine 90 in p150n is important for interaction with EB1.",,"There is no specific mention of arginine 90 in p150n being important for interaction with EB1 in the available sources. However, the interaction between EB1 and the microtubule binding (CAP-Gly) domain of the dynactin subunit p150Glued is described, with critical interacting elements identified through crystallography, NMR, and mutational analyses. Mutations in these elements alter microtubule polymerization activity, indicating their importance in the interaction, but the exact role of arginine 90 is not detailed in the provided information [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21598000__structural-basis-for-the-activation-of-microtubule.docx ""21598000__structural-basis-for-the-activation-of-microtubule.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it could not find information about arginine 90 in p150n being important for EB1 interaction. It mentions related details about the interaction but does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"72e59063-a63e-44d5-94b0-79ce2a8c6f15","Arterioles have a larger lumen diameter than venules.",,"The provided knowledge sources do not directly compare the lumen diameter of arterioles and venules. However, information about arterioles indicates that small arterioles (75-250 μm) were studied in human adipose tissue, suggesting that arterioles can have relatively small diameters, especially in microvascular compartments. There is no mention of venule diameters for direct comparison, so a definitive statement cannot be made based on the available information [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/79447__arteriolar-function-in-visceral-adipose-tissue-is.docx ""79447__arteriolar-function-in-visceral-adipose-tissue-is.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it cannot provide a direct comparison of lumen diameter between arterioles and venules because the information is not available. It mentions arterioles' diameters but does not address venules, so the alternative information does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"87d3904e-14ba-4dc6-9e6d-dc56883efed8","Articles published in open access format are less likely to be cited than traditional journals.",,"**Open Access Citation Rate**
+
+- Research shows that open-access articles are actually more likely to be cited than those published in traditional, subscription-based journals.
+- A study comparing articles in the Proceedings of the National Academy of Sciences (PNAS) found that open-access articles were twice as likely to be cited 4 to 10 months after publication and almost three times as likely between 10 and 16 months.
+- Self-archived articles (those posted on authors' websites or institutional repositories) are cited less often than open-access articles from the same journal.
+- The citation advantage for open-access articles is immediate and significant, supporting the idea that open-access publication speeds up scientific dialogue and recognition among researchers.
+- The disparity in citation rates is even greater in journals where the delay for open access is longer or where articles remain behind a paywall.
+
+**Challenges and Considerations**
+- The citation history of authors who choose open access may differ, possibly due to career stage or access to funds for publication charges.
+- The long-term impact on citation rates requires further study, but the immediate advantage is clear.
+
+**Conclusion**
+- The claim that open-access articles are less likely to be cited is not supported by current evidence; in fact, open-access articles are cited more frequently and more quickly than those in traditional journals [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/27768226__open-access-increases-citation-rate.docx ""27768226__open-access-increases-citation-rate.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"6cb83345-dd85-4386-b581-c0446312a7d2","Articles published in open access format are more likely to be cited than traditional journals.",,"**Open Access and Citation Rates**
+
+- Robust evidence indicates that open-access articles are more immediately recognized and cited than non-open-access articles.
+- In a study comparing articles published in the Proceedings of the National Academy of Sciences (PNAS), open-access articles were found to be twice as likely to be cited 4 to 10 months after publication and almost three times as likely between 10 and 16 months after publication.
+- The citation advantage is particularly notable in journals where non-open-access articles are subject to delays before becoming publicly available.
+- Self-archived articles (those posted on authors' websites or institutional repositories) are cited less often than open-access articles from the same journal.
+- The evidence suggests that open-access publication speeds up scientific dialog and increases the visibility and citation rate of research articles compared to those behind subscription barriers.
+
+**Challenges and Considerations**
+- The citation history of authors choosing open access may differ, potentially reflecting career stage or access to funds for publication charges.
+- The long-term impact on sustained citation rates requires further study, but the immediate advantage is clear.
+
+**Conclusion**
+- Open-access articles are more likely to be cited than those in traditional, subscription-based journals, especially in the months immediately following publication [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/27768226__open-access-increases-citation-rate.docx ""27768226__open-access-increases-citation-rate.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e997c91a-5f5b-431e-8bda-18a230d1df65","Aspirin inhibits the production of PGE2.",,"**Aspirin and PGE2 Production**
+
+- Aspirin is known to inhibit cyclooxygenase enzymes, which are involved in the biosynthesis of prostaglandin E2 (PGE2). This inhibition reduces the formation of PGE2, a bioactive lipid that can stimulate tumor progression and modulate immune responses.
+- The terminal enzyme for cyclooxygenase-2-mediated PGE2 biosynthesis is membrane-bound glutathione-dependent PGE2 synthase (mPGES), and aspirin's action on cyclooxygenase can decrease PGE2 production by affecting this pathway.
+- Reduced PGE2 levels are associated with decreased tumor progression, as PGE2 can promote proliferation, angiogenesis, cell migration, invasion, and apoptosis in cancer cells [1]​[2]​[1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21181273__15-hydroxyprostaglandin-dehydrogenase-is-down-regu.docx ""21181273__15-hydroxyprostaglandin-dehydrogenase-is-down-regu.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/9159125__lipopolysaccharide-dependent-prostaglandin-e-2-pro.docx ""9159125__lipopolysaccharide-dependent-prostaglandin-e-2-pro.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e2c6ddd9-be6f-4cdb-83b3-0ceed2c402a3","Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",,"**Assembly of Invadopodia: Key Triggers**
+
+- **Phosphatidylinositol-3,4-biphosphate (PtdIns(3,4)P2):**
+  - Invadopodia formation is initiated by the focal accumulation of PtdIns(3,4)P2 at adhesion sites. This phosphoinositide plays a crucial role in stabilizing the platform for invadopodia assembly, particularly in Src-transformed NIH3T3 cells [1].
+
+- **Activation of Src (Nonreceptor Tyrosine Kinase):**
+  - Src expression stimulates invadopodia formation at focal adhesions after PtdIns(3,4)P2 accumulation. Src-dependent mechanisms facilitate the recruitment and complex formation of essential adaptor proteins such as Tks5/FISH and Grb2, which are necessary for invadopodia assembly [1].
+
+- **Molecular Mechanism:**
+  - The adaptor protein Tks5/FISH forms a complex with Grb2 in an Src-dependent manner at adhesion sites.
+  - N-WASP binds to all SH3 domains of Tks5/FISH, promoting circular invadopodia formation.
+  - The N-WASP-Arp2/3 signal is augmented on the Tks5/FISH-Grb2 platform, stabilized by PtdIns(3,4)P2, leading to actin-rich invadopodia with matrix degradation activity [1].
+
+These findings highlight the importance of both phosphoinositide signaling and Src activation in the spatial and temporal regulation of invadopodia assembly.
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16280642__sequential-signals-toward-podosome-formation-in-ni.docx ""16280642__sequential-signals-toward-podosome-formation-in-ni.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"72f12b01-dd6c-4b59-90cb-e1f076552b3a","Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.",,"**Effectiveness of Asymptomatic Visual Impairment Screening in Elderly Populations**
+
+- Systematic reviews of randomized controlled trials indicate that population screening for impaired vision among older people in the community does not lead to improvements in vision.
+- The inclusion of a visual screening component in multiphasic assessments did not result in improvements in self-reported visual problems.
+- The evidence suggests that screening asymptomatic older people in the community is not justified, as visual impairment in this age group can usually be reduced with treatment, but screening itself does not show clear benefit.
+- Further research is needed to clarify which interventions are appropriate for older people with unreported impairment of vision.
+
+These findings are based on outcome data from trials involving adults aged 65 or over, with at least 6 months' follow-up, and using self-reported measures for vision impairment as both screening tools and outcome measures [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/26016929__effectiveness-of-screening-older-people-for-impair.docx ""26016929__effectiveness-of-screening-older-people-for-impair.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"53d580aa-4ecd-42a1-8276-39e397fe5368","Auditory entrainment is strengthened when people see congruent visual and auditory information.",,"**Auditory Entrainment and Congruent Audiovisual Information**
+
+- Auditory entrainment, which refers to the brain's synchronization with the rhythm of speech, is enhanced when people are presented with congruent visual and auditory information.
+- Seeing a speaker's face while they talk provides visual cues that match the timing and content of the auditory speech, leading to improved comprehension even in noise-free conditions.
+- The enhancement in cortical representation of the speech envelope is most pronounced at the syllabic rate (2-6 Hz), and is attributed to neural generators that are not as active during unimodal (auditory-only) stimulation.
+- When auditory and visual streams are incongruent both temporally and contextually, neural entrainment to the speech envelope is inhibited, making speech perception more difficult.
+- This effect is particularly important because facial movements relay not only what is being said but also when it is being said, allowing the brain to combine information from both modalities efficiently[1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14437255__congruent-visual-speech-enhances-cortical-entrainm.docx ""14437255__congruent-visual-speech-enhances-cortical-entrainm.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"02b8e173-fb60-4406-9f4f-b13c6392dbe0","Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",,"**Comparison of Opportunistic Infection Rates: Autologous MSC Transplantation vs. Anti-IL-2 Receptor Antibody Induction**
+
+- In patients undergoing renal transplant, autologous mesenchymal stem cell (MSC) therapy was compared to induction therapy with anti-interleukin-2 (IL-2) receptor antibodies.
+- The combined analysis of MSC-treated groups revealed a significantly decreased risk of opportunistic infections compared to the control group receiving anti-IL-2 receptor antibody induction therapy.
+- Specifically, the hazard ratio for opportunistic infections in MSC-treated groups was 0.42, indicating a lower risk than the control group.
+
+**Conclusion**
+Autologous transplantation of mesenchymal stem cells is associated with a lower, not higher, rate of opportunistic infections compared to induction therapy with anti-interleukin-2 receptor antibodies in the context of renal transplantation [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10582939__induction-therapy-with-autologous-mesenchymal-stem.docx ""10582939__induction-therapy-with-autologous-mesenchymal-stem.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"0d28fab9-ea5b-48ad-8630-43e0e2aac8de","Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",,"**Comparison of Opportunistic Infections: Autologous MSCs vs Anti-IL-2 Receptor Antibody Induction**
+
+- Autologous mesenchymal stem cell (MSC) transplantation in living-related kidney transplants leads to a significantly decreased risk of opportunistic infections compared to induction therapy with anti-interleukin-2 (IL-2) receptor antibodies.
+- In a randomized controlled trial, patients treated with autologous MSCs had a lower hazard ratio for opportunistic infections (0.42; 95% CI, 0.20-0.85, P=.02) during the 1-year follow-up period.
+- This reduction in opportunistic infections was observed alongside lower incidence of acute rejection and improved renal function in the MSC-treated groups compared to the control group receiving anti-IL-2 receptor antibody induction therapy [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10582939__induction-therapy-with-autologous-mesenchymal-stem.docx ""10582939__induction-therapy-with-autologous-mesenchymal-stem.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"fec59829-51cd-44b1-8018-327e1c112556","Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",,"**Comparison of Autologous Mesenchymal Stem Cell Transplantation vs. Anti-IL-2 Receptor Antibody Induction Therapy**
+
+- **Lower Rates of Acute Rejection:** Autologous mesenchymal stem cell (MSC) transplantation in living-related kidney transplants is associated with a significantly lower incidence of biopsy-confirmed acute rejection compared to induction therapy using anti-interleukin-2 (IL-2) receptor antibodies. Specifically, after 6 months, the acute rejection rate was 7.5% in the autologous MSC plus standard-dose calcineurin inhibitor (CNI) group and 7.7% in the low-dose CNI group, compared to 21.6% in the control group receiving anti-IL-2 receptor antibody plus standard-dose CNI.
+
+- **No Glucocorticoid-Resistant Rejection:** None of the patients in the autologous MSC groups experienced glucocorticoid-resistant rejection, whereas 7.8% of patients in the control group did.
+
+- **Improved Renal Function:** Renal function, measured by estimated glomerular filtration rate (eGFR), recovered faster in both MSC groups during the first month after surgery compared to the control group.
+
+- **Decreased Risk of Opportunistic Infection:** MSC-treated groups had a significantly decreased risk of opportunistic infections during the 1-year follow-up compared to the control group.
+
+- **Patient and Graft Survival:** Patient and graft survival at 13 to 30 months was similar across all groups.
+
+**Conclusion:** Autologous MSC transplantation offers advantages over anti-IL-2 receptor antibody induction therapy, including lower rates of acute rejection, decreased risk of opportunistic infection, and better renal function at 1 year in patients undergoing renal transplant [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10582939__induction-therapy-with-autologous-mesenchymal-stem.docx ""10582939__induction-therapy-with-autologous-mesenchymal-stem.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"42060961-d77f-4264-861f-db1b621bef4f","Autophagy declines in aged organisms.",,"**Autophagy Decline in Aging**
+
+- Autophagy, including chaperone-mediated autophagy (CMA), is a selective mechanism for degrading cytosolic proteins in lysosomes and is crucial for cellular quality control.
+- CMA activity declines in aged organisms, leading to the accumulation of altered proteins, abnormal cellular homeostasis, and eventual functional loss characteristic of aging.
+- Restoration of CMA in aged rodents, by preventing the age-dependent decrease in the lysosomal receptor abundance, maintains autophagic activity until advanced ages. This preservation is associated with lower intracellular accumulation of damaged proteins, improved handling of protein damage, and enhanced organ function [1].
+- The decline in proteostasis, including autophagic-lysosomal potential, during aging results in the accumulation of damaged and misfolded proteins, impairing cell function and tissue homeostasis. Modulating autophagic activity can extend lifespan and protect against age-associated diseases [2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1084345__restoration-of-chaperone-mediated-autophagy-in-agi.docx ""1084345__restoration-of-chaperone-mediated-autophagy-in-agi.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10012166__the-role-of-protein-clearance-mechanisms-in-organi.docx ""10012166__the-role-of-protein-clearance-mechanisms-in-organi.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f7c688b4-a8a3-4546-8b86-17311eee1f31","Bariatric surgery has a positive impact on mental health.",,"**Positive Impact of Bariatric Surgery on Mental Health**
+
+- Bariatric surgery is associated with significant improvements in mental health, particularly in reducing the prevalence and severity of depression among patients. Studies show postoperative decreases in depression rates (8%-74% decrease) and depressive symptoms (40%-70% decrease) after surgery[1].
+- Psychological outcomes such as self-esteem and health-related quality of life also improve significantly, with peak improvements observed one year after surgery and these benefits largely maintained over a four-year follow-up period[2].
+- There are significant correlations between weight loss and improvements in depression, physical aspects of quality of life, and self-esteem, indicating that the considerable weight loss achieved through bariatric surgery contributes to better mental health[2].
+- However, while mental health improvements are notable, some evidence suggests a slow but not significant decline in psychological benefits over time, especially if weight regain occurs[2].
+
+**Summary**
+Bariatric surgery leads to sustained weight loss and is consistently associated with improvements in depression, self-esteem, and quality of life for patients, supporting its positive impact on mental health[1]​[2]​[1]​[2]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/18872233__mental-health-conditions-among-patients-seeking-an.docx ""18872233__mental-health-conditions-among-patients-seeking-an.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/43220289__psychological-outcome-4-years-after-restrictive-ba.docx ""43220289__psychological-outcome-4-years-after-restrictive-ba.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"5652a2c4-46f6-408e-ae72-d25faa9312b6","Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",,"**Basophils and Disease Development in SLE**
+
+Basophils do not counteract disease development in patients with systemic lupus erythematosus (SLE); instead, they can promote disease activity. Activation of basophils by autoreactive IgE leads to their migration to lymph nodes, where they promote T helper type 2 (T(H)2) cell differentiation and enhance the production of self-reactive antibodies. This process contributes to lupus-like nephritis in mice and is associated with increased disease activity and active lupus nephritis in individuals with SLE. Elevated serum IgE, self-reactive IgEs, and activated basophils expressing CD62 ligand (CD62L) and HLA-DR are parameters linked to increased disease activity and nephritis in SLE patients. Therefore, basophils and IgE autoantibodies amplify autoantibody production and are factors associated with disease activity and nephritis, rather than counteracting disease development [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/12670680__basophils-and-the-t-helper-2-environment-can-promo.docx ""12670680__basophils-and-the-t-helper-2-environment-can-promo.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"4ce336f7-f4bd-46f8-916c-b6e45b5cdbb3","Birth-weight is positively associated with breast cancer.",,"**Association Between Birth Weight and Breast Cancer Risk**
+
+- Multiple studies and meta-analyses indicate that higher birth weight is positively associated with an increased risk of breast cancer in adulthood.
+- The pooled relative risk per one standard deviation (0.5 kg) increment in birth weight is estimated at 1.06, with a 95% confidence interval of 1.02-1.09, based on birth records. Women with birth weights ≥4,000 g have a higher risk compared to those with lower birth weights, and birth length and head circumference are also positively associated with breast cancer risk. Among these, birth length is considered the strongest independent predictor of risk. These associations are not confounded by established breast cancer risk factors and are not modified by age or menopausal status[1].
+- A systematic review and meta-analysis found a relative risk of 1.15 (95% CI 1.09-1.21) for increased birth weight, and 1.28 (95% CI 1.11-1.48) for increased birth length, supporting the role of the intrauterine environment in predisposing women to breast cancer later in life[2].
+- The majority of studies also identified a positive link between birth weight and premenopausal breast cancer, with a combined relative risk estimate of 1.23 (95% CI 1.13-1.34) for high versus low birth weight. The mechanisms likely involve elevated levels of growth factors, such as insulin-like growth factor 2 (IGF2), which may increase the number of susceptible stem cells or initiate tumors through DNA mutations[3].
+- Heavier birth weights (≥4,000 g) are associated with increased odds ratios for breast cancer risk compared to lower birth weights, and there is no evidence for a J-shaped relationship. Other perinatal factors, such as maternal age and twin status, may also influence risk, but birth order, prematurity, and maternal smoking are unrelated[4].
+
+**Summary**
+Higher birth weight is consistently found to be a positive and independent correlate of breast cancer risk in adulthood, with the intrauterine environment and growth factors playing a significant role in this association[1]​[3]​[4]​[3]​[4]​[1]​[2]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16322674__birth-size-and-breast-cancer-risk-re-analysis-of-i.docx ""16322674__birth-size-and-breast-cancer-risk-re-analysis-of-i.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23557241__intrauterine-factors-and-risk-of-breast-cancer-a-s.docx ""23557241__intrauterine-factors-and-risk-of-breast-cancer-a-s.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/27123743__role-of-birthweight-in-the-etiology-of-breast-canc.docx ""27123743__role-of-birthweight-in-the-etiology-of-breast-canc.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/17450673__intrauterine-environments-and-breast-cancer-risk-m.docx ""17450673__intrauterine-environments-and-breast-cancer-risk-m.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"d5d5181b-9fd8-4c8e-910d-085106c2c598","Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.",,"**Blocking the Interaction Between TDP-43 and Complex I Proteins ND3 and ND6**
+
+- The available information indicates that TDP-43, both wild-type and mutant forms, binds to mitochondria-transcribed mRNAs encoding respiratory complex I subunits ND3 and ND6.
+- This binding impairs the expression of ND3 and ND6, leading to complex I disassembly and mitochondrial dysfunction.
+- Importantly, suppression of TDP-43 mitochondrial localization (which would block its interaction with ND3 and ND6) abolishes TDP-43-induced mitochondrial dysfunction and neuronal loss, and improves phenotypes in transgenic mutant TDP-43 mice.
+- Therefore, blocking the interaction between TDP-43 and ND3/ND6 does not lead to increased neuronal loss; instead, it prevents TDP-43-induced neuronal toxicity and loss, suggesting a protective effect.
+
+**Summary**
+- Blocking TDP-43's interaction with ND3 and ND6 reduces, rather than increases, TDP-43-induced neuronal loss by preventing mitochondrial dysfunction and improving neurodegenerative phenotypes [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16966326__the-inhibition-of-tdp-43-mitochondrial-localizatio.docx ""16966326__the-inhibition-of-tdp-43-mitochondrial-localizatio.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"eb9bb39b-d0ce-48a2-b4b9-6d81f16bd280","Bone marrow cells contribute to adult macrophage compartments.",,"**Bone Marrow Cells and Adult Macrophage Compartments**
+
+- Tissue-resident macrophages in adult life are primarily maintained locally within tissues, with minimal contribution from circulating monocytes. Parabiosis and fate-mapping studies confirm that monocytes do not significantly contribute to tissue macrophages under steady-state conditions.
+- After depletion of lung macrophages, repopulation mainly occurs through local proliferation of existing macrophages, which is dependent on macrophage colony-stimulating factor (M-CSF) and granulocyte macrophage colony-stimulating factor (GM-CSF), but independent of interleukin-4.
+- Following bone marrow transplantation, host macrophages retain the ability to expand when donor macrophage development is compromised, indicating functional independence.
+- These findings suggest that tissue-resident macrophages and circulating monocytes are independently maintained as mononuclear phagocyte lineages in the steady state, rather than bone marrow cells directly replenishing adult tissue macrophage compartments under normal conditions [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/12827098__tissue-resident-macrophages-self-maintain-locally.docx ""12827098__tissue-resident-macrophages-self-maintain-locally.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"7c5bbf1b-37b8-4052-833d-95b6e7337d7c","Breast cancer development is determined exclusively by genetic factors.",,"**Breast Cancer Development: Genetic and Non-Genetic Factors**
+
+- Breast cancer development is not determined exclusively by genetic factors. Both genetic and environmental (non-genetic) factors contribute to breast cancer risk.
+- Studies have shown that perinatal and intrauterine factors, such as birthweight, birth length, maternal age, and hormonal exposures during pregnancy, are associated with breast cancer risk in adulthood. These factors reflect the influence of the intrauterine environment and are not purely genetic [1]​[2]​[3]​[2]​[3]​[4].
+- Gene–environment interaction studies indicate that risks associated with genetic susceptibility polymorphisms do not vary significantly with established environmental risk factors, but environmental factors themselves (such as reproductive history, body-mass index, and hormone exposure) are established contributors to breast cancer risk [5].
+- The mechanisms underlying these associations include variation in maternal hormones, growth factors, and epigenetic events, which are influenced by both genetic and environmental factors [1]​[2]​[3]​[2]​[3]​[4].
+
+**Conclusion:**  
+Breast cancer development is influenced by a combination of genetic and non-genetic factors, including intrauterine exposures, perinatal characteristics, and environmental influences throughout life [1]​[2]​[5]​[3]​[2]​[3]​[5]​[4].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/27123743__role-of-birthweight-in-the-etiology-of-breast-canc.docx ""27123743__role-of-birthweight-in-the-etiology-of-breast-canc.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23557241__intrauterine-factors-and-risk-of-breast-cancer-a-s.docx ""23557241__intrauterine-factors-and-risk-of-breast-cancer-a-s.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/17450673__intrauterine-environments-and-breast-cancer-risk-m.docx ""17450673__intrauterine-environments-and-breast-cancer-risk-m.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16322674__birth-size-and-breast-cancer-risk-re-analysis-of-i.docx ""16322674__birth-size-and-breast-cancer-risk-re-analysis-of-i.docx""
+[5]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/18340282__gene-environment-interactions-in-7610-women-with-b.docx ""18340282__gene-environment-interactions-in-7610-women-with-b.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f18cc66d-b0e1-4fca-a5ff-4fcfe7f5a149","CCL19 is absent within dLNs.",,"**CCL19 and Draining Lymph Nodes (dLNs)**
+
+The available information does not directly state whether CCL19 is absent within draining lymph nodes. However, it is mentioned that dendritic cells (DCs) exposed to short-chain fatty acids (SCFAs) are less motile in response to CCL19 in vitro and exhibit a dampened ability to transport inhaled allergens to lung draining nodes. This suggests that CCL19 is relevant to the migration and function of DCs in the context of draining lymph nodes, implying its presence and functional role rather than absence within dLNs [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/20148808__microbiome-driven-allergic-lung-inflammation-is-am.docx ""20148808__microbiome-driven-allergic-lung-inflammation-is-am.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it does not have direct information about CCL19 being absent in draining lymph nodes and tries to infer its presence from related data. The agent response does not provide the specific information requested. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"78f0db39-0ec1-4d6d-b017-4c872127d512","CHEK2 is not associated with breast cancer.",,"**CHEK2 and Breast Cancer Association**
+
+- **Role of CHEK2:** CHEK2 is a gene involved in averting cancer development by promoting cell cycle arrest and activating DNA repair in genetically damaged cells.
+- **Previous Findings:** Studies have established a role for the CHEK2 gene in breast cancer aetiology, particularly focusing on the rare 1100delC mutation.
+- **Common Variants:** Research analyzing 14 common SNPs in CHEK2 found no convincing association between any common CHEK2 haplotype and breast cancer risk in a Swedish population.
+- **1100delC Mutation:** The 1100delC mutation was rare but showed an odds ratio of 2.26 for carriers versus noncarriers, suggesting some increased risk, though the mutation is uncommon.
+
+**Summary:** While common CHEK2 variants do not show a convincing association with breast cancer risk, the rare 1100delC mutation may confer increased risk, but its population frequency is low. Therefore, CHEK2 is not broadly associated with breast cancer through common variants, but specific rare mutations may have an impact [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/13519661__linkage-disequilibrium-mapping-of-chek2-common-var.docx ""13519661__linkage-disequilibrium-mapping-of-chek2-common-var.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"95f34067-0b2c-4a20-8823-e4281b33568f","CR is associated with higher methylation age.",,"**Caloric Restriction (CR) and Methylation Age**
+
+- Caloric restriction in mammals has been shown to extend lifespan and influence DNA methylation patterns.
+- CR results in attenuation of age-related methylation drift, meaning that animals under caloric restriction exhibit a slower rate of epigenetic changes typically associated with aging.
+- Specifically, rhesus monkeys exposed to 30% caloric restriction had blood methylation ages that appeared younger than their chronological age, indicating that CR is associated with a lower, not higher, methylation age.
+- The effects of CR on DNA methylation are detectable across different tissues and correlate with gene expression, supporting the idea that CR delays the epigenetic aging process rather than accelerating it [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/22038539__caloric-restriction-delays-age-related-methylation.docx ""22038539__caloric-restriction-delays-age-related-methylation.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"48d2e64d-9945-4a7d-823b-1a78322d23da","CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.",,"**CRP and Postoperative Mortality Following CABG Surgery**
+
+- Multiple studies indicate that preoperative C-reactive protein (CRP) levels are indeed predictive of postoperative mortality following coronary artery bypass graft (CABG) surgery.
+- Preoperative CRP levels as low as 3 mg/l are associated with increased long-term mortality and extended hospital length of stay in patients undergoing primary, nonemergent CABG surgery. Hazard ratios for mortality were significantly higher in patients with CRP levels of 3-10 mg/l and >10 mg/l compared to those with lower CRP levels [1].
+- Elevated preoperative CRP is also an independent risk factor for mid-term survival and hospitalization for cardiac causes after cardiac surgery, with higher CRP levels linked to increased in-hospital mortality and postoperative infections [2].
+- In patients with unstable coronary artery disease, elevated CRP levels are strongly related to the long-term risk of death from cardiac causes, and their effects are additive with other clinical risk indicators [3].
+
+**Summary**
+CRP is a predictive biomarker for postoperative mortality and morbidity following CABG surgery, contrary to the statement that it is not predictive [1]​[2]​[3].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/27054878__preoperative-c-reactive-protein-predicts-long-term.docx ""27054878__preoperative-c-reactive-protein-predicts-long-term.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/20887554__preoperative-c-reactive-protein-predicts-mid-term.docx ""20887554__preoperative-c-reactive-protein-predicts-mid-term.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25028913__markers-of-myocardial-damage-and-inflammation-in-r.docx ""25028913__markers-of-myocardial-damage-and-inflammation-in-r.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"cd5eda78-bdae-4d4f-adb9-3c90d32f2c31","CX3CR1 on the Th2 cells impairs T cell survival",,"**CX3CR1 Expression and T Cell Survival**
+
+CX3CR1 expression on Th2 cells does not impair T cell survival; rather, it promotes their survival and maintenance in inflamed lungs. In allergic asthma, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1, and CX3CL1 expression increases in airway tissues upon allergen challenge. CX3CR1 signaling enhances the survival of Th2 cells during airway inflammation. Blocking CX3CR1 or using CX3CR1-deficient mice leads to reduced lung disease and airway inflammation, indicating that CX3CR1 is crucial for Th2 cell survival in this context. Restoration of asthma features in CX3CR1-deficient mice by transferring wild-type CD4(+) T cells further supports the role of CX3CR1 in promoting T cell survival during inflammation. Therefore, CX3CR1 expression facilitates, rather than impairs, Th2 cell survival in inflamed lungs [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx ""21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"1c31656c-83f6-425b-b479-09853e60bbbf","CX3CR1 on the Th2 cells promotes T cell survival",,"**CX3CR1 Expression on Th2 Cells and T Cell Survival**
+
+- CX3CR1 is a receptor expressed on a fraction of CD4(+) T cells, including Th2 cells, particularly in individuals with asthma.
+- CX3CR1 signaling promotes the survival of Th2 cells in inflamed lungs, which is crucial for maintaining airway inflammation.
+- Experimental evidence shows that CX3CR1-deficient mice or wild-type mice treated with CX3CR1-blocking reagents exhibit reduced lung disease after allergen sensitization and challenge.
+- The transfer of wild-type CD4(+) T cells into CX3CR1-deficient mice restores asthma features, indicating the importance of CX3CR1 in T cell survival.
+- CX3CR1-induced survival is also observed for Th1 cells during airway inflammation, but not under homeostatic conditions or peripheral inflammation.
+- CX3CR1 and its ligand CX3CL1 are considered attractive therapeutic targets in asthma due to their role in promoting T helper cell survival and maintenance in inflamed lung tissue.
+
+All these findings highlight that CX3CR1 expression on Th2 cells is essential for their survival during airway inflammation, contributing to the persistence of allergic asthma symptoms [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx ""21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e77c2474-5197-45ad-86ee-d76ac16ae38c","CX3CR1 on the Th2 cells promotes airway inflammation.",,"**CX3CR1 Expression on Th2 Cells and Airway Inflammation**
+
+- CX3CR1 is a receptor expressed on a fraction of CD4(+) T helper type 2 (Th2) cells in people with asthma.
+- CX3CL1, the ligand for CX3CR1, is upregulated in airway smooth muscle, lung endothelium, and epithelium following allergen challenge.
+- CX3CR1 signaling promotes the survival and maintenance of Th2 cells in inflamed lungs, which is crucial for sustaining airway inflammation.
+- Experimental evidence shows that CX3CR1-deficient mice or wild-type mice treated with CX3CR1-blocking reagents exhibit reduced lung disease after allergen sensitization and challenge.
+- Restoration of asthma features occurs when wild-type CD4(+) T cells are transferred into CX3CR1-deficient mice, highlighting the role of CX3CR1 in Th2 cell survival and airway inflammation.
+- CX3CR1 and CX3CL1 are considered attractive therapeutic targets for asthma due to their role in promoting Th2 cell survival and airway inflammation.
+
+All these findings support that CX3CR1 expression on Th2 cells promotes airway inflammation by enhancing Th2 cell survival in the lung [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx ""21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e5c80869-cff9-437b-aa6f-05437abe6eb8","CX3CR1 on the Th2 cells suppresses airway inflammation.",,"**CX3CR1 on Th2 Cells and Airway Inflammation**
+
+CX3CR1 does not suppress airway inflammation; rather, it promotes it by supporting the survival and maintenance of T helper cells in inflamed lungs. In allergic asthma, which is dominated by Th2 cells, a fraction of CD4(+) T cells express the CX3CL1 receptor, CX3CR1. CX3CL1 expression increases in airway smooth muscle, lung endothelium, and epithelium upon allergen challenge. CX3CR1-deficient mice or wild-type mice treated with CX3CR1-blocking reagents show reduced lung disease after allergen sensitization and challenge. CX3CR1 signaling promotes Th2 cell survival in inflamed lungs, and blocking CX3CR1 prevents airway inflammation. Therefore, CX3CR1 and CX3CL1 are considered attractive therapeutic targets for asthma, as their inhibition reduces airway inflammation rather than suppresses it [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx ""21366394__cx3cr1-is-required-for-airway-inflammation-by-prom.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"ef1fef68-d5e2-45d8-b61a-22586fcd6169","Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.",,"**Alcohol Aldehyde Dehydrogenase Deficiency and Drinking Behavior**
+
+- Individuals who are homozygous for the null variant (*2*2) of the aldehyde dehydrogenase 2 (ALDH2) gene experience adverse symptoms when drinking alcohol.
+- As a result, these individuals tend to drink considerably less alcohol compared to wild-type homozygotes (*1*1) or heterozygotes.
+- This genetic difference influences alcohol drinking behavior, with carriers of the deficiency mutation consuming less alcohol than non-carriers [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/3067015__alcohol-intake-and-blood-pressure-a-systematic-rev.docx ""3067015__alcohol-intake-and-blood-pressure-a-systematic-rev.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f14d1141-f011-496c-b2a6-57e8be874e66","Cataract and trachoma are the primary cause of blindness in Southern Sudan.",,"**Primary Causes of Blindness in Southern Sudan**
+
+- **Cataract and Trachoma**: Cataract and trachoma are widely recognized as major causes of blindness in Southern Sudan. While the exact magnitude and geographical distribution are largely unknown, surveys and studies have consistently identified these conditions as significant contributors to visual impairment in the region [1].
+- **Trachoma**: Recent surveys in Ayod County and other regions have shown trachoma to be a serious cause of blindness, with extremely high prevalence rates of active trachoma and trichiasis. Trachoma is considered an unnecessary public health problem, and the implementation of the SAFE strategy (Surgery, Antibiotics, Facial hygiene, Environmental improvements) is recommended to eliminate blinding trachoma [2]​[3].
+- **Cataract**: Although specific prevalence data for cataract is not detailed in the available sources, it is commonly cited alongside trachoma as a primary cause of blindness in Southern Sudan [1].
+
+**Summary**
+Cataract and trachoma are indeed primary causes of blindness in Southern Sudan, with trachoma being particularly prevalent and requiring urgent public health interventions [1]​[2]​[3]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10536636__prevalence-and-causes-of-blindness-and-low-vision.docx ""10536636__prevalence-and-causes-of-blindness-and-low-vision.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/7655029__the-burden-of-trachoma-in-ayod-county-of-southern.docx ""7655029__the-burden-of-trachoma-in-ayod-county-of-southern.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/29090823__the-epidemiology-of-trachoma-in-eastern-equatoria.docx ""29090823__the-epidemiology-of-trachoma-in-eastern-equatoria.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"b37539bb-057e-44be-a94a-8703dc3961ba","Cell autonomous sex determination in somatic cells does not occur in Galliformes.",,"**Cell Autonomous Sex Determination in Galliformes**
+
+- Studies on chickens, which are Galliformes, have demonstrated that somatic sex identity is indeed cell-autonomous. Research involving gynandromorph chickens (individuals with one side male and the other female) showed that male and female avian somatic cells possess an inherent sex identity.
+- Experimental transplantation of presumptive mesoderm between embryos of reciprocal sexes resulted in chimaeric gonads. In these mixed-sex chimaeras, donor cells were excluded from the functional structures of the host gonad, and female tissue transplanted into a male host retained its female identity and expressed female markers, even within a developing testis.
+- This evidence indicates that, in birds such as chickens, sexual differentiation is substantively cell autonomous, meaning somatic cells retain their sex identity independent of the gonadal environment.
+
+Therefore, cell autonomous sex determination does occur in Galliformes, contrary to the statement provided [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4388470__somatic-sex-identity-is-cell-autonomous-in-the-chi.docx ""4388470__somatic-sex-identity-is-cell-autonomous-in-the-chi.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f966792a-792c-4052-b9d0-89b9da987936","Cell autonomous sex determination in somatic cells occurs in Passeriformes.",,"**Cell Autonomous Sex Determination in Somatic Cells in Passeriformes**
+
+- The available sources discuss cell autonomous sex determination in birds, specifically in chickens. Studies on lateral gynandromorph chickens demonstrated that avian somatic cells possess an inherent sex identity and that sexual differentiation in birds is substantively cell autonomous. This was shown by transplantation experiments where donor cells retained their original sex identity and were excluded from functional structures of the host gonad, indicating cell autonomy in sex determination for somatic cells in chickens.
+- However, there is no direct information in the sources about cell autonomous sex determination in Passeriformes (the largest order of birds, including songbirds). The findings in chickens suggest that cell autonomous sex determination may be a feature in birds generally, but the sources do not specifically confirm this for Passeriformes [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4388470__somatic-sex-identity-is-cell-autonomous-in-the-chi.docx ""4388470__somatic-sex-identity-is-cell-autonomous-in-the-chi.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it does not have direct information about cell autonomous sex determination in Passeriformes and only discusses findings in chickens. The agent response does not provide the requested information for Passeriformes and the alternative about chickens does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"ea0763f4-2f03-49db-b720-c26c292bc6d6","Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.",,"**Sporulation Efficiency Defect in clpC Mutants of Bacillus subtilis**
+
+- The clpC operon in Bacillus subtilis is regulated by stress induction pathways and is negatively regulated by the CtsR protein, which represses its own operon and other class III heat shock genes. Deletion of ctsR leads to high expression of clpC and clpP under nonstressed conditions, and further increases after heat shock, indicating the importance of clpC regulation for cellular stress responses [1].
+- Clp-controlled proteolysis, including ClpC, plays a substantial role under stress conditions. The precise regulation of Clp proteins at both posttranscriptional and posttranslational levels is necessary to meet the needs of Bacillus subtilis, especially during stress and developmental processes such as sporulation [2].
+- Although the documents do not explicitly state that cells lacking clpC have a defect in sporulation efficiency, the critical role of ClpC in stress response and regulation of heat shock genes suggests that its absence could impair processes like sporulation, which require proper stress management and protein regulation [2]​[1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/34386619__the-first-gene-of-the-bacillus-subtilis-clpc-opero.docx ""34386619__the-first-gene-of-the-bacillus-subtilis-clpc-opero.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/12881593__fine-tuning-in-regulation-of-clp-protein-content-i.docx ""12881593__fine-tuning-in-regulation-of-clp-protein-content-i.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says the documents do not explicitly state that cells lacking clpC have a defect in sporulation efficiency. It offers related information about ClpC's role but does not directly answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"172143fe-4941-4ec0-98c2-f200f4f71031","Cells undergoing methionine restriction may activate miRNAs.",,"**Activation of miRNAs During Stress and Methionine Restriction**
+
+- Emerging data suggest that microRNAs (miRNAs) are instrumental in a variety of stress responses, in addition to their recognized role in development.
+- miRNAs, which typically suppress expression of target transcripts, may become activators of expression during stress conditions.
+- This activation can be explained by new interactions of miRNA/Argonaute complexes with RNA-binding proteins that relocate from different subcellular compartments during stress.
+
+While methionine restriction is not specifically mentioned, the general principle that miRNAs can switch from repressors to activators during cellular stress may apply to cells undergoing methionine restriction, as this is a form of metabolic stress [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2251426__micrornas-a-safeguard-against-turmoil.docx ""2251426__micrornas-a-safeguard-against-turmoil.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says methionine restriction is not specifically mentioned in the source but discusses miRNA activation during stress in general. It provides related information but not a direct answer about methionine restriction. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"fc203588-e1b6-4dc2-8b46-6cace4e98813","Cellular aging closely links to an older appearance.",,"**Cellular Aging and Older Appearance**
+
+- Cellular aging is characterized by a progressive loss of physiological integrity, which leads to impaired function and increased vulnerability to death. This deterioration is a primary risk factor for major human pathologies and is associated with visible signs of aging, such as an older appearance [1].
+- In human skin, the expression of the cell-cycle regulating gene p16INK4A increases with age, and the number of p16INK4A positive cells is significantly higher in elderly individuals compared to younger groups. This increase is observed in both the epidermis and dermis, which have different proliferative activities. The correlation between p16INK4A expression and chronological aging in human skin makes it a biomarker for human aging in vivo, directly linking cellular aging to the visible signs of aging [2].
+- Cellular senescence, a stable form of cell-cycle arrest, is observed in aged or damaged tissues and affects the regenerative reserve of tissues, contributing to organismal aging and the older appearance [3].
+- Epigenetic alterations and changes in transcriptional networks also play a crucial role in age-dependent decline, affecting cellular function and stress resistance, which further contributes to the progression of aging and the physical signs associated with it [4]​[5].
+
+In summary, cellular aging processes, including increased senescence and specific gene expression changes, are closely linked to the visible signs of aging and an older appearance. [1]​[2]​[3]​[4]​[5]
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/3230557__the-hallmarks-of-aging.docx ""3230557__the-hallmarks-of-aging.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/19343151__p16ink4a-is-a-robust-in-vivo-biomarker-of-cellular.docx ""19343151__p16ink4a-is-a-robust-in-vivo-biomarker-of-cellular.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/15521377__keeping-your-senescent-cells-under-control.docx ""15521377__keeping-your-senescent-cells-under-control.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/22264117__the-aging-epigenome.docx ""22264117__the-aging-epigenome.docx""
+[5]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/6040392__the-role-of-epigenetics-in-aging-and-age-related-d.docx ""6040392__the-role-of-epigenetics-in-aging-and-age-related-d.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"4ad770fc-a401-4e68-a01f-8f3fb34cfb4d","Chenodeosycholic acid treatment increases whole-body energy expenditure.",,"**Chenodeoxycholic Acid and Energy Expenditure**
+
+- Oral supplementation of the bile acid chenodeoxycholic acid (CDCA) in humans has been shown to increase brown adipose tissue (BAT) activity.
+- Treatment of healthy female subjects with CDCA for 2 days resulted in increased BAT activity and whole-body energy expenditure.
+- In vitro, CDCA or specific TGR5 agonists increased mitochondrial uncoupling and D2 expression in primary human brown adipocytes, effects not observed in white adipocytes.
+- These findings suggest that bile acids, such as CDCA, can activate BAT and increase energy expenditure in humans [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1568684__the-bile-acid-chenodeoxycholic-acid-increases-huma.docx ""1568684__the-bile-acid-chenodeoxycholic-acid-increases-huma.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"5e9fe1bd-c285-44c9-b939-1408b939d647","Chenodeosycholic acid treatment reduces whole-body energy expenditure.",,"**Chenodeoxycholic Acid and Energy Expenditure**
+
+Chenodeoxycholic acid (CDCA) treatment does not reduce whole-body energy expenditure; instead, it increases it. In a study involving 12 healthy female subjects, oral supplementation of CDCA for 2 days resulted in increased brown adipose tissue (BAT) activity and whole-body energy expenditure. Additionally, in vitro treatment of primary human brown adipocytes with CDCA or specific TGR5 agonists increased mitochondrial uncoupling and D2 expression, effects not observed in white adipocytes. These findings suggest that bile acids like CDCA can activate BAT and enhance energy expenditure in humans [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1568684__the-bile-acid-chenodeoxycholic-acid-increases-huma.docx ""1568684__the-bile-acid-chenodeoxycholic-acid-increases-huma.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"3e69ba21-b3d4-4d72-bd57-a534129c0935","Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",,"**Chronic Aerobic Exercise and Endothelial Function**
+
+- Chronic aerobic exercise increases the production of nitric oxide (NO) in vascular endothelial cells, which is a potent vasodilator and has antiatherosclerotic properties.
+- Exercise training enhances the expression of endothelial nitric oxide synthase (eNOS) and inducible nitric oxide synthase (iNOS) genes, leading to increased NO production in endothelial cells.
+- This increase in NO production improves vasodilating mechanisms, as evidenced by enhanced endothelium-mediated relaxation and vasodilation in various vascular beds.
+- Regular aerobic exercise also raises plasma nitrite/nitrate (NOx) concentrations, a stable end product of NO, and cyclic guanosine monophosphate (cGMP), a second messenger of NO, indicating improved NO-mediated vascular function.
+- These adaptations result in favorable physiological effects, such as reduced blood pressure and improved vascular tone, which may help prevent the progression of atherosclerosis and lower cardiovascular risk in both young and elderly individuals.
+- Exercise-induced improvements in endothelial function are observed in both large arteries and microcirculation, and the effects may be distributed nonuniformly throughout the vascular system depending on the mode, frequency, and intensity of exercise training[1]​[2]​[3]​[2]​[3]​[4]​[5]​[6].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/32322418__moderate-regular-exercise-increases-basal-producti.docx ""32322418__moderate-regular-exercise-increases-basal-producti.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/46743299__chronic-exercise-increases-both-inducible-and-endo.docx ""46743299__chronic-exercise-increases-both-inducible-and-endo.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25822299__effects-of-exercise-training-of-8-weeks-and-detrai.docx ""25822299__effects-of-exercise-training-of-8-weeks-and-detrai.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/35271381__exercise-training-induced-adaptations-in-the-coron.docx ""35271381__exercise-training-induced-adaptations-in-the-coron.docx""
+[5]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10697096__vasodilator-responses-of-coronary-resistance-arter.docx ""10697096__vasodilator-responses-of-coronary-resistance-arter.docx""
+[6]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/752423__aging-habitual-exercise-and-dynamic-arterial-compl.docx ""752423__aging-habitual-exercise-and-dynamic-arterial-compl.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"9bb6e7f5-1d1f-432a-a740-f0561731e677","Cold exposure increases BAT recruitment.",,"**Cold Exposure and BAT Recruitment**
+
+- Cold exposure stimulates the recruitment and activation of brown adipose tissue (BAT), which is specialized for energy expenditure and heat production.
+- Prolonged cold exposure can induce the browning of white adipose tissue, leading to the formation of beige adipocytes that share thermogenic properties with classical brown adipocytes, including high mitochondrial content and UCP1 expression.
+- This process increases overall brown fat activity, energy expenditure, and can limit weight gain, making BAT activation a promising target for treating obesity and related metabolic disorders.
+- The transition from white to brown (browning) involves key transcriptional events and is considered an attractive approach to address metabolic disorders such as obesity and type 2 diabetes[1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14865329__brown-fat-and-browning-for-the-treatment-of-obesit.docx ""14865329__brown-fat-and-browning-for-the-treatment-of-obesit.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/29381091__brown-and-white-adipose-tissues-intrinsic-differen.docx ""29381091__brown-and-white-adipose-tissues-intrinsic-differen.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"fab115ad-5b61-4c55-a312-4d34ca6f01e6","Cold exposure reduces BAT recruitment.",,"**Cold Exposure and BAT Recruitment**
+
+- Cold exposure actually stimulates brown adipose tissue (BAT) recruitment and activity, rather than reducing it. Upon cold exposure, sympathetic neurons activate BAT to express uncoupling protein 1 (UCP1), which induces energy dissipation and thermogenesis. Increased UCP1 expression is associated with reduced obesity in mice and leanness in humans. However, certain factors like Sestrin2 and antioxidants can inhibit UCP1 expression, thereby decreasing thermogenesis and increasing fat accumulation. This suggests that while cold exposure generally promotes BAT recruitment, molecular regulators can modulate this effect [1].
+- Additionally, cold exposure leads to the 'browning' of white adipose tissue, where most 'beige' adipocytes stem from de novo–differentiated adipocytes, indicating increased recruitment and differentiation in response to cold [2].
+- In genetically obese (ob/ob) mice, cold exposure increases norepinephrine turnover in BAT, but the overall sympathetic nervous system activity remains lower compared to lean mice, contributing to defective thermogenesis [3].
+
+**Summary**
+Cold exposure typically promotes BAT recruitment and thermogenic activity, but this process can be inhibited by specific molecular regulators or impaired in certain genetic models [1]​[2]​[3].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/36838958__sestrin2-inhibits-uncoupling-protein-1-expression.docx ""36838958__sestrin2-inhibits-uncoupling-protein-1-expression.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/20532591__tracking-adipogenesis-during-white-adipose-tissue.docx ""20532591__tracking-adipogenesis-during-white-adipose-tissue.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25687558__diminished-sympathetic-nervous-system-activity-in.docx ""25687558__diminished-sympathetic-nervous-system-activity-in.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"2ee6f796-3905-4147-a63b-eb3d13c0143a","Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.",,"**Combination Nicotine Replacement Therapies with Varenicline or Bupropion: Long-Term Abstinence Rates**
+
+- **Combination of Varenicline and Bupropion:** In a randomized clinical trial, the combination of varenicline and bupropion sustained-release (SR) was compared to varenicline monotherapy in adult cigarette smokers. At 52 weeks, prolonged smoking abstinence rates were 30.9% for the combination therapy group and 24.5% for the varenicline monotherapy group. The odds ratio was 1.39 (95% CI, 0.93-2.07; P = .11), indicating that the difference was not statistically significant. Similarly, 7-day point-prevalence abstinence rates were 36.6% for the combination group and 29.2% for monotherapy (OR, 1.40; 95% CI, 0.96-2.05; P = .08), also not statistically significant. Therefore, combination therapy did not lead to significantly higher long-term abstinence rates at 52 weeks compared to varenicline monotherapy[1].
+
+- **Combination Nicotine Replacement Therapy (NRT) and Varenicline:** Network meta-analyses show that varenicline is not more effective than combination NRT (OR 1.06; 95% CredI 0.75 to 1.48), and combination NRT outperformed single formulations. However, combination NRT and varenicline are equally effective as quitting aids, and there is no evidence that combining nortriptyline or bupropion with NRT enhances the effect compared with NRT alone[2].
+
+**Conclusion:** Current evidence does not support that combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy. The differences observed are not statistically significant, and combination NRT and varenicline are considered equally effective[1]​[2].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/11614737__combination-varenicline-and-bupropion-sr-for-tobac.docx ""11614737__combination-varenicline-and-bupropion-sr-for-tobac.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/5114940__pharmacological-interventions-for-smoking-cessatio.docx ""5114940__pharmacological-interventions-for-smoking-cessatio.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"73f68dff-998a-41ad-b492-eacffa913a8b","Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",,"**Effectiveness of Combining PI3K and MEK Inhibitors in KRAS Mutant Tumors**
+
+- Studies in murine lung cancer models show that KRAS mutant tumors do not respond substantially to single-agent PI3K inhibitors such as NVP-BEZ235.
+- However, combining NVP-BEZ235 (a dual pan-PI3K and mTOR inhibitor) with a MEK inhibitor (ARRY-142886) results in marked synergy, significantly shrinking KRAS-mutant cancers.
+- This suggests that inhibitors of the PI3K-mTOR pathway, when combined with MEK inhibitors, may effectively treat KRAS mutated lung cancers, whereas single-agent PI3K inhibition is insufficient for these tumors.
+- Additional research in KRAS-mutant pancreatic cancer cell lines indicates that concurrent PI3K inhibition with direct ERK inhibition causes synergistic cell death, further supporting the benefit of combination therapy targeting these pathways[1]​[2].
+
+**Challenges and Considerations**
+- Resistance mechanisms, such as enhanced basal PI3K-AKT-mTOR signaling, may limit the effectiveness of ERK inhibitors alone, highlighting the importance of combination strategies.
+- The combination approach may be necessary to overcome compensatory mechanisms and achieve effective tumor suppression in KRAS-mutant cancers[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4961038__effective-use-of-pi3k-and-mek-inhibitors-to-treat.docx ""4961038__effective-use-of-pi3k-and-mek-inhibitors-to-treat.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4920376__long-term-erk-inhibition-in-kras-mutant-pancreatic.docx ""4920376__long-term-erk-inhibition-in-kras-mutant-pancreatic.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"938acb51-5975-4729-a5a4-97ee10f4c73f","Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.",,"**Commelina yellow mottle virus (CoYMV) Genome Size**
+
+- The genome of Commelina yellow mottle virus (CoYMV) is composed of 7489 base pairs.
+- It is a circular double-stranded DNA virus and belongs to the group of non-enveloped bacilliform plant viruses.
+- The genome contains three open reading frames capable of encoding proteins of 23, 15, and 216 kilodaltons, with the function of the 23 and 15 kd proteins currently unknown.
+- The 216 kd polypeptide is believed to be a polyprotein that is processed to yield the virion coat protein, a protease, and replicase (reverse transcriptase and ribonuclease H) [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14376683__properties-of-commelina-yellow-mottle-virus-s-comp.docx ""14376683__properties-of-commelina-yellow-mottle-virus-s-comp.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"76c9a145-88d2-44c9-989f-766791cba13a","Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.",,"**Crossover Hot Spots in Saccharomyces cerevisiae Promoters**
+
+- Previous studies using rad50S or sae2Δ mutants reported large “DSB-hot” regions separated by “DSB-cold” domains, suggesting that some regions, including promoters, might lack double-strand break (DSB) activity.
+- However, a novel mapping method in processing-capable, repair-defective dmc1Δ and dmc1Δ rad51Δ mutants revealed that DSBs, which initiate meiotic recombination, are observed at known hot spots and also in most previously identified “DSB-cold” regions, including near centromeres and telomeres.
+- This indicates that DSBs—and thus crossover hot spots—are distributed much more uniformly across the genome than previously believed, and substantial DSB activity can occur in regions previously thought to be cold, such as promoters.
+
+Therefore, the assertion that crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae is not fully supported by recent findings, as DSB activity (which underlies crossover hot spots) can be present in these regions [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10874408__mapping-meiotic-single-strand-dna-reveals-a-new-la.docx ""10874408__mapping-meiotic-single-strand-dna-reveals-a-new-la.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"a84411c9-8dc0-4bbc-9302-c580a2a2132d","Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",,"**Crosstalk Between Dendritic Cells (DCs) and Innate Lymphoid Cells (ILCs) in Intestinal Homeostasis**
+
+- **Mechanism of Interaction:**
+  - Dendritic cells (specifically CD103(-)CD11b(+) DCs) produce TNF-α, which synergizes with IL-23 to drive IL-17A production by ILCs. This demonstrates a previously unrecognized layer of cellular crosstalk between DCs and ILCs in the intestine.
+  - The transcription factor T-bet suppresses the expression of IL-7R, a key molecule involved in controlling intestinal ILC homeostasis, further influencing the balance and function of these cells.
+
+- **Impact on Disease:**
+  - In mice lacking T-bet in the innate immune system, this crosstalk is disrupted, leading to microbiota-dependent colitis. Excess TNF-α production, triggered by pathogens such as Helicobacter typhlonius, promotes colitis by enhancing the activity of ILCs.
+  - Blocking IL-7R signaling results in a dramatic reduction in intestinal ILCs and attenuates colitis, highlighting the importance of this pathway in maintaining intestinal homeostasis.
+
+- **Summary:**
+  - The interplay between mucosal dendritic cells, ILCs, and the intestinal microbiota is essential for regulating inflammation and maintaining intestinal health. Disruption of this crosstalk can lead to inflammatory diseases such as colitis, emphasizing the need for balanced signaling between these immune cell types [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/20310709__the-transcription-factor-t-bet-regulates-intestina.docx ""20310709__the-transcription-factor-t-bet-regulates-intestina.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f82ce53a-cc13-4ed9-a37c-a7bffb76302e","Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",,"**Cytochrome c Release During Apoptosis**
+
+- Cytochrome c is released from the mitochondrial intermembrane space to the cytosol as a key event in apoptosis.
+- This process is regulated by mitochondrial outer membrane permeabilization (MOMP), which is controlled by proteins of the Bcl-2 family.
+- Proapoptotic proteins such as Bax and Bak are required for MOMP, while antiapoptotic Bcl-2 proteins (including Bcl-2, Bcl-xL, Mcl-1) prevent it.
+- BH3-only proteins interfere with antiapoptotic Bcl-2 members and/or activate Bax and Bak, facilitating cytochrome c release.
+- The release of cytochrome c leads to activation of downstream apoptotic pathways, including caspase activation and DNA fragmentation [1]​[2]​[3]​[4].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/39381118__at-the-gates-of-death.docx ""39381118__at-the-gates-of-death.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/8654183__bax-translocation-and-mitochondrial-fragmentation.docx ""8654183__bax-translocation-and-mitochondrial-fragmentation.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25439264__homocysteine-induces-trophoblast-cell-death-with-a.docx ""25439264__homocysteine-induces-trophoblast-cell-death-with-a.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/9588931__quercetin-attenuates-vascular-calcification-by-inh.docx ""9588931__quercetin-attenuates-vascular-calcification-by-inh.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"ad9a1268-fcd8-48d2-a1c0-04b3346173f6","Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.",,"**Iron-Responsive Element Binding in mRNA Regulation**
+
+- Iron-responsive element-binding proteins (such as IRP2) are known to regulate mitochondrial function and iron metabolism in the lungs, as demonstrated in studies involving COPD susceptibility and mitochondrial iron loading. These proteins interact with iron-responsive elements (IREs) on mRNAs, influencing the expression of genes involved in iron uptake and homeostasis.
+- The regulation of mRNAs encoding iron uptake proteins is essential for controlling iron homeostasis and preventing toxicity. Multiple RNA surveillance pathways, including ribonucleolytic pathways, contribute to the degradation and surveillance of aberrant forms of these transcripts, ensuring proper expression levels in yeast and other organisms.
+- The expression of mRNAs encoding iron uptake or mobilization proteins can be altered in the absence of certain ribonucleases, leading to the accumulation of extended forms of these mRNAs and increased sensitivity to iron toxicity, highlighting the importance of RNA surveillance in iron regulation.
+
+These findings collectively support the role of cytosolic proteins binding to iron-responsive elements on mRNAs coding for DMT1 and other proteins involved in iron uptake, thereby regulating iron metabolism and preventing toxicity [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16120395__multiple-rna-surveillance-pathways-limit-aberrant.docx ""16120395__multiple-rna-surveillance-pathways-limit-aberrant.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/3553087__mitochondrial-iron-chelation-ameliorates-cigarette.docx ""3553087__mitochondrial-iron-chelation-ameliorates-cigarette.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"87f842f8-7258-4db7-80d6-1436e6f168a4","DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",,"**DMRT1 and Epigenetic Regulation by the MHM Region**
+
+- The MHM (male hypermethylated) region is located near the middle of the short arm of the Z chromosome in chickens, adjacent to the DMRT1 locus.
+- In female chickens, the MHM region is transcribed into heterogeneous, high molecular-mass, non-coding RNA, which accumulates at the site of transcription in the nucleus next to the DMRT1 locus.
+- In males, the MHM region is extensively methylated, leading to transcriptional silence. This methylation is likely responsible for the lack of transcription in males.
+- Treatment of male embryonic fibroblasts with 5-azacytidine (a demethylating agent) results in hypomethylation and active transcription of the MHM region, indicating that methylation status directly affects its activity.
+- The transcriptional activity and methylation state of the MHM region suggest a possible role in regulating the DMRT1 locus, potentially contributing to sex determination mechanisms in chickens.
+
+**Summary**
+The MHM region, through its methylation and transcriptional activity, is positioned adjacent to DMRT1 and may play a role in its epigenetic regulation, particularly in female cells where the region is hypomethylated and actively transcribed [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4085204__transcripts-of-the-mhm-region-on-the-chicken-z-chr.docx ""4085204__transcripts-of-the-mhm-region-on-the-chicken-z-chr.docx""","Qualità generale","Fail",,"Alcune informazioni non basate sulle fonti: The claim that the MHM region is adjacent to DMRT1 and is transcribed in female chickens is in the knowledge. The agent response also states that methylation silences the MHM region in males, which is in the knowledge. The claim that the MHM region epigenetically regulates DMRT1 is not in the knowledge. La risposta è pertinente e completa."
+"74f6d96c-5fe7-4e13-a22c-a9a2560b9d2c","De novo assembly of sequence data has more specific contigs than unassembled sequence data.",,"**De Novo Assembly and Contig Specificity**
+
+- De novo assembly of sequence data involves reconstructing longer contiguous sequences (contigs) from short sequencing reads without the use of a reference genome.
+- This process enables the recovery of full-length transcripts or genomic regions, including alternatively spliced isoforms and recently duplicated genes, which are often fragmented or ambiguous in unassembled sequence data.
+- Assembled contigs are more specific because they represent reconstructed sequences that integrate information from overlapping reads, reducing ambiguity and increasing completeness compared to raw, unassembled reads.
+- De novo assembly methods, such as Trinity, efficiently construct and analyze sets of de Bruijn graphs to fully reconstruct a large fraction of transcripts, providing a unified solution for transcriptome reconstruction, especially in the absence of a reference genome [1].
+
+**Challenges and Considerations**
+- The specificity and completeness of contigs depend on the quality and coverage of the sequence data.
+- GC bias and coverage depth can affect assembly fragmentation and accuracy, but increasing the total amount of sequencing data can help rescue assembly completeness [2].
+
+**Conclusion**
+- De novo assembly generally results in more specific and informative contigs compared to unassembled sequence data, facilitating downstream analyses and interpretation [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/32770503__full-length-transcriptome-assembly-from-rna-seq-da.docx ""32770503__full-length-transcriptome-assembly-from-rna-seq-da.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14464451__effects-of-gc-bias-in-next-generation-sequencing-d.docx ""14464451__effects-of-gc-bias-in-next-generation-sequencing-d.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"360f90d5-b9fe-46ae-9553-ddd5faec3623","Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.",,"**Deamination of Cytidine to Uridine in Viral DNA**
+
+- The cellular protein CEM15/APOBEC3G acts as a DNA deaminase, converting deoxycytidine to deoxyuridine within the retroviral minus (first)-strand cDNA.
+- This process results in massive deamination, which triggers catastrophic G-to-A mutations in the viral genome.
+- Such mutations can lead to viral destruction and are a major strategy of innate immunity against retroviruses.
+- The HIV virion infectivity factor (Vif) can protect viruses from this CEM15/APOBEC3G-dependent restriction, highlighting the importance of this mechanism in viral defense and sequence variation [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/544971__dna-deamination-mediates-innate-immunity-to-retrov.docx ""544971__dna-deamination-mediates-innate-immunity-to-retrov.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"0d50e184-037c-48fe-a50c-891fc632626f","Deleting Raptor reduces G-CSF levels.",,"**Assessment of Raptor Deletion and G-CSF Levels**
+
+- The available information indicates that deletion of raptor, an essential component of mTORC1, impairs Th17 differentiation in CD4(+) T cells by affecting the PI3K-Akt-mTORC1-S6K1/2 axis. This axis is crucial for T cell activation, survival, and proliferation, and its suppression impacts Th17 differentiation through regulation of Gfi1 and nuclear translocation of RORγ [1].
+- There is no direct evidence in the provided sources linking raptor deletion to reduced G-CSF levels. G-CSF is discussed in the context of IL-17-mediated granulopoiesis and mTOR signaling in cancer cells, but not specifically in relation to raptor deletion [2]​[3]​[4].
+
+**Conclusion**
+- Based on the available information, deletion of raptor impairs Th17 differentiation but there is no direct evidence that it reduces G-CSF levels in the cited sources [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/22174015__pi3k-akt-mtorc1-s6k1-2-axis-controls-th17-differen.docx ""22174015__pi3k-akt-mtorc1-s6k1-2-axis-controls-th17-differen.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/24612804__requirement-of-endogenous-stem-cell-factor-and-gra.docx ""24612804__requirement-of-endogenous-stem-cell-factor-and-gra.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2014909__oncogenic-mtor-signaling-recruits-myeloid-derived.docx ""2014909__oncogenic-mtor-signaling-recruits-myeloid-derived.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/5774746__a-link-between-inflammation-and-metastasis-serum-a.docx ""5774746__a-link-between-inflammation-and-metastasis-serum-a.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it cannot provide direct evidence that deleting raptor reduces G-CSF levels. It explains related findings but does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"9f74d437-9215-4a4f-8998-7607b90b6b1b","Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.",,"**Deletion of αvβ8 and Spontaneous Inflammatory Phenotype**
+
+- Deletion of integrin αvβ8 specifically in regulatory T (Treg) cells does not result in a spontaneous inflammatory phenotype.
+- This suggests that the αvβ8 pathway is not essential for Treg-cell-mediated maintenance of immune homeostasis under normal conditions.
+- However, Treg cells lacking αvβ8 are unable to suppress pathogenic T cell responses during active inflammation, indicating that αvβ8 is crucial for controlling immune responses in inflammatory settings [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/17997584__integrin-v-8-mediated-tgf-activation-by-effector-r.docx ""17997584__integrin-v-8-mediated-tgf-activation-by-effector-r.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"33128bcd-1717-4b9b-addf-fe071bb0f3af","Dexamethasone decreases risk of postoperative bleeding.",,"**Dexamethasone and Postoperative Bleeding Risk**
+
+- Dexamethasone is widely used to prevent postoperative nausea and vomiting (PONV) in children undergoing tonsillectomy.
+- However, evidence from randomized trials indicates that while dexamethasone dose-dependently decreases the risk of PONV, it is actually associated with an increased risk of postoperative bleeding, especially at higher doses (0.5 mg/kg). The highest bleeding risk was observed at this dose, and emergency reoperations for bleeding occurred only in children who had received dexamethasone. The trial was stopped early for safety reasons due to this increased bleeding risk [1].
+- Therefore, dexamethasone does not decrease the risk of postoperative bleeding; it may increase it, particularly at higher doses. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23349986__dexamethasone-and-risk-of-nausea-and-vomiting-and.docx ""23349986__dexamethasone-and-risk-of-nausea-and-vomiting-and.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"b1f32839-5bda-406e-9975-af91049bcffc","Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.",,"**Risk of Bleeding Events in Diabetic Patients with Acute Coronary Syndrome**
+
+- Diabetic patients with acute coronary syndromes (ACS) are recognized to have high platelet reactivity, which increases their risk for ischemic events and bleeding after ACS. This risk is evident both in the short-term and long-term management of these patients [1]​[2].
+- In clinical trials, such as the PLATO and TRITON-TIMI 38 studies, diabetic patients were shown to have increased risks for both ischemic and bleeding events post-ACS. However, newer antiplatelet agents like ticagrelor and prasugrel, when compared to clopidogrel, reduced ischemic events without a significant increase in major bleeding rates, regardless of diabetic status or glycemic control [1]​[2].
+- The net clinical benefit of more intensive antiplatelet therapy (prasugrel) was greater in diabetic patients, as they experienced a reduction in ischemic events without an observed increase in major bleeding compared to clopidogrel [2].
+- In-hospital switching between antiplatelet agents is common in ACS patients, and while switching to newer agents may be associated with a higher risk of bleeding, studies have not shown a significant increase in major adverse cardiovascular events or major bleeding when switching between agents in routine practice [3]​[4].
+
+**Summary**
+Diabetic patients with ACS are at increased risk for both ischemic and bleeding events. The choice and intensity of antiplatelet therapy can influence these risks, with newer agents offering improved outcomes without significantly increasing major bleeding. Careful selection and monitoring of antiplatelet therapy are essential in this population [1]​[2]​[3]​[4].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23783727__ticagrelor-vs-clopidogrel-in-patients-with-acute-c.docx ""23783727__ticagrelor-vs-clopidogrel-in-patients-with-acute-c.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/6158879__greater-clinical-benefit-of-more-intensive-oral-an.docx ""6158879__greater-clinical-benefit-of-more-intensive-oral-an.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/19308127__in-hospital-switching-of-oral-p2y12-inhibitor-trea.docx ""19308127__in-hospital-switching-of-oral-p2y12-inhibitor-trea.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/44384384__in-hospital-switching-between-adenosine-diphosphat.docx ""44384384__in-hospital-switching-between-adenosine-diphosphat.docx""","Qualità generale","Fail",,"Risposta incompleta: The agent response includes information about antiplatelet therapy and ischemic events from the knowledge. The knowledge about comparative bleeding risk in diabetics versus non-diabetics exists but was not included in the agent response. Questa risposta è pertinente e le informazioni provengono dalle fonti delle informazioni."
+"1ca34b57-d775-4e09-87c7-ad5b6f6f0576","Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.",,"**Role of IF3 in Discrimination Between Initiator and Elongation tRNAs During Translation Initiation**
+
+- **Translation Initiation Factor IF3** is crucial in bacterial translation initiation, where it helps select the initiator tRNA and the start codon in the P site of the 30S ribosomal subunit.
+- IF3 undergoes large conformational changes along with tRNA to facilitate the accommodation of formylmethionyl-tRNA (fMet-tRNA(fMet)) into the P site for start codon recognition, which is a key step in discriminating the initiator tRNA from elongation tRNAs.
+- The C-terminal domain of IF3, located at the solvent side of the ribosomal platform, influences the conformational dynamics of the small ribosomal subunit, supporting its anti-association activity and contributing to the formation of the initiation complex. This activity is directly related to the discrimination process, ensuring only the correct initiator tRNA is accommodated for translation initiation [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16927286__large-scale-movements-of-if3-and-trna-during-bacte.docx ""16927286__large-scale-movements-of-if3-and-trna-during-bacte.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23342686__crystal-structures-of-complexes-of-the-small-ribos.docx ""23342686__crystal-structures-of-complexes-of-the-small-ribos.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"f2ac83ed-c8a0-499c-b083-26638690b2af","Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",,"**Downregulation and Mislocalization of Scribble: Effects on Cell Transformation and Mammary Tumorigenesis**
+
+- Contrary to the statement, downregulation and mislocalization of Scribble actually promote cell transformation and mammary tumorigenesis.
+- Loss or depletion of Scribble in mammary epithelial cells disrupts cell polarity, blocks three-dimensional morphogenesis, inhibits apoptosis, and induces dysplasia, which can progress to tumors after a long latency.
+- Loss of Scribble cooperates with oncogenes such as c-myc to transform epithelial cells and induce tumors by blocking activation of an apoptosis pathway.
+- Mislocalization of Scribble from cell-cell junctions is sufficient to promote cell transformation.
+- Spontaneous mammary tumors in mice and humans often exhibit both downregulated and mislocalized Scribble.
+- Scribble acts as a tumor suppressor, and its deregulation promotes dysplastic and neoplastic growth by disrupting morphogenesis and inhibiting cell death [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/8774475__deregulation-of-scribble-promotes-mammary-tumorige.docx ""8774475__deregulation-of-scribble-promotes-mammary-tumorige.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"2ba0bf6b-760b-4485-b2e8-496f9849448d","During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.",,"**B Cell Migration and Oxysterol Accumulation in Early Antibody Response**
+
+- During the early phases of T-dependent antibody responses, activated B cells migrate through distinct niches within lymphoid tissue, guided by various signals.
+- The orphan receptor **EBI2 (GPR183)** plays a crucial role in guiding activated B cells to inter and outer follicular niches. Down-regulation of EBI2 is essential for organizing cells into germinal centers (GCs).
+- **Oxysterols**, particularly 7α,25-dihydroxycholesterol (7α,25-OHC), are potent activators of EBI2. These oxysterols are produced by stromal cells and accumulate in specific tissue areas, influencing B cell positioning.
+- The migration of B cells to these niches is highly regulated and is essential for mounting an effective humoral immune response, including the induction of early plasmablast responses and efficient GC formation.
+- Chemokines such as **CXCL13** guide B cells to follicles, while T-zone chemokines direct activated B cells to the T zone. Sphingosine-1-phosphate (S1P) also promotes cell egress and marginal-zone B-cell positioning in the spleen.
+
+**Summary**
+Activated B cells migrate toward inner and outer paracortical areas during the early antibody response, with oxysterol accumulation generated by stromal cells playing a key role in guiding this migration via EBI2 signaling. This process is essential for coordinating rapid and long-term antibody responses [1]​[2]​[3]​[2]​[3].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/38587347__finding-the-right-niche-b-cell-migration-in-the-ea.docx ""38587347__finding-the-right-niche-b-cell-migration-in-the-ea.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/30208015__molecular-characterization-of-oxysterol-binding-to.docx ""30208015__molecular-characterization-of-oxysterol-binding-to.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/15488881__guidance-of-b-cells-by-the-orphan-g-protein-couple.docx ""15488881__guidance-of-b-cells-by-the-orphan-g-protein-couple.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"de403a87-621f-494e-ada0-0d116fff1a35","Enhanced early production of inflammatory chemokines improves viral control in the lung.",,"**Enhanced Early Production of Inflammatory Chemokines and Viral Control in the Lung**
+
+- Memory CD4+ T cells, when activated, enhance the production of multiple innate inflammatory cytokines and chemokines in the lung.
+- This increased production of inflammatory chemokines during influenza infection leads to early control of the virus.
+- The mechanism requires cognate antigen recognition and is most effective when memory cells are polarized as T helper type 1 (TH1) or TH17.
+- Importantly, this process is independent of interferon-γ (IFN-γ) and tumor necrosis factor-α (TNF-α) production and does not require activation of conserved pathogen recognition pathways.
+- This represents a unique mechanism by which memory CD4+ T cells induce an early innate response, thereby enhancing immune protection against pathogens in the lung [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/19005293__memory-cd4-t-cells-induce-innate-responses-indepen.docx ""19005293__memory-cd4-t-cells-induce-innate-responses-indepen.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"2154e04b-1845-4466-8298-179a4b4ddea2","Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",,"**Epidemiological Disease Burden from Noncommunicable Diseases in Low Economic Settings**
+
+- The burden of noncommunicable diseases (NCDs) is increasing globally, with a notable rise in morbidity and mortality in low-resource settings. For example, Samoa, a small island developing state, has seen increasing rates of NCDs, with over half of its adult population at high risk. Many cases remain undiagnosed or untreated due to shortages of healthcare staff and lack of awareness of risk factors. Community engagement and early intervention are crucial for addressing this burden, as demonstrated by successful screening campaigns and awareness programs in Samoa [1].
+
+- Globally, improvements in socio-demographic factors such as income, education, and fertility have correlated with higher healthy life expectancy (HALE) and a smaller proportion of life spent with functional health loss. However, rising socio-demographic index (SDI) is also associated with increases in total disability, and the burden of NCDs has become more prominent as communicable disease rates decline. Some regions, particularly in central America and eastern sub-Saharan Africa, have lower rates of disease burden than expected given their SDI, while others show a growing gap driven by rising NCDs and other factors like violence [2].
+
+- In low-income and middle-income countries, the rates of major cardiovascular disease events and deaths are substantially higher than in high-income countries, despite a lower risk-factor burden. This disparity is likely due to less effective control of risk factors and limited access to proven pharmacologic therapies and revascularization procedures. Urban communities in these countries tend to have a higher risk-factor burden but lower rates of cardiovascular events compared to rural communities, possibly due to better access to preventive care [3].
+
+- The prevention and control of chronic neurological and neuropsychiatric diseases, along with the development of long-term care policies, should be urgent priorities in middle-income countries, as demographic and health transitions are expected to lead to rapid increases in the numbers of dependent older people [4].
+
+**Summary**
+Noncommunicable diseases are increasingly prevalent and contribute significantly to the disease burden in low economic settings, driven by demographic changes, limited healthcare resources, and insufficient prevention and control measures. Addressing these challenges requires targeted interventions, improved healthcare access, and community engagement [1]​[2]​[3]​[4]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/51972698__adapting-the-who-package-of-essential-noncommunica.docx ""51972698__adapting-the-who-package-of-essential-noncommunica.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/581832__global-regional-and-national-disability-adjusted-l.docx ""581832__global-regional-and-national-disability-adjusted-l.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/25451374__cardiovascular-risk-and-events-in-17-low-middle-an.docx ""25451374__cardiovascular-risk-and-events-in-17-low-middle-an.docx""
+[4]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/13934676__the-contribution-of-chronic-diseases-to-the-preval.docx ""13934676__the-contribution-of-chronic-diseases-to-the-preval.docx""","Qualità generale","Fail",,"Non basato sulle fonti: The claim that noncommunicable diseases are more prevalent in low economic settings is not in the knowledge. The knowledge shows that the burden of NCDs is increasing globally and is significant in low-resource settings, but it does not state that prevalence is higher in low economic settings compared to high-income settings.
+The agent response correctly mentions the rising burden and challenges in low-resource settings, which is in the knowledge, but the main claim about higher prevalence is not in the knowledge. La risposta è pertinente e completa."
+"a72f1c9d-10d9-4296-a5f7-cc71c53af90c","Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",,"**Epigenetic Modulating Agents (EMAs) and Antitumor Immune Response in Cancer Models**
+
+- **Epigenetic Silencing and Immune Evasion:** In cancer, epigenetic silencing of immune-related genes impairs antigen processing and presentation by tumor cells, facilitating their evasion from immunosurveillance. This also affects the tumor microenvironment by altering the expression of immunosuppressive cytokines, which impairs antigen-presenting cells and cytolytic T-cell function[1].
+
+- **Therapeutic Potential of EMAs:** Epigenetic modulation can reverse immunosuppression, reinstating endogenous immune recognition and promoting tumor lysis. Pre-clinical studies show that epigenetic mechanisms can improve antigen presentation, enhance effector T-cell function, and break down suppressor mechanisms[1].
+
+- **Combination with Immune Therapies:** Recent clinical studies are using epigenetic therapies either before or in combination with immune therapies to improve clinical outcomes[1].
+
+- **Specific Example in Ovarian Cancer Model:** In a mouse model of epithelial ovarian cancer, DNA methyltransferase inhibitors (DNMTi) and histone deacetylase inhibitors (HDACi) reduce the immune suppressive microenvironment via type I interferon (IFN) signaling. This leads to increased numbers of CD45+ immune cells, active CD8+ T cells, and natural killer (NK) cells, while reducing tumor burden and extending survival. The combination of DNMTi/HDACi with immune checkpoint inhibitors (such as α-PD-1) provides the best antitumor effect and longest overall survival[2].
+
+- **Mechanistic Insights:** EMAs increase viral defense gene expression in both tumor and immune cells, reduce macrophages and myeloid-derived suppressor cells, and enhance T and NK cell activation[2].
+
+**Summary:** EMAs modulate the antitumor immune response by reversing epigenetic silencing, improving immune cell function, and synergizing with immune therapies to enhance tumor lysis and clinical outcomes in cancer model systems[1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1032372__augmenting-antitumor-immune-responses-with-epigene.docx ""1032372__augmenting-antitumor-immune-responses-with-epigene.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/9767444__epigenetic-therapy-activates-type-i-interferon-sig.docx ""9767444__epigenetic-therapy-activates-type-i-interferon-sig.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e2f27ea7-9a85-4662-8eff-8c49cef6b494","Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.",,"**Errors in Peripheral IV Drug Administration**
+
+- Errors are most frequently observed during:
+  - **Bolus administration** of intravenous drugs.
+  - **Preparation of medicines** that require multiple steps.
+
+- In a study across 10 hospital wards, at least one error occurred in 49% of intravenous drug doses. Most errors happened when giving bolus doses or preparing drugs with multiple steps.
+
+- The majority of these errors would likely cause only short-term adverse effects, but a few could be serious.
+
+- Strategies to reduce error rates include:
+  - Minimizing drug preparation on the ward.
+  - Providing additional training.
+  - Utilizing technology to administer slow bolus doses.
+
+These approaches are expected to have the greatest impact on reducing error rates in peripheral IV drug administration [1]. 
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16495649__ethnographic-study-of-incidence-and-severity-of-in.docx ""16495649__ethnographic-study-of-incidence-and-severity-of-in.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"3ae1134a-cd76-46f3-9e88-ad549bbc3a5a","Ethanol stress decreases the expression of IBP in bacteria.",,"There is no direct information in the provided sources regarding the effect of ethanol stress on the expression of IBP (inclusion body protein or small heat shock protein) in bacteria. However, the documents discuss how ethanol stress in Escherichia coli leads to complex physiological and stress responses, including metabolic rewiring and adaptation mechanisms such as osmoregulation and cell-wall biogenesis, which significantly affect ethanol tolerance. These adaptive responses involve changes in gene expression and cellular processes, but specific mention of IBP expression under ethanol stress is not provided [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/21602220__complex-physiology-and-compound-stress-responses-d.docx ""21602220__complex-physiology-and-compound-stress-responses-d.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1148122__regulatory-and-metabolic-rewiring-during-laborator.docx ""1148122__regulatory-and-metabolic-rewiring-during-laborator.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it could not find information about IBP expression under ethanol stress and does not provide an answer to the main question. It mentions related stress responses but these do not address the specific question about IBP. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"029b5b39-5c8c-43fa-a887-b683d1b6a9a7","Exposure to fine particulate air pollution is relate to anxiety prevalence.",,"**Relation Between Fine Particulate Air Pollution and Anxiety Prevalence**
+
+- Observational cohort studies have shown that higher past exposure to fine particulate matter (PM2.5, particles <2.5 μm in diameter) is associated with increased odds of high symptoms of anxiety.
+- The association was significant for multiple averaging periods, with more recent exposures (such as the prior one month or one year) being more relevant than long-term exposures.
+- There was no association found between anxiety and exposure to larger particulate matter (PM2.5-10).
+- Residential proximity to major roads was not related to anxiety symptoms in a dose-dependent manner.
+- The findings suggest that exposure to fine particulate matter (PM2.5) is linked to high symptoms of anxiety, and further research is warranted to evaluate whether reducing ambient PM2.5 exposure could decrease the population-level burden of clinically relevant anxiety symptoms [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/791050__the-relation-between-past-exposure-to-fine-particu.docx ""791050__the-relation-between-past-exposure-to-fine-particu.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"610a484f-0c14-456a-a1a5-cb53a1185c0c","Febrile seizures increase the threshold for development of epilepsy.",,"**Febrile Seizures and Epilepsy Threshold**
+
+- Febrile (fever-induced) seizures affect 3–5% of infants and young children.
+- The contribution of febrile seizures to the development of epilepsy later in life has been controversial.
+- Research using a rat model of complex febrile seizures found that hyperthermia-induced seizures in immature rats cause a selective presynaptic increase in inhibitory synaptic transmission in the hippocampus, which persists into adulthood.
+- These long-lasting alterations in synaptic communication after febrile seizures do not support the prevalent view that early-life febrile convulsions are benign.
+- The findings suggest that febrile seizures result in persistent modification of neuronal excitability in limbic circuits, but do not necessarily increase the threshold for the development of epilepsy; rather, they may have lasting effects that could influence epileptogenesis [1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14924526__febrile-seizures-in-the-developing-brain-result-in.docx ""14924526__febrile-seizures-in-the-developing-brain-result-in.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"d6ee68fe-0a4b-4799-a615-45d687ffc222","Febrile seizures reduce the threshold for development of epilepsy.",,"**Febrile Seizures and Epilepsy Threshold**
+
+- Febrile (fever-induced) seizures affect 3–5% of infants and young children. Their contribution to the development of epilepsy later in life has been controversial.
+- Research using a rat model of complex febrile seizures found that hyperthermia-induced seizures in immature rats cause a selective presynaptic increase in inhibitory synaptic transmission in the hippocampus, which persists into adulthood.
+- These long-lasting alterations in synaptic communication after febrile seizures do not support the prevalent view that early-life febrile convulsions are benign.
+- The findings suggest that febrile seizures result in persistent modification of neuronal excitability in limbic circuits, but do not directly state that they reduce the threshold for development of epilepsy. Instead, they indicate that febrile seizures cause lasting changes in the brain, challenging the idea that they are harmless [1]. 
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14924526__febrile-seizures-in-the-developing-brain-result-in.docx ""14924526__febrile-seizures-in-the-developing-brain-result-in.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"485b1afc-053c-4f56-9c71-5177cb87236e","Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",,"**Increased Risk of Dementia in Female APOE4 Carriers**
+
+- Female carriers of the Apolipoprotein E4 (APOE4) allele are indeed at increased risk for developing dementia, including Alzheimer’s disease.
+- The risk is particularly pronounced in women with natural menopause and more reproductive years, where APOE4 carriers showed a significantly higher risk of dementia and Alzheimer’s disease compared to noncarriers. For example, women with more than 39 reproductive years who were APOE4 carriers had an adjusted rate ratio of 4.20 for dementia and 3.42 for Alzheimer’s disease, while noncarriers did not show a clear association with increased risk [1].
+- The APOE4 allele is recognized as a major genetic risk factor for Alzheimer’s disease across various populations, ages, and both sexes, but the effect may be more pronounced in certain subgroups, such as female carriers [2].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/6309659__reproductive-period-and-risk-of-dementia-in-postme.docx ""6309659__reproductive-period-and-risk-of-dementia-in-postme.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/51386222__effects-of-age-sex-and-ethnicity-on-the-associatio.docx ""51386222__effects-of-age-sex-and-ethnicity-on-the-associatio.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e74f4f64-c4a0-4b10-b7a5-263996cce7ef","Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.",,"There is no direct information in the provided sources about flexible molecules experiencing greater steric hindrance in the tumor microenvironment compared to rigid molecules. However, the sources discuss how the biophysical properties of the extracellular matrix, such as stiffness, modulate cellular functions and therapeutic responses in cancer. For example, matrix rigidity can influence the sensitivity and resistance of cancer cells to drugs, and biological materials often stiffen as they are deformed, which is critical for tissue function. The nonlinear elastic response of biological gels is attributed to semi-flexible chains arranged in a crosslinked meshwork, which stiffen at low strains without needing specific architecture or multiple elements with different intrinsic stiffnesses. This suggests that molecular flexibility and rigidity play roles in how cells and molecules interact with the microenvironment, but does not specifically address steric hindrance differences between flexible and rigid molecules in the tumor microenvironment [1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/1065627__microenvironment-rigidity-modulates-responses-to-t.docx ""1065627__microenvironment-rigidity-modulates-responses-to-t.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4346436__nonlinear-elasticity-in-biological-gels.docx ""4346436__nonlinear-elasticity-in-biological-gels.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it does not have direct information about flexible molecules experiencing greater steric hindrance in the tumor microenvironment. It provides related details about matrix rigidity and molecular properties, but these do not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"f292c7de-24e0-4b10-8784-8443343c5d06","FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",,"**FoxO3a Activation in Neuronal Death Mediated by ROS**
+
+- **Mechanism Overview:**
+  - Protein kinase MST1 mediates oxidative-stress-induced cell death in primary mammalian neurons by directly activating FOXO transcription factors, including FoxO3a.
+  - MST1 phosphorylates FOXO proteins at a conserved site within the forkhead domain, disrupting their interaction with 14-3-3 proteins.
+  - This phosphorylation promotes FOXO nuclear translocation, which induces cell death in neurons.
+  - The process is triggered by oxidative stress, which is closely linked to the generation of reactive oxygen species (ROS) in cells.
+
+- **Biological Implications:**
+  - The MST-FOXO signaling pathway is evolutionarily conserved and plays a significant role in cellular responses to oxidative stress and longevity.
+  - In nematodes, knockdown of the MST1 ortholog shortens lifespan and accelerates tissue aging, while overexpression promotes lifespan extension in a daf-16-dependent manner, highlighting the importance of FOXO factors in stress responses and cell survival.
+
+- **Summary:**
+  - ROS, through oxidative stress, activate MST1, which in turn activates FoxO3a, leading to neuronal cell death via nuclear translocation and transcriptional activity of FOXO factors [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14496749__a-conserved-mst-foxo-signaling-pathway-mediates-ox.docx ""14496749__a-conserved-mst-foxo-signaling-pathway-mediates-ox.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"c663d7ad-ff4a-43b6-b549-13fa4f5c8c86","Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.",,"**Rad53-Dependent Degradation of Free Histones**
+
+- Free (non-chromatin bound) histones are rapidly degraded in a Rad53 kinase-dependent manner in Saccharomyces cerevisiae.
+- This degradation occurs after DNA replication slows down or stops, preventing harmful effects such as genomic instability and hypersensitivity to DNA-damaging agents.
+- Excess histones associate with Rad53 in vivo and undergo modifications like tyrosine phosphorylation and polyubiquitylation before being degraded by the proteasome.
+- The Tyr 99 residue of histone H3 is critical for efficient ubiquitylation and degradation.
+- Ubiquitin conjugating enzymes Ubc4 and Ubc5, and the ubiquitin ligase Tom1, are involved in the ubiquitylation of excess histones.
+- Regulated histone proteolysis is important for maintaining epigenetic marks, genomic stability, and proper DNA packaging in sperm cells [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14637235__histone-levels-are-regulated-by-phosphorylation-an.docx ""14637235__histone-levels-are-regulated-by-phosphorylation-an.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"178866a0-3cde-40cd-8365-0787993f0e6d","Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.",,"**Functional Consequences of Genomic Alterations in MDS and Animal Models**
+
+- **Genomic Alterations in MDS:** Myelodysplastic syndromes (MDS) are characterized by a high frequency of mutations in various genes, with 89.5% of patients harboring at least one mutation. These mutations are associated with disease risk and progression, and large-scale genetic profiling is invaluable for subclassification and prognostication. However, the direct functional consequences of these genomic alterations remain complex and not fully understood [1].
+
+- **Challenges in Understanding Functional Consequences:**
+  - The pathogenesis of MDS involves interplay between aberrant hematopoietic cells and their microenvironment, making it difficult to isolate the effects of specific genomic changes [2].
+  - The bone marrow microenvironment, including mesenchymal and immune cells, actively contributes to disease evolution, further complicating the study of genomic alterations [2]​[3].
+
+- **Animal Models for MDS:**
+  - There is a recognized lack of suitable animal models to study the functional consequences of genomic alterations in MDS. While some mouse models have been used to investigate disease progression and the role of the microenvironment, these models often do not fully recapitulate the human disease or allow for detailed study of specific genomic changes [2]​[3].
+  - For example, mouse models have demonstrated that mesenchymal inflammation can drive genotoxic stress in hematopoietic stem cells, predicting disease evolution in pre-leukemia syndromes, including MDS. However, the underlying molecular mechanisms and relevance to human disease remain poorly defined [3].
+
+- **Summary:** The lack of suitable animal models is a significant barrier to understanding the functional consequences of genomic alterations in MDS. Current models provide some insights, particularly regarding the role of the bone marrow microenvironment, but do not allow for comprehensive study of the effects of specific genetic changes [2]​[3]. 
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/2359152__landscape-of-genetic-lesions-in-944-patients-with.docx ""2359152__landscape-of-genetic-lesions-in-944-patients-with.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/3391547__myelodysplastic-syndromes-revisiting-the-role-of-t.docx ""3391547__myelodysplastic-syndromes-revisiting-the-role-of-t.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/3863543__mesenchymal-inflammation-drives-genotoxic-stress-i.docx ""3863543__mesenchymal-inflammation-drives-genotoxic-stress-i.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"5f3698bc-52dd-4149-8319-ab3df5e33750","Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation",,"There is no direct information in the provided sources about Fz/PCP-dependent Pk localization to the anterior membrane of neuroectoderm cells during zebrafish neurulation. However, the sources do discuss the role of planar cell polarity (PCP) signaling during zebrafish neurulation, specifically mentioning that non-canonical Wnt/PCP signaling polarizes neural progenitors along the anteroposterior axis. This polarity is transiently lost during cell division but is re-established as daughter cells reintegrate into the neuroepithelium. Loss of Vangl2, a PCP component, disrupts this polarization and leads to neural tube defects, indicating the importance of PCP signaling in establishing cell polarity during neurulation in zebrafish [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4423559__planar-cell-polarity-signalling-couples-cell-divis.docx ""4423559__planar-cell-polarity-signalling-couples-cell-divis.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it does not have direct information about Fz/PCP-dependent Pk localization to the anterior membrane during zebrafish neurulation. It offers related information about PCP signaling and cell polarity but does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"f33bc68c-96fc-4a25-b460-9d86160513ba","Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.",,"There is no direct information in the provided sources about the localization of Fz/PCP-dependent Pk to the anterior membrane of notochord cells during zebrafish neurulation. However, the sources do discuss the role of planar cell polarity (PCP) signaling in zebrafish neurulation, specifically highlighting that non-canonical Wnt/PCP signaling polarizes neural progenitors along the anteroposterior axis. This polarity is transiently lost during cell division but is re-established as daughter cells reintegrate into the neuroepithelium. Loss of PCP components such as Vangl2 disrupts this polarization and leads to neural tube defects, indicating the importance of PCP signaling in establishing cell polarity during neurulation in zebrafish [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/4423559__planar-cell-polarity-signalling-couples-cell-divis.docx ""4423559__planar-cell-polarity-signalling-couples-cell-divis.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it does not have direct information about the localization of Fz/PCP-dependent Pk to the anterior membrane of notochord cells. It provides related information about PCP signaling but this does not answer the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"23b8761d-88ae-499c-92fc-0710c04a77e4","GATA-3 is important for hematopoietic stem cell (HSC) function.",,"**GATA-3 and Hematopoietic Stem Cell Function**
+
+- **Role in HSC Maintenance:** GATA-3 is required for maintaining a normal number of long-term repopulating hematopoietic stem cells (LT-HSCs). It helps preserve HSC quiescence, which is essential for the lifelong generation of blood cells.
+- **Cell-Cycle Entry:** GATA-3 is necessary for LT-HSCs to enter the cell cycle. In Gata3-null mutant mice, fewer LT-HSCs are generated, and fewer are in cycle. Additionally, Gata3 mutant hematopoietic progenitor cells fail to be recruited into an increased cycling state after 5-fluorouracil-induced myelosuppression.
+- **Summary:** GATA-3 is vital for both the maintenance of HSCs and their ability to enter the cell cycle, supporting normal hematopoietic function [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/10165258__gata-3-regulates-hematopoietic-stem-cell-maintenan.docx ""10165258__gata-3-regulates-hematopoietic-stem-cell-maintenan.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"e77fa9b4-9795-40ad-ae15-901a4d06fee1","Gene expression does not vary appreciably across genetically identical cells.",,"**Gene Expression Variation in Genetically Identical Cells**
+
+- Gene expression is fundamentally stochastic, meaning randomness in transcription and translation leads to cell-to-cell variations in mRNA and protein levels, even among genetically identical cells. This variation is observed across a wide range of organisms and can have important consequences for cellular function, being beneficial in some contexts and harmful in others [1].
+- Studies using single-cell RNA sequencing and in situ hybridization have shown that expression levels for particular genes can vary substantially among cells. For example, in yeast, most constitutively expressed genes exhibit unexpectedly small variability, but some genes regulated by specific coactivator complexes show larger variation due to transcriptional bursts. This demonstrates the existence of multiple expression modes used to modulate the transcriptome [2].
+- In mammalian cells, global analyses of allelic expression across individual cells revealed abundant random monoallelic expression of autosomal genes, with expression of the two alleles occurring independently. This monoallelic expression is random and dynamic, resulting in considerable variation among closely related cells [3].
+- Therefore, gene expression can vary appreciably across genetically identical cells, depending on the gene, regulatory mechanisms, and cellular context [1]​[3]​[2]​[1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/12804937__nature-nurture-or-chance-stochastic-gene-expressio.docx ""12804937__nature-nurture-or-chance-stochastic-gene-expressio.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/16237005__single-rna-counting-reveals-alternative-modes-of-g.docx ""16237005__single-rna-counting-reveals-alternative-modes-of-g.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/9154703__single-cell-rna-seq-reveals-dynamic-random-monoall.docx ""9154703__single-cell-rna-seq-reveals-dynamic-random-monoall.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"15942fcf-02a6-4c45-8bdf-5bdd66e7ab42","Glycolysis is one of the primary glycometabolic pathways in cells.",,"**Glycolysis as a Primary Glycometabolic Pathway**
+
+- Glycolysis is indeed a fundamental metabolic pathway in cells, responsible for breaking down glucose to generate energy in the form of ATP.
+- In certain contexts, glycolysis provides essential energy for cellular processes, such as fast axonal transport in neurons, where glycolytic enzymes like GAPDH are localized on vesicles to supply ATP independently of mitochondria [1].
+- The importance of glycolysis is also highlighted in immune cells like murine macrophages, where high activity of glycolytic enzymes suggests glucose is a major fuel, and glycolysis rates increase significantly during active cellular functions such as phagocytosis or secretion [2].
+- Additionally, glycolysis plays a role in cancer cell metabolism, contributing to aggressive phenotypes and interacting with mitochondrial oxidation in phenomena like the Warburg effect and the reverse Warburg effect [3].
+
+Overall, glycolysis is a central pathway for energy production and cellular function across various cell types and physiological conditions [3]​[1]​[2]​[1]​[2].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/18678095__vesicular-glycolysis-provides-on-board-energy-for.docx ""18678095__vesicular-glycolysis-provides-on-board-energy-for.docx""
+[2]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/20672596__metabolism-of-glucose-glutamine-long-chain-fatty-a.docx ""20672596__metabolism-of-glucose-glutamine-long-chain-fatty-a.docx""
+[3]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/23576165__metabolic-interplay-between-glycolysis-and-mitocho.docx ""23576165__metabolic-interplay-between-glycolysis-and-mitocho.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."
+"cd290eea-88fe-4780-91dc-b1c1e42b692d","Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.",,"**Golli-deficient T Cells and Anergic Phenotype**
+
+The available information indicates that golli protein, an alternatively spliced product of the myelin basic protein gene, plays a critical role in regulating calcium influx in T cells. Golli-deficient T cells are hyperproliferative and show enhanced calcium entry upon T cell receptor stimulation. Golli regulates calcium influx in T cells by inhibiting store depletion-induced calcium influx, and its membrane association is essential for this inhibitory action. However, there is no direct evidence in the provided sources that golli-deficient T cells tend to differentiate into an anergic phenotype during the adaptive immune response, even when cytosolic Ca2+ levels are elevated. The main finding is that golli-deficient T cells exhibit increased activation and proliferation, not anergy, due to enhanced calcium influx [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/14767844__golli-protein-negatively-regulates-store-depletion.docx ""14767844__golli-protein-negatively-regulates-store-depletion.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it cannot confirm that golli-deficient T cells become anergic with high Ca2+ and explains that the main evidence points to increased activation and proliferation instead. The agent response does not provide alternative information that answers the main question. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"45d7c9da-286f-45c6-bf68-fc4c9a154ee8","HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years",,"**HNF4A Mutations and Diabetes Manifestation**
+
+- **HNF4A mutations** are associated with maturity-onset diabetes of the young (MODY), specifically MODY1.
+- Individuals with heterozygous mutations in the HNF4A gene can experience increased fetal insulin secretion, which is linked to macrosomia and neonatal hypoglycaemia.
+- The role of HNF4A in regulating pancreatic insulin secretion has been studied by assessing birthweight and the incidence of neonatal hypoglycaemia in affected patients.
+- While the documents confirm the association between HNF4A mutations and diabetes, as well as neonatal complications, they do not specify the typical age of onset, such as manifestation by age 14 years. However, MODY is generally characterized by early onset diabetes, often in adolescence or young adulthood[1].
+
+
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/56893404__macrosomia-and-hyperinsulinaemic-hypoglycaemia-in.docx ""56893404__macrosomia-and-hyperinsulinaemic-hypoglycaemia-in.docx""","Qualità generale","Fail",,"Nessuna risposta: The agent response says it cannot confirm the specific age of onset, such as diabetes by age 14, and only provides general information about early onset and related complications. Poiché l'agente non ha risposto alla domanda, la pertinenza, la completezza e l'utilizzo delle fonti delle informazioni della risposta non sono state valutate."
+"5414ab43-0202-44ed-a09c-48f3741e8e19","Headaches are not correlated with cognitive impairment.",,"**Headaches and Cognitive Impairment**
+
+- Population-based studies have found that any history of severe headache is associated with an increased volume of white matter hyperintensities in the brain.
+- Migraine with aura is strongly associated with deep white matter hyperintensities and brain infarcts.
+- However, evidence is lacking for cognitive impairment for any headache type, whether or not brain lesions are present.
+- The conclusion is that headache of any type, by itself or in combination with brain lesions, is not associated with cognitive impairment [1].
+
+[1]: https://TENANT.sharepoint.com/sites/Tesi-Lab/Shared%20Documents/17930286__headache-migraine-and-structural-brain-lesions-and.docx ""17930286__headache-migraine-and-structural-brain-lesions-and.docx""","Qualità generale","Pass",,"Tutti i controlli di qualità superati: La risposta riguarda un argomento, fornisce informazioni utili ed è supportata dai documenti disponibili."

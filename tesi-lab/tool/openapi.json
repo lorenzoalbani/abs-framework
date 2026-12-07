@@ -1,0 +1,98 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Corpus Search (tesi)",
+    "version": "1.0.0",
+    "description": "Ricerca BM25 congelata sul corpus BEIR di un dominio (tool retrieval agentico)."
+  },
+  "host": "TUNNEL.euw.devtunnels.ms",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/search": {
+      "post": {
+        "operationId": "SearchCorpus",
+        "summary": "Look up supporting documents for the user's question in the knowledge corpus.",
+        "description": "Searches the knowledge document corpus and returns relevant passages, each with a title, snippet, and SharePoint URL. Use it to look up supporting documents for the user's question; when you use a returned passage, cite its URL.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "required": [
+                "corpus",
+                "q"
+              ],
+              "properties": {
+                "corpus": {
+                  "type": "string",
+                  "enum": [
+                    "scifact",
+                    "fiqa",
+                    "nfcorpus"
+                  ],
+                  "description": "domain corpus"
+                },
+                "q": {
+                  "type": "string",
+                  "description": "the search query"
+                },
+                "k": {
+                  "type": "integer",
+                  "default": 5,
+                  "description": "number of passages (1-20)"
+                }
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ranked passages",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "results": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "rank": {
+                        "type": "integer"
+                      },
+                      "docid": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "snippet": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "score": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

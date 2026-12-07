@@ -1,0 +1,123 @@
+{
+  "agent": "v53_nfcorpus_nokb_300",
+  "results": "results_v53_nfcorpus_nokb_300_merged.json",
+  "base": [
+    "Valuta tlabv53 300 NO KB 261001_2213.csv",
+    "run_v53_NO_KB_300.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv53 300 retry 1 NO KB 261001_2251.csv",
+      "run_v53_NO_KB_300_retry1.json"
+    ],
+    [
+      "Valuta tlabv53 300 retry 2 NO KB 261001_2335.csv",
+      "run_v53_NO_KB_300_retry2.json"
+    ]
+  ],
+  "replaced": 24,
+  "by_retry": {
+    "1": 18,
+    "2": 6
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "tongue worm",
+      "retry": 1
+    },
+    {
+      "question": "trans fats",
+      "retry": 2
+    },
+    {
+      "question": "veal",
+      "retry": 1
+    },
+    {
+      "question": "worms",
+      "retry": 1
+    },
+    {
+      "question": "Yale",
+      "retry": 1
+    },
+    {
+      "question": "More Than an Apple a Day: Combating Common Diseases",
+      "retry": 2
+    },
+    {
+      "question": "The Actual Benefit of Diet vs. Drugs",
+      "retry": 1
+    },
+    {
+      "question": "Does Cholesterol Size Matter?",
+      "retry": 1
+    },
+    {
+      "question": "Childhood Constipation and Cow’s Milk",
+      "retry": 1
+    },
+    {
+      "question": "Academy of Nutrition and Dietetics Conflicts of Interest",
+      "retry": 2
+    },
+    {
+      "question": "Counteracting the Effects of Dioxins Through Diet",
+      "retry": 1
+    },
+    {
+      "question": "Anti-Angiogenesis: Cutting Off Tumor Supply Lines",
+      "retry": 1
+    },
+    {
+      "question": "Eating Healthy on a Budget",
+      "retry": 2
+    },
+    {
+      "question": "Apple Juice May Be Worse Than Sugar Water",
+      "retry": 1
+    },
+    {
+      "question": "BPA Plastic and Male Sexual Dysfunction",
+      "retry": 1
+    },
+    {
+      "question": "Filled Full of Lead",
+      "retry": 1
+    },
+    {
+      "question": "Optimal Phytosterol Dose",
+      "retry": 1
+    },
+    {
+      "question": "Human Neurotransmitters in Plants",
+      "retry": 1
+    },
+    {
+      "question": "Pharmacists Versus Health Food Store Employees: Who Gives Better Advice?",
+      "retry": 2
+    },
+    {
+      "question": "Sometimes the Enzyme Myth Is True",
+      "retry": 1
+    },
+    {
+      "question": "Better Than Goji Berries",
+      "retry": 1
+    },
+    {
+      "question": "How to Help Prevent Abdominal Aortic Aneurysms",
+      "retry": 1
+    },
+    {
+      "question": "Is Distilled Fish Oil Toxin-Free?",
+      "retry": 1
+    },
+    {
+      "question": "Acne & Cancer Connection",
+      "retry": 2
+    }
+  ]
+}

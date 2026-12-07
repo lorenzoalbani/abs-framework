@@ -1,0 +1,14 @@
+mcs.metadata:
+  componentName: tlabv08 - Azure AI Search
+  description: Questa fonte fornisce informazioni su un indice vettoriale pre-integrato che può essere utilizzato per migliorare la risposta dell'agente
+kind: KnowledgeSourceConfiguration
+source:
+  kind: AzureAISearchSource
+  connectionReference: crbab_tlab08.cr.Me11n7dz
+  indexName: scifact-c1k-e3s-semoff
+  selectFields:
+    - chunk_id
+    - parent_id
+    - chunk
+    - title
+    - text_vector

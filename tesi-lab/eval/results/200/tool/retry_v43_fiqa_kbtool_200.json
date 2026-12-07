@@ -1,0 +1,26 @@
+{
+  "agent": "v43_fiqa_kbtool_200",
+  "results": "results_v43_fiqa_kbtool_200_merged.json",
+  "base": [
+    "Valuta tlabv43 200 260722_1030 KB+TOOL.csv",
+    "run_v43_200_9528556b KB+TOOL.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv43 200 KB+TOOL retry 1 261002_1520.csv",
+      "run_v43_KB+TOOL_200_retry1.json"
+    ]
+  ],
+  "replaced": 1,
+  "by_retry": {
+    "1": 1
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Put-Call parity - what is the difference between the two representations?",
+      "retry": 1
+    }
+  ]
+}

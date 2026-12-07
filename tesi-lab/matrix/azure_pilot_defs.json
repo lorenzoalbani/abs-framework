@@ -1,0 +1,310 @@
+{
+  "index": {
+    "@odata.context": "https://SEARCH-SERVICE.search.windows.net/$metadata#indexes/$entity",
+    "@odata.etag": "\"0x8DEEB0FAF9F3AC5\"",
+    "name": "scifact-c1k-e3s",
+    "defaultScoringProfile": null,
+    "fields": [
+      {
+        "name": "chunk_id",
+        "type": "Edm.String",
+        "searchable": true,
+        "filterable": false,
+        "retrievable": true,
+        "stored": true,
+        "sortable": true,
+        "facetable": false,
+        "key": true,
+        "indexAnalyzer": null,
+        "searchAnalyzer": null,
+        "analyzer": "keyword",
+        "dimensions": null,
+        "vectorSearchProfile": null,
+        "vectorEncoding": null,
+        "synonymMaps": []
+      },
+      {
+        "name": "parent_id",
+        "type": "Edm.String",
+        "searchable": false,
+        "filterable": true,
+        "retrievable": true,
+        "stored": true,
+        "sortable": false,
+        "facetable": false,
+        "key": false,
+        "indexAnalyzer": null,
+        "searchAnalyzer": null,
+        "analyzer": null,
+        "dimensions": null,
+        "vectorSearchProfile": null,
+        "vectorEncoding": null,
+        "synonymMaps": []
+      },
+      {
+        "name": "chunk",
+        "type": "Edm.String",
+        "searchable": true,
+        "filterable": false,
+        "retrievable": true,
+        "stored": true,
+        "sortable": false,
+        "facetable": false,
+        "key": false,
+        "indexAnalyzer": null,
+        "searchAnalyzer": null,
+        "analyzer": null,
+        "dimensions": null,
+        "vectorSearchProfile": null,
+        "vectorEncoding": null,
+        "synonymMaps": []
+      },
+      {
+        "name": "title",
+        "type": "Edm.String",
+        "searchable": true,
+        "filterable": false,
+        "retrievable": true,
+        "stored": true,
+        "sortable": false,
+        "facetable": false,
+        "key": false,
+        "indexAnalyzer": null,
+        "searchAnalyzer": null,
+        "analyzer": null,
+        "dimensions": null,
+        "vectorSearchProfile": null,
+        "vectorEncoding": null,
+        "synonymMaps": []
+      },
+      {
+        "name": "text_vector",
+        "type": "Collection(Edm.Single)",
+        "searchable": true,
+        "filterable": false,
+        "retrievable": true,
+        "stored": true,
+        "sortable": false,
+        "facetable": false,
+        "key": false,
+        "indexAnalyzer": null,
+        "searchAnalyzer": null,
+        "analyzer": null,
+        "dimensions": 1536,
+        "vectorSearchProfile": "scifact-c1k-e3s-azureOpenAi-text-profile",
+        "vectorEncoding": null,
+        "synonymMaps": []
+      }
+    ],
+    "scoringProfiles": [],
+    "corsOptions": null,
+    "suggesters": [],
+    "analyzers": [],
+    "tokenizers": [],
+    "tokenFilters": [],
+    "charFilters": [],
+    "encryptionKey": null,
+    "similarity": {
+      "@odata.type": "#Microsoft.Azure.Search.BM25Similarity",
+      "k1": null,
+      "b": null
+    },
+    "semantic": {
+      "defaultConfiguration": "scifact-c1k-e3s-semantic-configuration",
+      "configurations": [
+        {
+          "name": "scifact-c1k-e3s-semantic-configuration",
+          "prioritizedFields": {
+            "titleField": {
+              "fieldName": "title"
+            },
+            "prioritizedContentFields": [
+              {
+                "fieldName": "chunk"
+              }
+            ],
+            "prioritizedKeywordsFields": []
+          }
+        }
+      ]
+    },
+    "vectorSearch": {
+      "algorithms": [
+        {
+          "name": "scifact-c1k-e3s-algorithm",
+          "kind": "hnsw",
+          "hnswParameters": {
+            "metric": "cosine",
+            "m": 4,
+            "efConstruction": 400,
+            "efSearch": 500
+          },
+          "exhaustiveKnnParameters": null
+        }
+      ],
+      "profiles": [
+        {
+          "name": "scifact-c1k-e3s-azureOpenAi-text-profile",
+          "algorithm": "scifact-c1k-e3s-algorithm",
+          "vectorizer": "scifact-c1k-e3s-azureOpenAi-text-vectorizer",
+          "compression": null
+        }
+      ],
+      "vectorizers": [
+        {
+          "name": "scifact-c1k-e3s-azureOpenAi-text-vectorizer",
+          "kind": "azureOpenAI",
+          "azureOpenAIParameters": {
+            "resourceUri": "https://AOAI-RESOURCE.openai.azure.com",
+            "deploymentId": "text-embedding-3-small",
+            "apiKey": null,
+            "modelName": "text-embedding-3-small",
+            "authIdentity": null
+          },
+          "customWebApiParameters": null
+        }
+      ],
+      "compressions": []
+    }
+  },
+  "skillset": {
+    "@odata.context": "https://SEARCH-SERVICE.search.windows.net/$metadata#skillsets/$entity",
+    "@odata.etag": "\"0x8DEEB0FB0937FA0\"",
+    "name": "scifact-c1k-e3s-skillset",
+    "description": "Skillset to chunk documents and generate embeddings",
+    "skills": [
+      {
+        "@odata.type": "#Microsoft.Skills.Text.SplitSkill",
+        "name": "#1",
+        "description": "Split skill to chunk documents",
+        "context": "/document",
+        "defaultLanguageCode": "en",
+        "textSplitMode": "pages",
+        "maximumPageLength": 2000,
+        "pageOverlapLength": 500,
+        "maximumPagesToTake": 0,
+        "inputs": [
+          {
+            "name": "text",
+            "source": "/document/content",
+            "sourceContext": null,
+            "inputs": []
+          }
+        ],
+        "outputs": [
+          {
+            "name": "textItems",
+            "targetName": "pages"
+          }
+        ]
+      },
+      {
+        "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+        "name": "#2",
+        "description": null,
+        "context": "/document/pages/*",
+        "resourceUri": "https://AOAI-RESOURCE.openai.azure.com",
+        "apiKey": null,
+        "deploymentId": "text-embedding-3-small",
+        "dimensions": 1536,
+        "modelName": "text-embedding-3-small",
+        "inputs": [
+          {
+            "name": "text",
+            "source": "/document/pages/*",
+            "sourceContext": null,
+            "inputs": []
+          }
+        ],
+        "outputs": [
+          {
+            "name": "embedding",
+            "targetName": "text_vector"
+          }
+        ],
+        "authIdentity": null
+      }
+    ],
+    "cognitiveServices": null,
+    "knowledgeStore": null,
+    "indexProjections": {
+      "selectors": [
+        {
+          "targetIndexName": "scifact-c1k-e3s",
+          "parentKeyFieldName": "parent_id",
+          "sourceContext": "/document/pages/*",
+          "mappings": [
+            {
+              "name": "text_vector",
+              "source": "/document/pages/*/text_vector",
+              "sourceContext": null,
+              "inputs": []
+            },
+            {
+              "name": "chunk",
+              "source": "/document/pages/*",
+              "sourceContext": null,
+              "inputs": []
+            },
+            {
+              "name": "title",
+              "source": "/document/title",
+              "sourceContext": null,
+              "inputs": []
+            }
+          ]
+        }
+      ],
+      "parameters": {
+        "projectionMode": "skipIndexingParentDocuments"
+      }
+    },
+    "encryptionKey": null
+  },
+  "indexer": {
+    "@odata.etag": "\"0x8DEEB148BC471D4\"",
+    "name": "scifact-c1k-e3s-indexer",
+    "description": null,
+    "dataSourceName": "scifact-c1k-e3s-datasource",
+    "skillsetName": "scifact-c1k-e3s-skillset",
+    "targetIndexName": "scifact-c1k-e3s",
+    "disabled": null,
+    "schedule": null,
+    "parameters": {
+      "batchSize": null,
+      "maxFailedItems": null,
+      "maxFailedItemsPerBatch": null,
+      "base64EncodeKeys": null,
+      "configuration": {
+        "parsingMode": "default"
+      }
+    },
+    "fieldMappings": [
+      {
+        "sourceFieldName": "metadata_storage_name",
+        "targetFieldName": "title",
+        "mappingFunction": null
+      }
+    ],
+    "outputFieldMappings": [],
+    "encryptionKey": null
+  },
+  "datasource": {
+    "@odata.context": "https://SEARCH-SERVICE.search.windows.net/$metadata#datasources/$entity",
+    "@odata.etag": "\"0x8DEEB0FB88A322A\"",
+    "name": "scifact-c1k-e3s-datasource",
+    "description": null,
+    "type": "azureblob",
+    "subtype": null,
+    "credentials": {
+      "connectionString": null
+    },
+    "container": {
+      "name": "corpus",
+      "query": "scifact"
+    },
+    "dataChangeDetectionPolicy": null,
+    "dataDeletionDetectionPolicy": null,
+    "encryptionKey": null
+  }
+}

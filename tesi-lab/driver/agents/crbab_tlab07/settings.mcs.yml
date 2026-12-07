@@ -1,0 +1,22 @@
+displayName: tlabv07
+schemaName: crbab_tlab07
+accessControlPolicy: GroupMembership
+authenticationMode: Integrated
+authenticationTrigger: Always
+configuration:
+  settings:
+    GenerativeActionsEnabled: false
+
+  gPTSettings:
+    defaultSchemaName: crbab_tlab07.gpt.default
+
+  aISettings:
+    useModelKnowledge: false
+    isFileAnalysisEnabled: false
+    isSemanticSearchEnabled: true
+    contentModeration: High
+    optInUseLatestModels: false
+
+publishedOn: 2026-07-22T10:24:28.0000000Z
+template: kickStartTemplate-1.0.0
+language: 1033

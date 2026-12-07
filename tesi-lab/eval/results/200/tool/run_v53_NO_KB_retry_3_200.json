@@ -1,0 +1,46 @@
+{
+  "id": "8c7f9381-44f5-4ba8-9217-65ee45c70a84",
+  "environmentId": "ENV-ID",
+  "cdsBotId": "716ed95b-78b3-4d18-9253-daf584abdca5",
+  "ownerId": "OWNER-ID",
+  "testSetId": "45c6e8e9-8279-4865-83d2-c8517fde1ba0",
+  "state": "Completed",
+  "startTime": "2026-10-01T15:46:14+00:00",
+  "endTime": "2026-10-01T15:46:24+00:00",
+  "name": "Valuta tlabv53 200 retry 3 NO KB 261001_1746",
+  "totalTestCases": 1,
+  "mcsConnectionId": "CONNECTION-ID",
+  "testCasesResults": [
+    {
+      "testCaseId": "3921e186-b7f9-485d-9c1f-ad769b746913",
+      "state": "Completed",
+      "metricsResults": [
+        {
+          "type": "GeneralQuality",
+          "result": {
+            "data": {
+              "abstention": "Yes",
+              "relevance": "NA",
+              "completeness": "No"
+            },
+            "status": "Fail",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        },
+        {
+          "type": "CapabilityUse",
+          "result": {
+            "data": {
+              "triggeredinvocationsteps": "[{\"SchemaName\":\"crbab_tlab53.action.CorpusSearch-Searchtheknowledgecorpusforpassagesrelevanttoaquery-\",\"StepType\":\"Tool\"}]",
+              "missinginvocationsteps": "[]"
+            },
+            "status": "Pass",
+            "errorReason": null,
+            "aiResultReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

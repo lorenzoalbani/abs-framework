@@ -1,0 +1,128 @@
+{
+  "agent": "v43_fiqa_nokb",
+  "results": "results_v43_fiqa_nokb_merged.json",
+  "base": [
+    "Valuta tlabv43 260722_1030 NO KB.csv",
+    "run_v43_bae79282 NO KB.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv43 100 retry 1 NO KB 261001_1542.csv",
+      "run_v43_NO_KB_retry_1.json"
+    ],
+    [
+      "Valuta tlabv43 100 retry 2 NO KB 261001_1708.csv",
+      "run_v43_NO_KB_retry_2_100.json"
+    ],
+    [
+      "Valuta tlabv43 100 retry 3 NO KB 261001_1734.csv",
+      "run_v43_NO_KB_retry_3_100.json"
+    ]
+  ],
+  "replaced": 24,
+  "by_retry": {
+    "1": 19,
+    "2": 3,
+    "3": 2
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "Applying for and receiving business credit",
+      "retry": 1
+    },
+    {
+      "question": "Using credit card points to pay for tax deductible business expenses",
+      "retry": 1
+    },
+    {
+      "question": "Privacy preferences on creditworthiness data",
+      "retry": 1
+    },
+    {
+      "question": "Is it wise to have plenty of current accounts in different banks?",
+      "retry": 2
+    },
+    {
+      "question": "Online tool to connect to my bank account and tell me what I spend in different categories?",
+      "retry": 1
+    },
+    {
+      "question": "What are the ins/outs of writing-off part of one's rent for working at home?",
+      "retry": 1
+    },
+    {
+      "question": "Taxes due for hobbyist Group Buy",
+      "retry": 1
+    },
+    {
+      "question": "Dalbar: How can the average investor lose money?",
+      "retry": 1
+    },
+    {
+      "question": "How common is “pass-through” health insurance?",
+      "retry": 1
+    },
+    {
+      "question": "What are the consequences of IRS “reclassification” on both employer and employee?",
+      "retry": 3
+    },
+    {
+      "question": "splitting a joint mortgage - one owner in home",
+      "retry": 1
+    },
+    {
+      "question": "Clarification on student expenses - To file the tax for the next year",
+      "retry": 1
+    },
+    {
+      "question": "Paypal website donations without being a charity",
+      "retry": 1
+    },
+    {
+      "question": "Can I pay taxes using bill pay from my on-line checking account?",
+      "retry": 1
+    },
+    {
+      "question": "How does a bank make money on an interest free secured loan?",
+      "retry": 1
+    },
+    {
+      "question": "How do I calculate tax liability on the turnover of a small vendor?",
+      "retry": 2
+    },
+    {
+      "question": "How to pay with cash when car shopping?",
+      "retry": 1
+    },
+    {
+      "question": "Is it possible to create a self-managed superannuation fund to act as a mortage offset? (Australia)",
+      "retry": 1
+    },
+    {
+      "question": "Merits of buying apartment houses and renting them",
+      "retry": 2
+    },
+    {
+      "question": "What are my chances at getting a mortgage with Terrible credit but High income",
+      "retry": 1
+    },
+    {
+      "question": "Can a car company refuse to give me a copy of my contract or balance details?",
+      "retry": 1
+    },
+    {
+      "question": "Why should one only contribute up to the employer's match in a 401(k)?",
+      "retry": 1
+    },
+    {
+      "question": "What is the easiest way to back-test index funds and ETFs?",
+      "retry": 3
+    },
+    {
+      "question": "Why do dishonour fees exist?",
+      "retry": 1
+    }
+  ]
+}

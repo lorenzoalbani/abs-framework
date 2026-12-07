@@ -1,0 +1,119 @@
+{
+  "agent": "v43_fiqa_nokb_300",
+  "results": "results_v43_fiqa_nokb_300_merged.json",
+  "base": [
+    "Valuta tlabv43 300 NO KB 261001_1832.csv",
+    "run_v43_NO_KB_300.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv43 300 retry 1 NO KB 261001_2302.csv",
+      "run_v43_NO_KB_300_retry1.json"
+    ],
+    [
+      "Valuta tlabv43 300 retry 2 NO KB 261001_2331.csv",
+      "run_v43_NO_KB_300_retry2.json"
+    ]
+  ],
+  "replaced": 23,
+  "by_retry": {
+    "1": 20,
+    "2": 3
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "What is the difference between fixed-income duration and equity duration?",
+      "retry": 1
+    },
+    {
+      "question": "Does Implied Volatilty factor in all known future events?",
+      "retry": 1
+    },
+    {
+      "question": "Since many brokers disallow investors from shorting sub-$5 stocks, why don't all companies split their stock until it is sub-$5",
+      "retry": 1
+    },
+    {
+      "question": "Pros/cons of borrowing money using a mortgage loan and investing it in a low-fee index fund?",
+      "retry": 1
+    },
+    {
+      "question": "Bid/ask spreads for index funds",
+      "retry": 1
+    },
+    {
+      "question": "What is the average cost of a portfolio on a trading site?",
+      "retry": 2
+    },
+    {
+      "question": "Best way to make most of savings with ISA and Offset mortgage",
+      "retry": 1
+    },
+    {
+      "question": "Should I wait a few days to sell ESPP Stock?",
+      "retry": 1
+    },
+    {
+      "question": "Is it possible to transfer stock I already own into my Roth IRA without having to sell the stock?",
+      "retry": 1
+    },
+    {
+      "question": "Buy on dip when earnings fail?",
+      "retry": 1
+    },
+    {
+      "question": "Why is early exercise generally not recommended for an in-the-money option?",
+      "retry": 2
+    },
+    {
+      "question": "When can you adjust for (and re-allow) a disallowed year-end (December) wash-sale loss?",
+      "retry": 1
+    },
+    {
+      "question": "Buying puts without owning underlying",
+      "retry": 1
+    },
+    {
+      "question": "Do I have to pay a capital gains tax if I rebuy the same stock within 30 days?",
+      "retry": 1
+    },
+    {
+      "question": "Are there any consequences for investing in Vanguard's Admiral Shares funds instead of ETF's in a Roth IRA?",
+      "retry": 1
+    },
+    {
+      "question": "Meaning of reinvestment",
+      "retry": 1
+    },
+    {
+      "question": "How to bet against the London housing market?",
+      "retry": 1
+    },
+    {
+      "question": "Money-market or cash-type ETFs for foreigners with U.S brokerage account",
+      "retry": 1
+    },
+    {
+      "question": "How are various types of income taxed differently in the USA?",
+      "retry": 2
+    },
+    {
+      "question": "What is considered high or low when talking about volume?",
+      "retry": 1
+    },
+    {
+      "question": "Short term parking of a large inheritance?",
+      "retry": 1
+    },
+    {
+      "question": "Definitions of leverage and of leverage factor",
+      "retry": 1
+    },
+    {
+      "question": "Net loss not distributed by mutual funds to their shareholders?",
+      "retry": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+config_id,corpus,index_id,noise_type,gold_position,n_gold,n_distractors,n_context,valid
+n01,beir_scifact,idx_c1k_e3s,clean,na,1,0,1,ok
+n02,beir_scifact,idx_c1k_e3s,hard,near,1,9,10,ok
+n03,beir_scifact,idx_c1k_e3s,hard,mid,1,9,10,ok
+n04,beir_scifact,idx_c1k_e3s,hard,far,1,9,10,ok
+n05,beir_scifact,idx_c1k_e3s,random,near,1,9,10,ok
+n06,beir_scifact,idx_c1k_e3s,random,mid,1,9,10,ok
+n07,beir_scifact,idx_c1k_e3s,random,far,1,9,10,ok

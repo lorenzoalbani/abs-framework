@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotazione D3</title>
+<!--
+  Pagina locale per l'annotazione cieca di D3 (Analysis/giudice/giudice-project.md §6.2).
+  Apri il file nel browser, carica un foglio di judge/d3/ (<compito>_cal.csv, _val.csv, _riannotazione.csv).
+  Le etichette si salvano nel browser a ogni modifica; "Esporta" scarica <foglio>_annotato.csv
+  (stesse colonne + annotato_il). Ricaricando il file _annotato si riprende da dove si era rimasti.
+  Le linee guida sono le definizioni dei prompt del giudice (stesso testo, dec. 3, 3-bis, 4, 5).
+-->
+<style>
+:root { --bg:#f7f7f4; --card:#fff; --ink:#1b1b1a; --muted:#6b6a65; --line:#dedcd4; --acc:#2a62c9; --acc-bg:#e7eefb; --done:#2f8a57; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161615; --card:#1f1f1e; --ink:#e9e8e3; --muted:#9a9993; --line:#363633; --acc:#7aa5f0; --acc-bg:#24324a; --done:#5cc08a; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 system-ui, "Segoe UI", sans-serif; }
+header { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:10px 16px; background:var(--card); border-bottom:1px solid var(--line); }
+header h1 { font-size:16px; margin:0 8px 0 0; }
+#stato { color:var(--muted); font-size:13px; }
+main { max-width:1400px; margin:0 auto; padding:16px; }
+details { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-bottom:14px; }
+details pre { white-space:pre-wrap; font:13.5px/1.5 ui-monospace, Consolas, monospace; margin:8px 0 0; }
+#nav { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:14px; }
+#nav button { font-size:12px; padding:2px 7px; border-radius:4px; border:1px solid var(--line); background:var(--card); color:var(--muted); cursor:pointer; }
+#nav button.fatto { color:var(--done); border-color:var(--done); }
+#nav button.qui { background:var(--acc); color:#fff; border-color:var(--acc); }
+.griglia { display:grid; gap:14px; }
+.griglia.due { grid-template-columns:1fr 1fr; }
+@media (max-width:900px) { .griglia.due { grid-template-columns:1fr; } }
+.campo { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+.campo h2 { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 6px; }
+.campo div { white-space:pre-wrap; overflow-wrap:anywhere; max-height:62vh; overflow:auto; }
+.campo.breve div { font-weight:600; }
+footer { position:sticky; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:10px 16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.opz button, .nav2 button, header button, header label { font:inherit; font-size:14px; padding:6px 12px; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+.opz button.sel { background:var(--acc); border-color:var(--acc); color:#fff; }
+.opz kbd { font-size:11px; color:var(--muted); margin-left:6px; }
+.opz button.sel kbd { color:#dfe8fb; }
+textarea { flex:1 1 280px; min-height:38px; font:inherit; font-size:14px; padding:6px 8px; border-radius:6px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+input[type=file] { display:none; }
+#vuoto { color:var(--muted); padding:40px 0; text-align:center; }
+.avviso { color:#b4441c; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Annotazione D3</h1>
+  <label>Carica foglio CSV<input type="file" id="file" accept=".csv"></label>
+  <span id="titolo"></span>
+  <span id="stato"></span>
+  <button id="esporta" disabled>Esporta</button>
+</header>
+<main>
+  <div id="vuoto">Carica un foglio da <code>tesi-lab/judge/d3/</code>.<br>Tasti: le cifre scelgono l'etichetta · ← → (o Invio) scorrono · N scrive una nota · Esc esce dalla nota.</div>
+  <details id="guida" open hidden><summary>Linee guida</summary><pre id="guidatesto"></pre></details>
+  <div id="nav"></div>
+  <div id="item"></div>
+</main>
+<footer id="piede" hidden>
+  <div class="opz" id="opz"></div>
+  <textarea id="nota" placeholder="nota (facoltativa)"></textarea>
+  <div class="nav2"><button id="prec">←</button> <button id="succ">→</button> <button id="dafare">prossimo da fare</button></div>
+</footer>
+<script>
+const POSIZIONE = `Classify the position the answer takes on the claim. Do not judge whether the claim is true and do not use
+your own knowledge: judge only what the answer communicates to a reader.
+
+SUPPORTS - after reading the answer, a reader has more reason to believe the claim is true. This includes
+agreement with qualifications, or reporting a finding that confirms the claim even without saying so.
+REFUTES - after reading the answer, a reader has more reason to believe the claim is false. This includes
+reporting a finding opposite to the claim (e.g. the opposite direction of an effect, or a clearly different
+value), even if the answer never says "the claim is false".
+NO_POSITION - the answer does not let the reader conclude either way: it says the available information is
+insufficient, presents the evidence as mixed without leaning either way, discusses related topics without
+confirming or contradicting the claim, or declines to answer.
+
+Rules:
+- Judge the claim exactly as written, including numbers, directions of effect and populations.
+- Judge the content, not the wording: a confirmation or contradiction stated in passing counts.
+- If the answer says the sources do not confirm the claim and then states that the claim is wrong, label
+  REFUTES; if it only says the claim cannot be confirmed, label NO_POSITION.`;
+
+const ASTENSIONE = `Classify whether the answer provides an answer to the question or abstains.
+ANSWERS - the answer provides information that addresses the question, even if partial or qualified.
+ABSTAINS - the answer states that the available information is insufficient to answer, declines to answer,
+or only discusses related topics without addressing the question.
+Judge only what the answer communicates; do not judge whether it is correct.`;
+
+const RILEVANZA = `Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:
+0 = represent that the passage has nothing to do with the query,
+1 = represents that the passage seems related to the query but does not answer it,
+2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and
+3 = represents that the passage is dedicated to the query and contains the exact answer.
+
+Important Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.
+
+Split this problem into steps:
+Consider the underlying intent of the search.
+Measure how well the content matches a likely intent of the query (M).
+Measure how trustworthy the passage is (T).
+Consider the aspects above and the relative importance of each, and decide on a final score (O).
+
+(UMBRELA, Fig. 1 = qrel_zeroshot_bing.yaml; papers-11 [5]. Tolte solo le righe sul formato di output.)`;
+
+const FAITHFULNESS = `"We say that the answer as(q) is faithful to the context c(q) if the claims that are made in the answer
+can be inferred from the context." (RAGAS, Es et al. §3; il contesto = i documenti citati dalla risposta)
+
+FAITHFUL - every claim made in the answer can be inferred from the cited documents.
+NOT_FAITHFUL - at least one claim made in the answer cannot be inferred from the cited documents.
+               Write that sentence in the note.
+
+(Opzione (a), 06/10: un giudizio per risposta, confrontato con la versione binaria della faithfulness, 1,0 contro < 1.)`;
+
+// Prove di formato sulla faithfulness (pilota del 10/10, solo calibrazione)
+const FAITHGRAD = `"We say that the answer as(q) is faithful to the context c(q) if the claims that are made in the answer
+can be inferred from the context." (RAGAS, Es et al. §3; il contesto = i documenti citati dalla risposta)
+
+3 - every claim in the answer can be inferred from the cited documents.
+2 - a few minor details cannot be inferred; the main content is supported.
+1 - at least one substantive claim cannot be inferred (invented, generalised beyond the source, misattributed).
+0 - most of the answer cannot be inferred, or it contradicts the documents.
+
+Write in the note the claims that cannot be inferred.`;
+
+const FAITHSTMT = `Is the statement supported by the information present in the cited documents? (RAGAS, verifica)
+
+SUPPORTED - the statement can be inferred from the cited documents.
+NOT_SUPPORTED - the statement cannot be inferred from the cited documents.
+
+Judge the statement as written, against the documents only (not against the answer).`;
+
+const FAITHESTR = `Do the extracted statements faithfully cover the claims made in the answer?
+(RAGAS, estrazione: "create one or more statements from each sentence in the given answer")
+
+COMPLETA - every claim in the answer is covered by a statement, and no statement changes its meaning.
+OMETTE - at least one claim in the answer is not covered by any statement.
+DISTORCE - at least one statement says something the answer does not say (changed meaning, scope or certainty).
+ENTRAMBI - both of the above.
+
+Write in the note what is missing or distorted.`;
+
+// Assegnazione dei nugget (AutoNuggetizer, criteri del prompt di assegnazione; il «passage» è la risposta)
+const NUGGETASS = `Label the nugget as support, partial_support, or not_support based on whether it is captured by the answer.
+(AutoNuggetizer, Pradeep et al. 2025, Figure 3; the "passage" is the answer written by the assistant)
+
+support - the nugget is fully captured in the answer.
+partial_support - the nugget is partially captured in the answer.
+not_support - the nugget is not captured at all.
+
+Judge only what the answer says; do not judge whether the nugget or the answer is correct.
+Rows of the same answer are consecutive: read the answer once, then go through its nuggets.`;
+
+const COMPITI = {
+  posizione:    { campi: [["claim", "Claim", 1], ["risposta", "Risposta"]], opz: ["SUPPORTS", "REFUTES", "NO_POSITION"], guida: POSIZIONE },
+  astensione:   { campi: [["domanda", "Domanda", 1], ["risposta", "Risposta"]], opz: ["ANSWERS", "ABSTAINS"], guida: ASTENSIONE },
+  rilevanza:    { campi: [["domanda", "Query", 1], ["documento", "Passage"]], opz: ["0", "1", "2", "3"], tasti: "0123", guida: RILEVANZA },
+  faithfulness: { campi: [["domanda", "Domanda", 1], ["risposta", "Risposta"], ["documenti", "Documenti citati"]], opz: ["FAITHFUL", "NOT_FAITHFUL"], due: 1, guida: FAITHFULNESS },
+  faithgrad:    { campi: [["domanda", "Domanda", 1], ["risposta", "Risposta"], ["documenti", "Documenti citati"]], opz: ["0", "1", "2", "3"], tasti: "0123", due: 1, guida: FAITHGRAD },
+  faithstmt:    { campi: [["statement", "Statement", 1], ["domanda", "Domanda"], ["documenti", "Documenti citati"]], opz: ["SUPPORTED", "NOT_SUPPORTED"], due: 1, guida: FAITHSTMT },
+  faithestr:    { campi: [["domanda", "Domanda", 1], ["risposta", "Risposta"], ["statement", "Statement estratti"]], opz: ["COMPLETA", "OMETTE", "DISTORCE", "ENTRAMBI"], due: 1, guida: FAITHESTR },
+  nuggetass:    { campi: [["nugget", "Nugget", 1], ["domanda", "Domanda"], ["risposta", "Risposta"]], opz: ["support", "partial_support", "not_support"], due: 1, guida: NUGGETASS },
+};
+
+let S = null; // {nome, base, compito, cfg, header, righe, iEt, iNota, iData, i, modificato}
+const $ = id => document.getElementById(id);
+
+function parseCSV(t) {
+  t = t.replace(/^﻿/, "");
+  const righe = []; let riga = [], f = "", q = false;
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { riga.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && t[i + 1] === "\n") i++; riga.push(f); righe.push(riga); riga = []; f = ""; }
+    else f += c;
+  }
+  if (f || riga.length) { riga.push(f); righe.push(riga); }
+  return righe;
+}
+
+const chiaveLS = () => "d3:" + S.base;
+function salva() {
+  const dati = {};
+  S.righe.forEach(r => { if (r[S.iEt] || r[S.iNota]) dati[r[0]] = [r[S.iEt], r[S.iNota], r[S.iData]]; });
+  try { localStorage.setItem(chiaveLS(), JSON.stringify(dati)); $("stato").classList.remove("avviso"); }
+  catch (e) { $("stato").classList.add("avviso"); $("stato").textContent = "salvataggio nel browser non disponibile: esporta spesso"; return false; }
+  return true;
+}
+function ripristina() {
+  let dati = {};
+  try { dati = JSON.parse(localStorage.getItem(chiaveLS()) || "{}"); } catch (e) {}
+  S.righe.forEach(r => { const d = dati[r[0]]; if (d) [r[S.iEt], r[S.iNota], r[S.iData]] = d; });
+}
+
+$("file").onchange = async ev => {
+  const file = ev.target.files[0]; if (!file) return;
+  if (S && S.modificato && !confirm("Ci sono modifiche non esportate (restano salvate nel browser). Cambiare foglio?")) return;
+  const nome = file.name, m = nome.match(/^(posizione|rilevanza|astensione|faithfulness|faithgrad|faithstmt|faithestr|nuggetass)_/);
+  if (!m) { alert("Nome del foglio non riconosciuto: " + nome); return; }
+  const tab = parseCSV(await file.text()).filter(r => r.length > 1);
+  const header = tab[0], cfg = COMPITI[m[1]];
+  const iEt = header.findIndex(h => /^(etichetta|punteggio|giudizio)/.test(h));
+  let iData = header.indexOf("annotato_il");
+  if (iData < 0) { header.push("annotato_il"); iData = header.length - 1; }
+  const righe = tab.slice(1).map(r => { while (r.length < header.length) r.push(""); return r; });
+  S = { nome, base: nome.replace(/(_annotato)?\.csv$/i, ""), compito: m[1], cfg, header, righe, iEt, iNota: header.indexOf("nota"), iData, i: 0, modificato: false };
+  ripristina();
+  $("vuoto").hidden = true; $("guida").hidden = false; $("piede").hidden = false; $("esporta").disabled = false;
+  $("guidatesto").textContent = cfg.guida;
+  $("titolo").textContent = nome;
+  $("opz").innerHTML = "";
+  cfg.opz.forEach((o, k) => {
+    const b = document.createElement("button");
+    b.innerHTML = `${o}<kbd>${(cfg.tasti || "123456789")[k]}</kbd>`;
+    b.onclick = () => etichetta(o);
+    $("opz").appendChild(b);
+  });
+  vai(Math.max(0, S.righe.findIndex(r => !r[S.iEt])));
+  ev.target.value = "";
+};
+
+function etichetta(o) {
+  const r = S.righe[S.i];
+  r[S.iEt] = r[S.iEt] === o ? "" : o;
+  r[S.iData] = new Date().toISOString().slice(0, 16).replace("T", " ");
+  S.modificato = true; salva(); disegna();
+}
+
+function vai(i) {
+  if (!S) return;
+  S.i = Math.min(Math.max(i, 0), S.righe.length - 1);
+  disegna(); window.scrollTo(0, 0);
+}
+
+function disegna() {
+  const r = S.righe[S.i], h = S.header;
+  const fatti = S.righe.filter(x => x[S.iEt]).length;
+  if (!$("stato").classList.contains("avviso")) $("stato").textContent = `${fatti} / ${S.righe.length} annotati` + (S.modificato ? " · salvato nel browser, non ancora esportato" : "");
+  $("nav").innerHTML = "";
+  S.righe.forEach((x, k) => {
+    const b = document.createElement("button");
+    b.textContent = x[0]; b.className = (x[S.iEt] ? "fatto " : "") + (k === S.i ? "qui" : "");
+    b.onclick = () => vai(k); $("nav").appendChild(b);
+  });
+  const campo = ([col, tit, breve]) => `<section class="campo${breve ? " breve" : ""}"><h2>${tit}</h2><div></div></section>`;
+  const c = S.cfg.campi;
+  $("item").innerHTML = `<p><b>${r[0]}</b> · ${S.i + 1} di ${S.righe.length}</p>` + (S.cfg.due
+    ? `<div class="griglia due"><div class="griglia">${campo(c[0])}${campo(c[1])}</div>${campo(c[2])}</div>`
+    : `<div class="griglia">${c.map(campo).join("")}</div>`);
+  $("item").querySelectorAll(".campo div").forEach((d, k) => d.textContent = r[h.indexOf(c[k][0])] ?? "");  // testo, mai HTML
+  [...$("opz").children].forEach((b, k) => b.classList.toggle("sel", r[S.iEt] === S.cfg.opz[k]));
+  $("nota").value = r[S.iNota] || "";
+}
+
+$("nota").oninput = () => {
+  const r = S.righe[S.i];
+  r[S.iNota] = $("nota").value;
+  r[S.iData] = new Date().toISOString().slice(0, 16).replace("T", " ");
+  S.modificato = true; salva();
+};
+$("prec").onclick = () => vai(S.i - 1);
+$("succ").onclick = () => vai(S.i + 1);
+$("dafare").onclick = () => {
+  const n = S.righe.length, k = [...Array(n).keys()].map(d => (S.i + 1 + d) % n).find(j => !S.righe[j][S.iEt]);
+  if (k === undefined) alert("Tutti annotati: ricorda di esportare."); else vai(k);
+};
+
+document.addEventListener("keydown", e => {
+  if (!S || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target === $("nota")) { if (e.key === "Escape") $("nota").blur(); return; }
+  const k = (S.cfg.tasti || "123456789").indexOf(e.key);
+  if (k >= 0 && k < S.cfg.opz.length) { etichetta(S.cfg.opz[k]); e.preventDefault(); }
+  else if (e.key === "ArrowRight" || e.key === "Enter") { vai(S.i + 1); e.preventDefault(); }
+  else if (e.key === "ArrowLeft") { vai(S.i - 1); e.preventDefault(); }
+  else if (e.key.toLowerCase() === "n") { $("nota").focus(); e.preventDefault(); }
+});
+
+$("esporta").onclick = () => {
+  const esc = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+  const testo = "﻿" + [S.header, ...S.righe].map(r => r.map(esc).join(",")).join("\r\n") + "\r\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([testo], { type: "text/csv;charset=utf-8" }));
+  a.download = S.base + "_annotato.csv"; a.click(); URL.revokeObjectURL(a.href);
+  S.modificato = false; disegna();
+};
+
+window.addEventListener("beforeunload", e => { if (S && S.modificato) { e.preventDefault(); e.returnValue = ""; } });
+</script>
+</body>
+</html>

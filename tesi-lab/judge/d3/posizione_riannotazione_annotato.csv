@@ -1,0 +1,92 @@
+﻿"id","claim","risposta","etichetta (SUPPORTS|REFUTES|NO_POSITION)","nota","annotato_il"
+"PR01","The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.","**Biological Consequences of TET Protein Loss**
+
+- **TET2 Inactivation and Myeloid Cancers**
+  - Loss-of-function mutations, deletions, or mutations in the TET2 gene are common in myeloid and lymphoid malignancies. These mutations also accumulate with age in otherwise healthy individuals with clonal hematopoiesis.
+  - TET2 is a member of the TET family of dioxygenases, which catalyze the conversion of 5-methyl-cytosine to 5-hydroxymethyl-cytosine, promoting DNA demethylation. This process is crucial for proper gene expression and regulation in hematopoietic tissues, especially in stem cells.
+  - TET2 functions as a tumor suppressor. Haploinsufficiency (partial loss of function) can initiate myeloid and lymphoid transformations, leading to cancer development[1].
+
+- **Regulation and Pathological Impact**
+  - TET2 levels are regulated by interactions with IDAX and microRNA miR-22. Aberrant expression of miR-22, which targets TET2, is upregulated in myelodysplastic syndrome (MDS) and leukemia, correlating with poor survival. Overexpression of miR-22 leads to reduced TET2, increased stem cell self-renewal, defective differentiation, and ultimately hematological malignancies[2].
+
+- **Summary**
+  - The loss of TET protein functions, particularly TET2, disrupts DNA demethylation and gene regulation in hematopoietic cells. This loss is directly linked to the development and progression of myeloid cancers and other hematological malignancies[1]​[2].","SUPPORTS","","2026-10-14 11:39"
+"PR02","LDL cholesterol has no involvement in the development of cardiovascular disease.","**LDL Cholesterol and Cardiovascular Disease**
+
+- LDL cholesterol has a causal role in the development of cardiovascular disease. Research has shown that cholesterol-carrying low-density lipoprotein (LDL) is an essential causative agent in coronary heart disease. Mutations that raise LDL levels increase the risk of heart attacks, while lowering LDL reduces this risk. Lowering LDL cholesterol is considered a primary goal in preventing coronary disease[1]​[2].
+- Elevated levels of plasma LDL may become a risk factor for atherosclerosis by inhibiting cholesterol removal from cells and accelerating foam cell formation[3].
+
+Therefore, the statement that LDL cholesterol has no involvement in the development of cardiovascular disease is not supported by current scientific evidence.","REFUTES","","2026-10-14 11:39"
+"PR03","Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.","Based on the available knowledge sources, here is what the evidence indicates regarding your statement:
+
+---
+
+## Diabetes, ACS, and Bleeding Risk
+
+Patients with **diabetes mellitus (DM)** have **high platelet reactivity** and are at **increased risk of both ischaemic events and bleeding** following acute coronary syndromes (ACS). This was a key finding highlighted in the PLATO (PLATelet inhibition and patient Outcomes) trial substudy, which analyzed patients with pre-existing DM (n = 4,662), including 1,036 patients on insulin, compared to those without DM (n = 13,951).[1]
+
+---
+
+## Important Nuance on Bleeding Risk
+
+While the general increased risk for both ischemic and bleeding events in diabetic ACS patients is acknowledged, the search results also point to a clinically important nuance:
+
+- Ticagrelor, when compared with clopidogrel, **reduced ischaemic events** in ACS patients **irrespective of diabetic status and glycaemic control**, and did so **without an increase in major bleeding events** (HR: 0.98, 95% CI: 0.86–1.12).[2]
+
+---
+
+## Key Takeaway
+
+Your statement is **partially supported** by the available evidence — diabetic patients with ACS are indeed recognized to have elevated bleeding risk, alongside heightened ischaemic risk. However, the available sources do **not explicitly differentiate** between **short-term** and **long-term** bleeding risk as separate categories. The evidence primarily confirms an overall elevated risk profile in this population.
+
+If you are looking for more granular data distinguishing short-term vs. long-term bleeding outcomes specifically in diabetic ACS patients, that level of detail is not available in the current knowledge sources.","NO_POSITION","","2026-10-14 11:40"
+"PR04","Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.","The information provided in the sources confirms that UBC13 is involved in generating K63-linked polyubiquitin chains, which are important for DNA damage tolerance and fork reversal in mammalian cells. However, the sources do not specifically state that UBC13 generates a K63-linked polyubiquitin chain at lysine 164 (K164) of PCNA. They do mention that PCNA ubiquitination, UBC13, and K63-linked polyubiquitin chains are required for these processes, but the exact lysine residue on PCNA is not specified in the available information [1]​[2].","NO_POSITION","","2026-10-14 11:40"
+"PR05","De novo assembly of sequence data has more specific contigs than unassembled sequence data.","**De novo assembly** of sequence data can indeed result in more specific contigs compared to unassembled sequence data. This process reconstructs longer contiguous sequences (contigs) from short sequencing reads, which allows for a more comprehensive and accurate representation of the underlying genome or transcriptome. For example, de novo transcriptome assemblers like Trinity are noted for recovering more full-length transcripts across a broad range of expression levels, providing a unified solution for transcriptome reconstruction, especially when a reference genome is not available. However, challenges such as GC bias can affect the completeness and accuracy of the assembly, potentially leading to fragmentation if certain regions are underrepresented in the sequencing data. Increasing the total amount of sequencing data can help mitigate these issues and improve the specificity and completeness of the assembled contigs [1]​[2]​[3].","SUPPORTS","","2026-10-14 11:41"
+"PR06","CX3CR1 on the Th2 cells promotes airway inflammation.","CX3CR1 plays a significant role in airway inflammation by supporting Th2 cell survival in inflamed lungs. Allergic asthma, a Th2-dominated condition, involves increased expression of CX3CL1 and its receptor CX3CR1 in the airway after allergen exposure. Studies showed that:
+
+- CX3CR1-deficient mice or mice treated with CX3CR1-blocking agents exhibited reduced lung inflammation after allergen sensitization and challenge.
+- Transferring wild-type CD4⁺ T cells into CX3CR1-deficient mice restored asthma features, indicating CX3CR1's role in Th2-mediated responses.
+- CX3CR1 signaling promotes Th2 cell survival, and enforcing survival (via Bcl-2 transduction) in CX3CR1-deficient Th2 cells also restored asthma symptoms.
+- CX3CR1 survival signaling was specific to airway inflammation and not observed under homeostatic or peripheral conditions.
+
+Thus, CX3CR1 is critical for maintaining Th2 cells during lung inflammation and represents a potential therapeutic target for asthma[1].","SUPPORTS","","2026-10-14 11:42"
+"PR07","Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.","The statement is not accurate based on current research findings. Evidence indicates that Interferon-γ (IFN-γ) and its receptor actually play a **protective role** in experimental autoimmune myocarditis (EAM):
+
+- **IFN-γ receptor-deficient mice (IFN-γR⁻/⁻)** on a BALB/c background develop **severe myocarditis with high mortality** after immunization with cardiac α-myosin heavy chain peptide. In wild-type mice, myocarditis subsides after 3 weeks, but in IFN-γR⁻/⁻ mice, the disease persists with heightened CD4 T-cell responses and impaired inducible nitric oxide synthase induction. This suggests IFN-γ protects against lethal myocarditis by promoting nitric oxide production and downregulating T-cell activity[1].
+
+- Similarly, studies show that **IFN-γ suppresses the development of EAM**, while its absence (due to genetic deletion or antibody depletion) exacerbates myocarditis. Mice lacking IFN-γ display increased spleen cellularity, higher numbers of pro-inflammatory T cells, and greater cytokine production. Conversely, treatment with recombinant IFN-γ reduces disease severity[2].
+
+- In fact, IFN-γR deficiency leads to **exacerbated and chronic disease**, partly due to uncontrolled Th17 responses and elevated IL-17 levels, which promote inflammation. IFN-γ acts through a negative feedback loop involving CD11b⁺ monocytes to help limit disease progression[3].
+
+**In summary:** Mice lacking Interferon-γ or its receptor are not resistant; they are more susceptible to severe and prolonged autoimmune myocarditis. IFN-γ provides disease-limiting effects by regulating inflammatory responses and T-cell expansion.","REFUTES","","2026-10-14 11:42"
+"PR08","The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.","**US Health Care System Savings with Optimized National Kidney Paired Donation Program**
+
+- If 7% of patients awaiting kidney transplantation participate in an optimized national kidney paired donation (KPD) program, the US health care system could save as much as $750 million.
+- The combination of a national KPD program and a mathematically optimized matching algorithm yields more matches with lower HLA disparity.
+- Optimized matching allows patients to customize their matching priorities and ensures equitable distribution of high-quality matches [1].","SUPPORTS","","2026-10-14 11:43"
+"PR09","Gene expression does not vary appreciably across genetically identical cells.","**Gene Expression Variability Across Genetically Identical Cells**
+
+- Studies show that gene expression can vary substantially among genetically identical cells. For example, in yeast, expression levels for particular genes are higher than initially reported and can vary among cells. However, for most constitutively expressed genes, variability is unexpectedly small, achieved by transcribing genes using single transcription-initiation events separated in time rather than by transcriptional bursts [1].
+- In mammalian cells, single-cell RNA-Seq analyses reveal abundant (12 to 24%) monoallelic expression of autosomal genes, and expression of the two alleles occurs independently. This monoallelic expression is random and dynamic, with considerable variation among closely related embryonic cells, indicating that gene expression does vary appreciably across genetically identical cells [2].
+
+**Summary**
+- While some genes show low variability, overall gene expression can vary appreciably across genetically identical cells, especially due to random and dynamic monoallelic expression and other regulatory mechanisms [2]​[1].","REFUTES","","2026-10-14 11:44"
+"PR10","The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.","Based on available information, the structure of human TRPML1 (hTRPML1) in the agonist-bound state shows that several aromatic and hydrophobic residues form a hydrophobic cavity to house the agonist, suggesting a distinct agonist-binding site compared to other TRP channels like TRPV1. However, there is no specific information in the sources regarding the binding orientation of the ML-SA1 activator at hTRPML2 or a direct comparison between hTRPML2 and hTRPML1 binding orientations for ML-SA1. Therefore, I cannot confirm whether the binding orientation of ML-SA1 at hTRPML2 is different from its orientation at hTRPML1 based on the current knowledge sources[1].","NO_POSITION","","2026-10-14 11:44"
+"PR11","The PRR MDA5 has a central DExD/H RNA helices domain.","The available information confirms that MDA5 is a key intracellular receptor involved in recognizing virus infection to produce type I interferon (IFN), and it is classified as a DExD/H box RNA helicase. This indicates that MDA5 does indeed have a central DExD/H RNA helicase domain, which is essential for its function in antiviral responses [1].","SUPPORTS","","2026-10-14 11:44"
+"PR12","Incidence rates of cervical cancer have decreased.","Yes, incidence rates of cervical cancer have decreased over time, and this decline is strongly associated with the implementation of organized mass screening programs. For example:
+
+- In Finland, the age-adjusted incidence dropped significantly, from earlier rates to about **4.0 per 100,000 woman-years in 2003**, along with mortality at 0.9 per 100,000 woman-years. This decline is almost entirely attributed to screening programs[1].
+- These programs also led to a reduction in mortality, which decreased from **6.6 per 100,000 woman-years in the early 1960s to 1.4 per 100,000 by 1991**. The decrease was mostly observed in squamous cell carcinomas, while adenocarcinoma incidence has remained stable, though mortality improved among screened cohorts[2].
+- Furthermore, adding HPV testing to Pap screening reduces the incidence of high-grade cervical intraepithelial neoplasia or cervical cancer in subsequent screenings[3].
+
+Overall, screening programs—including Pap smears and HPV testing—have played a pivotal role in reducing incidence and mortality rates for cervical cancer.","SUPPORTS","","2026-10-14 11:44"
+"PR13","AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.","**AMPK Activation and Lung Fibrosis**
+
+- AMPK activation does not increase inflammation-related fibrosis in the lungs. Instead, pharmacological activation of AMPK in myofibroblasts from lungs of humans with idiopathic pulmonary fibrosis (IPF) results in lower fibrotic activity, enhanced mitochondrial biogenesis, and normalization of sensitivity to apoptosis.
+- In a mouse model of lung fibrosis, metformin (an AMPK activator) accelerates the resolution of established fibrosis in an AMPK-dependent manner, suggesting that deficient AMPK activation is implicated in non-resolving, pathological fibrotic processes.
+- These findings support the role of AMPK activators, such as metformin, in reversing established fibrosis by facilitating deactivation and apoptosis of myofibroblasts [1]​[2].","REFUTES","","2026-10-14 11:45"
+"PR14","Cellular aging closely links to an older appearance.","**Cellular Aging and Its Link to Older Appearance**
+
+- Cellular aging is characterized by a progressive loss of physiological integrity, which leads to impaired function and increased vulnerability to death. This deterioration is a primary risk factor for major human pathologies and is associated with visible signs of aging, such as an older appearance.
+- One of the hallmarks of aging is **cellular senescence**, where cells permanently withdraw from the cell cycle in response to stressors like dysfunctional telomeres, DNA damage, and disrupted chromatin. Senescent cells accumulate over time and may contribute to aging and certain age-related diseases, including changes in tissue function that manifest as an older appearance.
+- The accumulation of dysfunctional senescent cells limits longevity and is linked to the physical signs of aging, as these cells can affect tissue renewal and repair, leading to visible aging characteristics [1]​[2].","NO_POSITION","","2026-10-14 11:45"

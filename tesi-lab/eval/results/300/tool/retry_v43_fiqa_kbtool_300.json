@@ -1,0 +1,34 @@
+{
+  "agent": "v43_fiqa_kbtool_300",
+  "results": "results_v43_fiqa_kbtool_300_merged.json",
+  "base": [
+    "Valuta tlabv43 300 KB+TOOL 261002_1324.csv",
+    "run_v43_KB+TOOL_300.json"
+  ],
+  "retries": [
+    [
+      "Valuta tlabv43 300 KB+TOOL retry1 261002_1524.csv",
+      "run_v43_KB+TOOL_300_retry1.json"
+    ]
+  ],
+  "replaced": 3,
+  "by_retry": {
+    "1": 3
+  },
+  "residual_timeouts": 0,
+  "note": "Tool usage (CapabilityUse) = invocazione del tool, anche se in timeout: non e' retrieval riuscito",
+  "rows": [
+    {
+      "question": "How Technical Analysts react to non-market hours effects",
+      "retry": 1
+    },
+    {
+      "question": "Rollover into bond fund to do dollar cost averaging [duplicate]",
+      "retry": 1
+    },
+    {
+      "question": "Is is possible to dispute IRS underpayment penalties?",
+      "retry": 1
+    }
+  ]
+}

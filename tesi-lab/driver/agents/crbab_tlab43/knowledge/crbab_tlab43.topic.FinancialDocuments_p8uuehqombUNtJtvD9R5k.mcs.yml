@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: Financial Documents
+  description: This knowledge source contains financial documents including opinions, news, and analysis. Use it to answer questions and verify factual claims about finance, markets, companies, and investing.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://TENANT.sharepoint.com/sites/FiQAv2/Shared%20Documents

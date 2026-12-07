@@ -1,0 +1,22 @@
+displayName: tlabv44
+schemaName: crbab_tlab44
+accessControlPolicy: GroupMembership
+authenticationMode: Integrated
+authenticationTrigger: Always
+configuration:
+  settings:
+    GenerativeActionsEnabled: false
+
+  gPTSettings:
+    defaultSchemaName: crbab_tlab44.gpt.default
+
+  aISettings:
+    useModelKnowledge: false
+    isFileAnalysisEnabled: false
+    isSemanticSearchEnabled: true
+    contentModeration: Low
+    optInUseLatestModels: false
+
+publishedOn: 2026-07-22T12:37:55.0000000Z
+template: kickStartTemplate-1.0.0
+language: 1033
